@@ -1,0 +1,169 @@
+{
+  "slug": "make-a-pasta-dinner",
+  "category": "Cooking & Food",
+  "title": "How2 Make a Pasta Dinner",
+  "description": "Cook pasta with a simple tomato sauce, with ground meat or beans.",
+  "minutes": 15,
+  "difficulty": "Beginner",
+  "audience": "Teens and young adults (about 15 to 24)",
+  "objectives": [
+    "Cook pasta following the package directions",
+    "Make a simple tomato sauce with ground meat or beans",
+    "Check that ground meat reaches a safe temperature"
+  ],
+  "vocabulary": [
+    {
+      "term": "Al dente",
+      "definition": "Pasta that is cooked through but still a little firm when you bite it."
+    },
+    {
+      "term": "Colander",
+      "definition": "A bowl with holes used to drain pasta or rinse food."
+    },
+    {
+      "term": "Food thermometer",
+      "definition": "A tool that measures the temperature inside food."
+    },
+    {
+      "term": "Brown",
+      "definition": "To cook ground meat until no pink remains and it reaches a safe temperature."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "body": "## Quick explanation\n\nA pasta dinner is three parts: boiled pasta, a sauce and a protein. A jar of tomato sauce with ground meat or canned beans makes a filling meal with leftovers.",
+      "id": "s1"
+    },
+    {
+      "type": "text",
+      "body": "## Why it matters\n\nPasta is cheap, stores well and works with almost anything. Once you can make one sauce, you can change it up all week.",
+      "id": "s2"
+    },
+    {
+      "type": "flashcards",
+      "title": "Flashcards: key words",
+      "id": "s3"
+    },
+    {
+      "type": "text",
+      "body": "## Step by step\n\n**1. Start clean.** Wash your hands for 20 seconds. Use one cutting board for raw meat and a different one for vegetables.\n\n**2. Boil the water.** Fill a large pot with water and bring it to a boil. Turn the handle toward the back of the stove.\n\n**3. Cook the pasta.** Add the pasta and stir. Cook for the time on the package, then taste a piece. Carefully pour it into a colander in the sink, pouring away from you to avoid steam.",
+      "id": "s4"
+    },
+    {
+      "type": "text",
+      "body": "**4. Make the sauce.** In a pan, cook ground beef or pork until it reaches **160°F**, or ground chicken or turkey until it reaches **165°F**. Use a food thermometer: the CDC says you cannot tell if food is safely cooked by its color. For a meatless version, drain and rinse a can of beans. Add a jar of tomato sauce and heat until it bubbles.\n\n**5. Serve and store.** Mix the pasta and sauce. Refrigerate leftovers in shallow containers within 2 hours.",
+      "id": "s5"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "How can you tell if ground beef is safely cooked?",
+      "options": [
+        {
+          "text": "Use a food thermometer to check that it reached 160°F",
+          "correct": true,
+          "explanation": "Right. The only way to tell is with a food thermometer."
+        },
+        {
+          "text": "Check that it is brown on the outside",
+          "correct": false,
+          "explanation": "The CDC says you cannot tell by color or texture."
+        },
+        {
+          "text": "Cook it for exactly 3 minutes",
+          "correct": false,
+          "explanation": "Time depends on the pan and heat. Check the temperature."
+        }
+      ],
+      "id": "s6"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each food to its safe minimum internal temperature from the CDC.",
+      "pairs": [
+        {
+          "term": "Ground beef or pork",
+          "definition": "160°F"
+        },
+        {
+          "term": "Ground chicken or turkey",
+          "definition": "165°F"
+        },
+        {
+          "term": "Leftovers and casseroles",
+          "definition": "165°F, reheated"
+        },
+        {
+          "term": "Whole cuts of beef or pork",
+          "definition": "145°F, then rest 3 minutes"
+        }
+      ],
+      "explanation": "Use a food thermometer in the thickest part of the food.",
+      "id": "s7"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the steps in order.",
+      "items": [
+        "Wash hands and set up separate cutting boards",
+        "Bring a large pot of water to a boil",
+        "Cook and drain the pasta",
+        "Cook the meat to a safe temperature, then add sauce",
+        "Combine, serve and refrigerate leftovers"
+      ],
+      "explanation": "You can make the sauce while the water heats, but always check the meat temperature.",
+      "id": "s8"
+    },
+    {
+      "type": "checklist",
+      "title": "Try it at home",
+      "items": [
+        "Use separate cutting boards for raw meat and vegetables",
+        "Cook pasta for the time on the package",
+        "Check ground meat with a food thermometer",
+        "Refrigerate leftovers within 2 hours"
+      ],
+      "id": "s9"
+    },
+    {
+      "type": "callout",
+      "style": "mistakes",
+      "title": "",
+      "body": "- Using the same plate for raw and cooked meat.\n- Judging ground meat by its color.\n- Draining pasta toward yourself and getting a steam burn.",
+      "id": "s10"
+    },
+    {
+      "type": "text",
+      "body": "## Knowledge check\n\nAnswer the questions below. You get feedback on every answer, and you can try again.",
+      "id": "s11"
+    },
+    {
+      "type": "true_false",
+      "statement": "You can use the same cutting board for raw chicken and salad vegetables without washing it.",
+      "answer": false,
+      "explanation": "Use separate boards, or wash the board with hot, soapy water between uses.",
+      "id": "s12"
+    },
+    {
+      "type": "fill_blank",
+      "prompt": "What temperature, in °F, should ground beef reach?",
+      "kind": "number",
+      "answer": 160,
+      "tolerance": 0,
+      "explanation": "The CDC lists 160°F for ground meats such as beef and pork.",
+      "id": "s13"
+    },
+    {
+      "type": "reflection",
+      "prompt": "What would you add to your pasta sauce to make it your own?",
+      "id": "s14"
+    }
+  ],
+  "sources": [
+    "https://www.cdc.gov/food-safety/prevention/index.html",
+    "https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling",
+    "https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/cooking/"
+  ],
+  "review_date": "2026-12-12",
+  "keywords": "pasta dinner cooking ground beef tomato sauce food thermometer beans"
+}

@@ -1,0 +1,215 @@
+{
+  "slug": "meal-plan-on-a-budget",
+  "category": "Cooking & Food",
+  "title": "How2 Plan Meals and Shop for Groceries on a Budget",
+  "description": "Plan a week of meals, write a list and spend less at the store.",
+  "minutes": 12,
+  "difficulty": "Beginner",
+  "audience": "Teens and young adults (about 15 to 24)",
+  "objectives": [
+    "Plan a week of meals around what you already have",
+    "Write a grocery list and stick to it",
+    "Compare prices with unit pricing"
+  ],
+  "vocabulary": [
+    {
+      "term": "Meal plan",
+      "definition": "A list of what you will eat for each meal over a few days or a week."
+    },
+    {
+      "term": "Staple",
+      "definition": "A basic food you use often, like rice, pasta, oats, beans or eggs."
+    },
+    {
+      "term": "Unit price",
+      "definition": "The price per ounce, pound or item. It lets you compare different package sizes."
+    },
+    {
+      "term": "Store brand",
+      "definition": "A product sold under the store's own name. It is often cheaper than a name brand."
+    },
+    {
+      "term": "Batch cooking",
+      "definition": "Cooking a bigger amount at once to eat over several days."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "body": "## Quick explanation\n\nA meal plan is a simple list of what you will eat this week. A grocery list comes from the plan. Together they help you buy only what you will use, and waste less food and money.",
+      "id": "s1"
+    },
+    {
+      "type": "text",
+      "body": "## Why it matters\n\nFood is one of the biggest costs you can control. Buying without a plan often means extra trips, impulse buys and food that spoils before you eat it.",
+      "id": "s2"
+    },
+    {
+      "type": "flashcards",
+      "title": "Flashcards: key words",
+      "id": "s3"
+    },
+    {
+      "type": "text",
+      "body": "## Step by step\n\n**1. Check what you have.** Look in the refrigerator, freezer and cupboards first. Plan meals that use food that will spoil soon.\n\n**2. Plan a few simple meals.** Pick 3 or 4 dinners you can make, and plan to eat leftovers on the other nights. Reuse ingredients: one bag of rice or one pack of tortillas can cover several meals.\n\n**3. Write your list.** Go through each meal and write down what you are missing. Group the list by store section so you do not wander.",
+      "id": "s4"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Why check your refrigerator and cupboards before you plan?",
+      "options": [
+        {
+          "text": "So you use what you have and do not buy doubles",
+          "correct": true,
+          "explanation": "Right. Using food you already have saves money and cuts waste."
+        },
+        {
+          "text": "Because stores require it",
+          "correct": false,
+          "explanation": "No one requires it. It just saves money."
+        },
+        {
+          "text": "So you can throw old food away",
+          "correct": false,
+          "explanation": "The goal is to use it before it goes bad."
+        }
+      ],
+      "id": "s5"
+    },
+    {
+      "type": "text",
+      "body": "**4. Compare unit prices.** A bigger package is not always cheaper. Look at the unit price on the shelf tag. Try store brands for staples.\n\n**5. Stick to the list.** Shopping when you are not hungry helps. If something is on sale, buy it only if you will really use it.\n\n**6. Store food right away.** Put cold and frozen food away first. Use the oldest food first.",
+      "id": "s6"
+    },
+    {
+      "type": "text",
+      "body": "## Worked example\n\n**Example prices only.** Rice: a 2 lb bag costs **$2.00**, and a 5 lb bag costs **$4.50**.",
+      "id": "s7"
+    },
+    {
+      "type": "fill_blank",
+      "prompt": "What is the price per pound of the 5 lb bag, in dollars?",
+      "kind": "number",
+      "answer": 0.9,
+      "tolerance": 0.005,
+      "explanation": "$4.50 ÷ 5 = $0.90 per pound. The 2 lb bag is $1.00 per pound, so the bigger bag is cheaper per pound, as long as you will use it.",
+      "id": "s8"
+    },
+    {
+      "type": "scenario",
+      "title": "At the store without a list",
+      "nodes": [
+        {
+          "text": "You are hungry and you did not bring a list. Snacks are on sale near the door.",
+          "choices": [
+            {
+              "label": "Grab a few snacks, they are on sale",
+              "feedback": "Sales near the door are there to catch impulse buys. Your total goes up fast.",
+              "next": 1
+            },
+            {
+              "label": "Stop, write a quick list on your phone from the meals you want this week",
+              "feedback": "Good. A 2-minute list keeps you focused on what you need.",
+              "next": 2
+            }
+          ]
+        },
+        {
+          "text": "You get home with snacks but forgot the main things you needed for dinner.",
+          "choices": []
+        },
+        {
+          "text": "You leave with what you need for four dinners and stay closer to your budget.",
+          "choices": []
+        }
+      ],
+      "id": "s9"
+    },
+    {
+      "type": "checklist",
+      "title": "Try it at home",
+      "items": [
+        "Check what food you already have",
+        "Plan 3 or 4 simple dinners for this week",
+        "Write a grocery list grouped by store section",
+        "Compare the unit price on one item you buy often"
+      ],
+      "id": "s10"
+    },
+    {
+      "type": "callout",
+      "style": "mistakes",
+      "title": "",
+      "body": "- Planning complicated meals you will not have time to make.\n- Buying fresh food in amounts you cannot eat before it spoils.\n- Shopping hungry or without a list.",
+      "id": "s11"
+    },
+    {
+      "type": "text",
+      "body": "## Knowledge check\n\nAnswer the questions below. You get feedback on every answer, and you can try again.",
+      "id": "s12"
+    },
+    {
+      "type": "true_false",
+      "statement": "The biggest package always has the lowest price per ounce.",
+      "answer": false,
+      "explanation": "Not always. Check the unit price to be sure.",
+      "id": "s13"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which plan uses ingredients best?",
+      "options": [
+        {
+          "text": "Rice bowls, burritos and fried rice that share rice, beans and vegetables",
+          "correct": true,
+          "explanation": "Right. Sharing ingredients means less waste and a shorter list."
+        },
+        {
+          "text": "Seven different dinners that each need special ingredients",
+          "correct": false,
+          "explanation": "That usually means a longer list and more leftover ingredients."
+        },
+        {
+          "text": "Eating out every night",
+          "correct": false,
+          "explanation": "That usually costs much more than cooking."
+        }
+      ],
+      "id": "s14"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "You see a big sale on fresh strawberries. You can only eat a few before they spoil. What is a smart move?",
+      "options": [
+        {
+          "text": "Buy only what you will eat, or freeze the extra",
+          "correct": true,
+          "explanation": "Right. A deal only saves money if the food gets eaten."
+        },
+        {
+          "text": "Buy as many as you can carry",
+          "correct": false,
+          "explanation": "Food that spoils is money thrown away."
+        },
+        {
+          "text": "Never buy anything on sale",
+          "correct": false,
+          "explanation": "Sales are great for things you will use."
+        }
+      ],
+      "id": "s15"
+    },
+    {
+      "type": "reflection",
+      "prompt": "Which 3 dinners could you make this week with ingredients that overlap?",
+      "id": "s16"
+    }
+  ],
+  "sources": [
+    "https://www.consumerfinance.gov/consumer-tools/money-as-you-grow/",
+    "https://www.fda.gov/food/nutrition-facts-label/how-understand-and-use-nutrition-facts-label",
+    "https://www.fda.gov/consumers/consumer-updates/are-you-storing-food-safely"
+  ],
+  "review_date": "2026-12-12",
+  "keywords": "meal plan grocery list budget shopping unit price"
+}

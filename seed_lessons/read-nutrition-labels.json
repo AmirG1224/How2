@@ -1,0 +1,175 @@
+{
+  "slug": "read-nutrition-labels",
+  "category": "Cooking & Food",
+  "title": "How2 Read a Nutrition Facts Label",
+  "description": "Use serving size, calories and percent Daily Value to compare foods.",
+  "minutes": 10,
+  "difficulty": "Beginner",
+  "audience": "Teens and young adults (about 15 to 24)",
+  "objectives": [
+    "Find the serving size and servings per container",
+    "Use percent Daily Value to tell if a food is high or low in a nutrient",
+    "Find allergen information on a package"
+  ],
+  "vocabulary": [
+    {
+      "term": "Serving size",
+      "definition": "The amount the label's numbers are based on. It is not a recommendation of how much to eat."
+    },
+    {
+      "term": "Servings per container",
+      "definition": "How many servings are in the whole package."
+    },
+    {
+      "term": "% Daily Value (%DV)",
+      "definition": "How much one serving adds toward a day's total of a nutrient, based on a general guide."
+    },
+    {
+      "term": "Added sugars",
+      "definition": "Sugars added when the food is made, not the sugars found naturally in milk or fruit."
+    },
+    {
+      "term": "Allergen",
+      "definition": "An ingredient that can cause an allergic reaction, such as peanuts or milk."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "body": "## Quick explanation\n\nThe Nutrition Facts label shows what is in one serving of a packaged food. Two numbers do most of the work: the **serving size** and the **% Daily Value**.",
+      "id": "s1"
+    },
+    {
+      "type": "text",
+      "body": "## Why it matters\n\nThe label helps you compare similar foods quickly and choose what fits your needs. Everyone's needs are different, so use it as a tool, not a set of rules. This lesson is general education, not medical or diet advice.",
+      "id": "s2"
+    },
+    {
+      "type": "flashcards",
+      "title": "Flashcards: key words",
+      "id": "s3"
+    },
+    {
+      "type": "text",
+      "body": "## Step by step\n\n**1. Start with the serving size.** All the numbers are for one serving. Check the servings per container. If you eat the whole package and it has 2 servings, double every number.\n\n**2. Look at calories.** The FDA says 2,000 calories a day is used as a general guide for nutrition advice. Your needs may be higher or lower.\n\n**3. Use % Daily Value.** The FDA's general guide: **5% DV or less** of a nutrient per serving is low, and **20% DV or more** is high.",
+      "id": "s4"
+    },
+    {
+      "type": "fill_blank",
+      "prompt": "A package has 2 servings. One serving has 250 calories. How many calories are in the whole package?",
+      "kind": "number",
+      "answer": 500,
+      "tolerance": 0,
+      "explanation": "250 × 2 = 500 calories.",
+      "id": "s5"
+    },
+    {
+      "type": "text",
+      "body": "**4. Compare nutrients.** The FDA suggests choosing foods higher in dietary fiber, vitamin D, calcium, iron and potassium, and lower in saturated fat, sodium and added sugars.\n\n**5. Check for allergens.** The FDA lists nine major food allergens: milk, eggs, fish, crustacean shellfish, tree nuts, peanuts, wheat, soybeans and sesame. Read the ingredient list and allergen statement every time, because recipes can change.",
+      "id": "s6"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match the %DV to what it means.",
+      "pairs": [
+        {
+          "term": "5% DV or less",
+          "definition": "Low in that nutrient"
+        },
+        {
+          "term": "20% DV or more",
+          "definition": "High in that nutrient"
+        },
+        {
+          "term": "Servings per container",
+          "definition": "How many servings are in the package"
+        },
+        {
+          "term": "Serving size",
+          "definition": "The amount the numbers are based on"
+        }
+      ],
+      "explanation": "Use 5% and 20% as quick guides when you compare foods.",
+      "id": "s7"
+    },
+    {
+      "type": "text",
+      "body": "## Worked example\n\n**This is the FDA's example label.** One serving of a frozen dinner has **37% DV for sodium**. That is high, because it is more than 20%. If you eat 2 servings, you get **74% DV**, nearly three-quarters of a day's sodium.",
+      "id": "s8"
+    },
+    {
+      "type": "fill_blank",
+      "prompt": "Using the FDA example: one serving has 37% DV for sodium. What %DV do you get from 2 servings?",
+      "kind": "number",
+      "answer": 74,
+      "tolerance": 0,
+      "explanation": "37% × 2 = 74%.",
+      "id": "s9"
+    },
+    {
+      "type": "checklist",
+      "title": "Try it at home",
+      "items": [
+        "Pick a packaged food and find the serving size",
+        "Find the servings per container",
+        "Find one nutrient that is 20% DV or more",
+        "Read the allergen statement"
+      ],
+      "id": "s10"
+    },
+    {
+      "type": "callout",
+      "style": "mistakes",
+      "title": "",
+      "body": "- Reading the numbers without checking the serving size.\n- Forgetting to multiply when you eat more than one serving.\n- Assuming a product is allergen-free because it was last time.",
+      "id": "s11"
+    },
+    {
+      "type": "text",
+      "body": "## Knowledge check\n\nAnswer the questions below. You get feedback on every answer, and you can try again.",
+      "id": "s12"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "A cereal has 3% DV for fiber per serving. Is that high or low?",
+      "options": [
+        {
+          "text": "Low",
+          "correct": true,
+          "explanation": "Right. 5% DV or less is considered low."
+        },
+        {
+          "text": "High",
+          "correct": false,
+          "explanation": "High is 20% DV or more."
+        },
+        {
+          "text": "You cannot tell",
+          "correct": false,
+          "explanation": "You can: 5% or less is low."
+        }
+      ],
+      "id": "s13"
+    },
+    {
+      "type": "true_false",
+      "statement": "Sesame is one of the nine major food allergens the FDA lists.",
+      "answer": true,
+      "explanation": "Right. The nine are milk, eggs, fish, crustacean shellfish, tree nuts, peanuts, wheat, soybeans and sesame.",
+      "id": "s14"
+    },
+    {
+      "type": "true_false",
+      "statement": "The serving size is how much you should eat.",
+      "answer": false,
+      "explanation": "It is the amount the label's numbers are based on, not a recommendation.",
+      "id": "s15"
+    }
+  ],
+  "sources": [
+    "https://www.fda.gov/food/nutrition-facts-label/how-understand-and-use-nutrition-facts-label",
+    "https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies"
+  ],
+  "review_date": "2026-12-12",
+  "keywords": "nutrition facts label serving size daily value allergens health"
+}
