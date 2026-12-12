@@ -1,0 +1,169 @@
+{
+  "slug": "after-a-car-crash",
+  "category": "Cars & Transportation",
+  "title": "How2 Handle a Car Crash",
+  "description": "What to do at the scene, what to exchange and when to report it.",
+  "minutes": 10,
+  "difficulty": "Beginner",
+  "audience": "Teens and young adults (about 15 to 24)",
+  "objectives": [
+    "Take the right first steps after a crash",
+    "Know what information to exchange",
+    "Know that reporting rules vary by state"
+  ],
+  "vocabulary": [
+    {
+      "term": "Collision",
+      "definition": "Another word for a crash."
+    },
+    {
+      "term": "Hit-and-run",
+      "definition": "Leaving the scene of a crash you were involved in. It is against the law."
+    },
+    {
+      "term": "Proof of insurance",
+      "definition": "A card or document showing your car is insured."
+    },
+    {
+      "term": "Claim",
+      "definition": "A request to an insurance company to pay for a loss."
+    },
+    {
+      "term": "Registration",
+      "definition": "The document showing a vehicle is registered with the state."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "body": "## Quick explanation\n\nAfter a crash: stop, check for injuries, call 911 if anyone is hurt, move out of traffic if it is safe, and exchange information. Leaving the scene is a crime. Reporting rules vary by state. This lesson is general education, not legal advice.",
+      "id": "s1"
+    },
+    {
+      "type": "text",
+      "body": "## Why it matters\n\nKnowing what to do keeps you safe, gets help to anyone hurt and protects you when you file an insurance claim.",
+      "id": "s2"
+    },
+    {
+      "type": "flashcards",
+      "title": "Flashcards: key words",
+      "id": "s3"
+    },
+    {
+      "type": "text",
+      "body": "## Step by step\n\n**1. Stop.** You must stop. California's handbook says leaving the scene is a hit-and-run, and the punishment is severe.\n\n**2. Check for injuries and call 911.** Call right away if anyone is hurt. Help get medical aid for the injured.\n\n**3. Move out of traffic if you can.** If no one is hurt and the cars can be moved safely, move them out of the road. If not, turn on your hazard lights.",
+      "id": "s4"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "No one is hurt and both cars still drive. What should you do?",
+      "options": [
+        {
+          "text": "Move the cars out of traffic, then call the police or 911",
+          "correct": true,
+          "explanation": "Right. Both state manuals say this."
+        },
+        {
+          "text": "Leave, since no one is hurt",
+          "correct": false,
+          "explanation": "Leaving the scene is against the law."
+        },
+        {
+          "text": "Stay in the travel lane to keep the evidence",
+          "correct": false,
+          "explanation": "Move out of traffic if it is safe."
+        }
+      ],
+      "id": "s5"
+    },
+    {
+      "type": "text",
+      "body": "**4. Exchange information.** Share your name, contact information, driver's license, registration, insurance and vehicle details with the other driver and with law enforcement.\n\n**5. Document the scene.** Take photos of the cars, the road and the damage. Write down what happened while you remember.\n\n**6. Hit a parked car?** Try to find the owner. If you cannot, leave a note with your name, phone number and address, and report it to law enforcement.\n\n**7. Report it.** Contact your insurance company. Your state may also require a report: for example, California says to report to the DMV within 10 days if damage is over $1,000 or anyone was hurt. Check your state's rules.",
+      "id": "s6"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the steps in order.",
+      "items": [
+        "Stop",
+        "Check for injuries and call 911 if anyone is hurt",
+        "Move out of traffic if safe, or turn on hazards",
+        "Exchange information",
+        "Report to your insurance and as your state requires"
+      ],
+      "explanation": "Safety first, then information, then reporting.",
+      "id": "s7"
+    },
+    {
+      "type": "checklist",
+      "title": "Make a crash kit",
+      "items": [
+        "Keep your license, registration and insurance card in the car",
+        "Save your insurance company's claims number in your phone",
+        "Keep a pen and paper in the glove box",
+        "Know your state's crash reporting rules"
+      ],
+      "id": "s8"
+    },
+    {
+      "type": "callout",
+      "style": "mistakes",
+      "title": "",
+      "body": "- Leaving the scene.\n- Standing in traffic to look at damage.\n- Not getting the other driver's insurance information.\n- Waiting too long to tell your insurance company.",
+      "id": "s9"
+    },
+    {
+      "type": "text",
+      "body": "## Knowledge check\n\nAnswer the questions below. You get feedback on every answer, and you can try again.",
+      "id": "s10"
+    },
+    {
+      "type": "true_false",
+      "statement": "Leaving the scene of a crash you were involved in is against the law.",
+      "answer": true,
+      "explanation": "Right. It is called a hit-and-run.",
+      "id": "s11"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "You hit a parked car and cannot find the owner. What should you do?",
+      "options": [
+        {
+          "text": "Leave a note with your name, phone number and address, and report it",
+          "correct": true,
+          "explanation": "Right. That is what California's handbook says."
+        },
+        {
+          "text": "Drive away",
+          "correct": false,
+          "explanation": "That is a hit-and-run."
+        },
+        {
+          "text": "Wait a few minutes, then leave",
+          "correct": false,
+          "explanation": "Leave a note and report it."
+        }
+      ],
+      "id": "s12"
+    },
+    {
+      "type": "true_false",
+      "statement": "Every state has the same crash reporting rules.",
+      "answer": false,
+      "explanation": "Rules vary. California's 10-day DMV rule is one example.",
+      "id": "s13"
+    },
+    {
+      "type": "reflection",
+      "prompt": "Where do you keep your insurance card, and does everyone who drives your car know?",
+      "id": "s14"
+    }
+  ],
+  "sources": [
+    "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/financial-responsibility-insurance-requirements-and-collisions/",
+    "https://www.michigan.gov/sos/-/media/Project/Websites/sos/Resources/Forms-and-publications/WEDMK/WEDMK.pdf?rev=1d5d149168ab42f899e9eaa720457043",
+    "https://www.usa.gov/state-motor-vehicle-services"
+  ],
+  "review_date": "2026-12-12",
+  "keywords": "car crash accident collision insurance claim report hit and run"
+}

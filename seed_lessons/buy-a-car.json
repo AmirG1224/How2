@@ -1,0 +1,243 @@
+{
+  "slug": "buy-a-car",
+  "category": "Cars & Transportation",
+  "title": "How2 Buy a Car and Know the Total Cost",
+  "description": "Look past the monthly payment: price, loan terms, add-ons and the paperwork.",
+  "minutes": 14,
+  "difficulty": "Intermediate",
+  "audience": "Teens and young adults (about 15 to 24)",
+  "objectives": [
+    "Compare car loans using APR and total cost, not just the monthly payment",
+    "Know which terms and add-ons you can negotiate",
+    "Check the loan paperwork before you sign"
+  ],
+  "vocabulary": [
+    {
+      "term": "APR",
+      "definition": "Annual percentage rate: the yearly cost of borrowing, including interest and some fees."
+    },
+    {
+      "term": "Loan term",
+      "definition": "How many months you have to pay back a loan."
+    },
+    {
+      "term": "Preapproval",
+      "definition": "A loan offer from a bank or credit union before you shop."
+    },
+    {
+      "term": "Add-on",
+      "definition": "An optional product, like an extended warranty or GAP insurance, sold with a car or loan."
+    },
+    {
+      "term": "Negative equity",
+      "definition": "Owing more on a car loan than the car is worth."
+    },
+    {
+      "term": "Total of payments",
+      "definition": "The sum of every payment you will make over the loan."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "body": "## Quick explanation\n\nThe price of a car is only the start. The CFPB says negotiating the loan terms and add-ons, not just the price, can save you hundreds or even thousands of dollars. Owning a car also means paying for insurance, gas, maintenance and registration.",
+      "id": "s1"
+    },
+    {
+      "type": "text",
+      "body": "## Why it matters\n\nA low monthly payment can hide a long loan with a lot of interest. Knowing the total cost helps you pick a car you can really afford.",
+      "id": "s2"
+    },
+    {
+      "type": "flashcards",
+      "title": "Flashcards: key words",
+      "id": "s3"
+    },
+    {
+      "type": "text",
+      "body": "## Step by step\n\n**1. Set your budget.** Include the monthly payment plus insurance, gas, maintenance and registration. Get an insurance quote before you buy.\n\n**2. Get preapproved.** The CFPB suggests comparing quotes from several lenders before you go to the dealership. A preapproval from a bank or credit union lets you compare the dealer's offer.\n\n**3. Compare total cost, not just the payment.** A shorter loan term costs less overall. A longer loan lowers the monthly payment, but you pay more interest and risk owing more than the car is worth.",
+      "id": "s4"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Two loans have the same APR. One is 48 months, one is 72 months. Which costs less in total interest?",
+      "options": [
+        {
+          "text": "The 48-month loan",
+          "correct": true,
+          "explanation": "Right. A shorter term means less interest overall, even though each payment is higher."
+        },
+        {
+          "text": "The 72-month loan",
+          "correct": false,
+          "explanation": "Lower payments, but more payments, so more total interest."
+        },
+        {
+          "text": "They cost the same",
+          "correct": false,
+          "explanation": "The longer loan charges interest for more months."
+        }
+      ],
+      "id": "s5"
+    },
+    {
+      "type": "text",
+      "body": "**4. Know what is optional.** The CFPB says add-ons like extended warranties, GAP insurance, credit insurance, window tinting and wheel protection are optional, and their price is negotiable. Adding them to the loan raises both your payment and the amount you borrow.\n\n**5. Ask about a prepayment penalty.** It is a fee for paying off the loan early. You can ask to have it removed.\n\n**6. Check the paperwork.** The federal Truth in Lending Act requires lenders to give you written disclosures, including the APR, finance charge, amount financed and total of payments. Never sign a blank or partly filled-in form, and get copies of everything.",
+      "id": "s6"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each loan term to what it means.",
+      "pairs": [
+        {
+          "term": "APR",
+          "definition": "Yearly cost of borrowing, including some fees"
+        },
+        {
+          "term": "Finance charge",
+          "definition": "Total interest and certain fees over the loan"
+        },
+        {
+          "term": "Amount financed",
+          "definition": "How much you are borrowing"
+        },
+        {
+          "term": "Total of payments",
+          "definition": "Everything you will pay by the end"
+        }
+      ],
+      "explanation": "These all appear on the Truth in Lending disclosure.",
+      "id": "s7"
+    },
+    {
+      "type": "text",
+      "body": "## Worked example\n\n**Example numbers only.** Loan A: $350 a month for 48 months. Loan B: $270 a month for 72 months.",
+      "id": "s8"
+    },
+    {
+      "type": "fill_blank",
+      "prompt": "What is the total of payments for Loan B, in dollars?",
+      "kind": "number",
+      "answer": 19440,
+      "tolerance": 0,
+      "explanation": "$270 × 72 = $19,440. Loan A is $350 × 48 = $16,800, so Loan B costs $2,640 more even though its payment is lower.",
+      "id": "s9"
+    },
+    {
+      "type": "scenario",
+      "title": "In the finance office",
+      "nodes": [
+        {
+          "text": "The dealer offers you a lower monthly payment by stretching the loan to 84 months and adding an extended warranty.",
+          "choices": [
+            {
+              "label": "Take it, the payment is lower",
+              "feedback": "The total cost goes up, and you may owe more than the car is worth for longer.",
+              "next": 1
+            },
+            {
+              "label": "Ask for the total of payments and the price of the warranty on its own",
+              "feedback": "Good. Then you can compare offers and decide if the warranty is worth it.",
+              "next": 2
+            }
+          ]
+        },
+        {
+          "text": "Months later you learn you will pay thousands more in interest and fees than you planned.",
+          "choices": []
+        },
+        {
+          "text": "You see the real cost, decline the add-on and choose a shorter loan you can afford.",
+          "choices": []
+        }
+      ],
+      "id": "s10"
+    },
+    {
+      "type": "checklist",
+      "title": "Try it at home",
+      "items": [
+        "List the monthly costs of owning a car besides the payment",
+        "Get an insurance quote for a car you like",
+        "Check a bank or credit union auto loan rate",
+        "Download the CFPB's auto loan shopping sheet"
+      ],
+      "id": "s11"
+    },
+    {
+      "type": "callout",
+      "style": "mistakes",
+      "title": "",
+      "body": "- Shopping only by monthly payment.\n- Going to a dealer without a loan offer to compare.\n- Saying yes to add-ons without knowing their price.\n- Signing before reading the Truth in Lending disclosure.",
+      "id": "s12"
+    },
+    {
+      "type": "text",
+      "body": "## Knowledge check\n\nAnswer the questions below. You get feedback on every answer, and you can try again.",
+      "id": "s13"
+    },
+    {
+      "type": "true_false",
+      "statement": "Add-ons like extended warranties are required to get a car loan.",
+      "answer": false,
+      "explanation": "The CFPB says add-ons are optional, and their price is negotiable.",
+      "id": "s14"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What should you do if a dealer asks you to sign a form with blanks?",
+      "options": [
+        {
+          "text": "Decline until it is filled in",
+          "correct": true,
+          "explanation": "Right. The CFPB says to decline signing blank or partly filled-in forms."
+        },
+        {
+          "text": "Sign it to save time",
+          "correct": false,
+          "explanation": "Blanks can be filled with terms you did not agree to."
+        },
+        {
+          "text": "Sign it but take a photo",
+          "correct": false,
+          "explanation": "Do not sign until every blank is filled in."
+        }
+      ],
+      "id": "s15"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Why does a longer car loan increase risk?",
+      "options": [
+        {
+          "text": "You pay more interest and may owe more than the car is worth for longer",
+          "correct": true,
+          "explanation": "Right. That is called negative equity."
+        },
+        {
+          "text": "It always has a higher APR",
+          "correct": false,
+          "explanation": "Not always, but you pay interest for more months."
+        },
+        {
+          "text": "It shortens your warranty",
+          "correct": false,
+          "explanation": "The loan length and warranty are separate."
+        }
+      ],
+      "id": "s16"
+    },
+    {
+      "type": "reflection",
+      "prompt": "What is the most you could spend each month on a car, including insurance and gas?",
+      "id": "s17"
+    }
+  ],
+  "sources": [
+    "https://www.consumerfinance.gov/consumer-tools/auto-loans/",
+    "https://www.consumerfinance.gov/ask-cfpb/what-things-can-i-negotiate-when-shopping-for-a-car-or-auto-loan-en-2132/",
+    "https://www.consumerfinance.gov/ask-cfpb/what-should-i-know-before-i-finalize-a-car-or-auto-loan-en-2131/"
+  ],
+  "review_date": "2026-12-12",
+  "keywords": "car buying auto loan APR dealer total cost add-ons warranty"
+}
