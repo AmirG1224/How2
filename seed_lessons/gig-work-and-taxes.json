@@ -1,0 +1,210 @@
+{
+  "slug": "gig-work-and-taxes",
+  "category": "Careers & Jobs",
+  "title": "How2 Handle Gig Work and 1099 Taxes",
+  "description": "Delivery, rideshare and freelance income: what is taxable, self-employment tax and saving for taxes.",
+  "minutes": 14,
+  "difficulty": "Intermediate",
+  "audience": "Teens and young adults (about 15 to 24)",
+  "objectives": [
+    "Explain how gig work is different from being an employee",
+    "Know that all gig income is taxable, with or without a 1099",
+    "Plan for self-employment tax and estimated tax payments"
+  ],
+  "vocabulary": [
+    {
+      "term": "Gig economy",
+      "definition": "Work where people earn income providing on-demand services or goods, often through an app or website."
+    },
+    {
+      "term": "Independent contractor",
+      "definition": "A worker who is self-employed, not an employee. No taxes are withheld from their pay."
+    },
+    {
+      "term": "Form 1099",
+      "definition": "A tax form that reports certain income, like 1099-NEC or 1099-K."
+    },
+    {
+      "term": "Self-employment tax",
+      "definition": "Social Security and Medicare tax for people who work for themselves."
+    },
+    {
+      "term": "Estimated tax",
+      "definition": "Tax payments made during the year when no tax is withheld from income."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "body": "## Quick explanation\n\nThe IRS says gig work is activity where people earn income providing on-demand work, services or goods, often through an app or website. Gig workers are usually **independent contractors**, not employees, so no tax is taken out of their pay.",
+      "id": "s1"
+    },
+    {
+      "type": "text",
+      "body": "## Why it matters\n\nMany new gig workers are surprised by a tax bill. Knowing the rules helps you save enough and avoid penalties. This lesson is general education, not tax advice.",
+      "id": "s2"
+    },
+    {
+      "type": "flashcards",
+      "title": "Flashcards: key words",
+      "id": "s3"
+    },
+    {
+      "type": "text",
+      "body": "## Step by step\n\n**1. Know that it is all taxable.** The IRS says you must report gig income on a tax return even if it is from part-time, temporary or side work; not reported on a form like a 1099-K, 1099-MISC, 1099-NEC or W-2; or paid in cash, property, goods or virtual currency.\n\n**2. Understand self-employment tax.** The self-employment tax rate is **15.3%**: 12.4% for Social Security and 2.9% for Medicare. You generally must pay it if your net earnings from self-employment are **$400 or more**.\n\n**3. Keep records.** Track your income and business expenses, like miles driven for work, in an app or spreadsheet.",
+      "id": "s4"
+    },
+    {
+      "type": "true_false",
+      "statement": "If you do not get a 1099, you do not have to report your gig income.",
+      "answer": false,
+      "explanation": "The IRS says you must report it even if it is not on a form.",
+      "id": "s5"
+    },
+    {
+      "type": "text",
+      "body": "**4. Plan for estimated taxes.** The IRS says you generally have to make estimated tax payments if you expect to owe **$1,000 or more** when you file. You can pay during the year, as long as enough is paid by the end of each quarter.\n\n**5. Set money aside.** Save part of each payment in a separate account for taxes.\n\n**6. Know employee vs. contractor.** The Department of Labor explains that when someone is really an employee, they must be paid at least minimum wage and overtime under federal law. If you think you are misclassified, you can contact the Department of Labor.",
+      "id": "s6"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each number to its meaning, from the IRS.",
+      "pairs": [
+        {
+          "term": "15.3%",
+          "definition": "Self-employment tax rate"
+        },
+        {
+          "term": "$400",
+          "definition": "Net self-employment earnings that generally trigger self-employment tax"
+        },
+        {
+          "term": "$1,000",
+          "definition": "Expected tax owed that generally means estimated payments"
+        },
+        {
+          "term": "2.9%",
+          "definition": "Medicare part of self-employment tax"
+        }
+      ],
+      "explanation": "Check IRS.gov each year, because rules and amounts can change.",
+      "id": "s7"
+    },
+    {
+      "type": "text",
+      "body": "## Worked example\n\n**Example numbers only.** You earn **$3,000** in net self-employment earnings from deliveries.",
+      "id": "s8"
+    },
+    {
+      "type": "fill_blank",
+      "prompt": "Using the 15.3% rate on the full $3,000 as a rough example, about how many dollars is that?",
+      "kind": "number",
+      "answer": 459,
+      "tolerance": 1,
+      "explanation": "$3,000 × 0.153 = $459. The real calculation has more steps, and income tax may be owed too, so use IRS tools or a tax professional.",
+      "id": "s9"
+    },
+    {
+      "type": "text",
+      "body": "## Try it yourself\n\nUse the savings tool to plan a tax fund. **The numbers are an example**; change them to match your own gig income. Nothing you type leaves this page.",
+      "id": "s10"
+    },
+    {
+      "type": "calculator",
+      "tool": "savings",
+      "values": {
+        "goal": 900,
+        "current": 0,
+        "monthly": 150
+      },
+      "id": "s11"
+    },
+    {
+      "type": "checklist",
+      "title": "Try it at home",
+      "items": [
+        "Start a simple log of gig income and expenses",
+        "Open a separate savings account or bucket for taxes",
+        "Read the IRS Gig Economy Tax Center",
+        "Mark the estimated tax due dates on your calendar"
+      ],
+      "id": "s12"
+    },
+    {
+      "type": "callout",
+      "style": "mistakes",
+      "title": "",
+      "body": "- Thinking income without a 1099 is not taxable.\n- Spending everything and having nothing saved for taxes.\n- Not tracking expenses like work miles.\n- Forgetting state taxes, which vary.",
+      "id": "s13"
+    },
+    {
+      "type": "text",
+      "body": "## Knowledge check\n\nAnswer the questions below. You get feedback on every answer, and you can try again.",
+      "id": "s14"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which gig income must be reported on a tax return?",
+      "options": [
+        {
+          "text": "All of it, including cash and income without a 1099",
+          "correct": true,
+          "explanation": "Right."
+        },
+        {
+          "text": "Only income over $10,000",
+          "correct": false,
+          "explanation": "The IRS says to report gig income from part-time or side work too."
+        },
+        {
+          "text": "Only income on a 1099",
+          "correct": false,
+          "explanation": "Report it even if it is not on a form."
+        }
+      ],
+      "id": "s15"
+    },
+    {
+      "type": "true_false",
+      "statement": "No tax is usually withheld from independent contractor pay.",
+      "answer": true,
+      "explanation": "Right. That is why saving for taxes matters.",
+      "id": "s16"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What is the self-employment tax rate?",
+      "options": [
+        {
+          "text": "15.3%",
+          "correct": true,
+          "explanation": "Right: 12.4% Social Security plus 2.9% Medicare."
+        },
+        {
+          "text": "7.65%",
+          "correct": false,
+          "explanation": "That is the employee share of Social Security and Medicare."
+        },
+        {
+          "text": "0%",
+          "correct": false,
+          "explanation": "Self-employed people pay both parts."
+        }
+      ],
+      "id": "s17"
+    },
+    {
+      "type": "reflection",
+      "prompt": "If you did gig work, how much of each payment would you set aside for taxes?",
+      "id": "s18"
+    }
+  ],
+  "sources": [
+    "https://www.irs.gov/businesses/gig-economy-tax-center",
+    "https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes",
+    "https://www.irs.gov/businesses/small-businesses-self-employed/estimated-taxes",
+    "https://www.dol.gov/agencies/whd/flsa/misclassification"
+  ],
+  "review_date": "2026-12-12",
+  "keywords": "gig work 1099 self-employment tax independent contractor rideshare delivery freelance estimated taxes"
+}

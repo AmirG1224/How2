@@ -1,0 +1,198 @@
+{
+  "slug": "workplace-rights-for-young-workers",
+  "category": "Careers & Jobs",
+  "title": "How2 Know Your Workplace Rights",
+  "description": "Minimum wage, work hours for teens and your right to a fair, safe workplace.",
+  "minutes": 12,
+  "difficulty": "Beginner",
+  "audience": "Teens and young adults (about 15 to 24)",
+  "objectives": [
+    "Know the federal minimum wage and that states can set higher ones",
+    "Know the federal hour limits for 14- and 15-year-olds",
+    "Know your rights against discrimination, harassment and retaliation"
+  ],
+  "vocabulary": [
+    {
+      "term": "Minimum wage",
+      "definition": "The lowest hourly pay an employer can legally pay most workers."
+    },
+    {
+      "term": "Hazardous job",
+      "definition": "A job the Secretary of Labor has declared too dangerous for workers under 18."
+    },
+    {
+      "term": "Discrimination",
+      "definition": "Treating someone unfairly because of things like race, sex, religion or disability."
+    },
+    {
+      "term": "Harassment",
+      "definition": "Unwelcome conduct based on race, sex, religion or other protected traits."
+    },
+    {
+      "term": "Retaliation",
+      "definition": "Punishing someone for reporting discrimination or helping someone else report it."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "body": "## Quick explanation\n\nFederal law protects young workers. The U.S. Department of Labor sets minimum pay and limits the jobs and hours for workers under 18. The EEOC protects workers from discrimination, harassment and retaliation. States also have rules, and employers must follow both. This lesson is general education, not legal advice.",
+      "id": "s1"
+    },
+    {
+      "type": "text",
+      "body": "## Why it matters\n\nKnowing your rights helps you spot when something is wrong and get help.",
+      "id": "s2"
+    },
+    {
+      "type": "flashcards",
+      "title": "Flashcards: key words",
+      "id": "s3"
+    },
+    {
+      "type": "text",
+      "body": "## Step by step\n\n**1. Know the minimum wage.** The federal minimum wage is **$7.25 an hour**. Many states have their own minimum wage laws, and employers must follow both. Check your state's rate.\n\n**2. Know the hour limits if you are 14 or 15.** Under federal rules, you can only work outside school hours, and not:\n- More than 3 hours on a school day, including Friday\n- More than 18 hours in a school week\n- More than 8 hours on a non-school day\n- More than 40 hours in a non-school week\n- Before 7 a.m. or after 7 p.m. (9 p.m. from June 1 through Labor Day)\n\n**3. If you are 16 or 17.** Federal rules let you work unlimited hours in any job that has not been declared hazardous. Your state may have more limits.",
+      "id": "s4"
+    },
+    {
+      "type": "fill_blank",
+      "prompt": "Under federal rules, what is the most hours a 15-year-old can work in a week when school is in session?",
+      "kind": "number",
+      "answer": 18,
+      "tolerance": 0,
+      "explanation": "18 hours in a school week. Your state may have stricter rules.",
+      "id": "s5"
+    },
+    {
+      "type": "text",
+      "body": "**4. Know your EEOC rights.** For employers with at least 15 employees, you have the right to work free of discrimination and harassment based on race, color, religion, sex (including pregnancy, sexual orientation and transgender status), national origin, disability, age (40 or older) or genetic information.\n\n**5. You can complain without punishment.** Your employer cannot punish you for reporting job discrimination or helping someone else report it.\n\n**6. Get help.** Talk to a trusted adult or supervisor. Contact the Department of Labor about pay or hours, or the EEOC about discrimination.",
+      "id": "s6"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match the problem to the agency that can help.",
+      "pairs": [
+        {
+          "term": "Not being paid minimum wage",
+          "definition": "Department of Labor: pay problems"
+        },
+        {
+          "term": "Working too many hours at 15",
+          "definition": "Department of Labor: youth hour rules"
+        },
+        {
+          "term": "Harassment because of your religion",
+          "definition": "EEOC: harassment"
+        },
+        {
+          "term": "Punished for reporting discrimination",
+          "definition": "EEOC: retaliation"
+        }
+      ],
+      "explanation": "States also have their own labor agencies.",
+      "id": "s7"
+    },
+    {
+      "type": "scenario",
+      "title": "Late shift",
+      "nodes": [
+        {
+          "text": "You are 15. It is a school night, and your manager asks you to stay until 9:30 p.m.",
+          "choices": [
+            {
+              "label": "Stay, the manager asked",
+              "feedback": "Federal rules say 14- and 15-year-olds cannot work after 7 p.m. on school nights during the school year.",
+              "next": 1
+            },
+            {
+              "label": "Politely say you cannot work past 7 p.m. on school nights",
+              "feedback": "Right. If it keeps happening, talk to a trusted adult or the Department of Labor.",
+              "next": 2
+            }
+          ]
+        },
+        {
+          "text": "That breaks federal hour rules for your age. You can say no and get help.",
+          "choices": []
+        },
+        {
+          "text": "You followed the rules. Knowing them protects you.",
+          "choices": []
+        }
+      ],
+      "id": "s8"
+    },
+    {
+      "type": "checklist",
+      "title": "Try it at home",
+      "items": [
+        "Look up your state's minimum wage",
+        "Check your state's rules for working teens",
+        "Find the EEOC youth website",
+        "Write down who you would talk to if something felt wrong at work"
+      ],
+      "id": "s9"
+    },
+    {
+      "type": "callout",
+      "style": "mistakes",
+      "title": "",
+      "body": "- Assuming your manager always knows the youth labor rules.\n- Not tracking your hours and pay.\n- Staying quiet about harassment because you fear being fired.\n- Taking a dangerous job that is not allowed for your age.",
+      "id": "s10"
+    },
+    {
+      "type": "text",
+      "body": "## Knowledge check\n\nAnswer the questions below. You get feedback on every answer, and you can try again.",
+      "id": "s11"
+    },
+    {
+      "type": "true_false",
+      "statement": "The federal minimum wage is $7.25 an hour, and states can set their own.",
+      "answer": true,
+      "explanation": "Right. Employers must follow both.",
+      "id": "s12"
+    },
+    {
+      "type": "true_false",
+      "statement": "Your employer can punish you for reporting discrimination.",
+      "answer": false,
+      "explanation": "That is retaliation, and it is illegal.",
+      "id": "s13"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What can 16- and 17-year-olds do under federal rules?",
+      "options": [
+        {
+          "text": "Work unlimited hours in jobs not declared hazardous",
+          "correct": true,
+          "explanation": "Right. States may add more limits."
+        },
+        {
+          "text": "Work any job, including hazardous ones",
+          "correct": false,
+          "explanation": "Hazardous jobs are off-limits until 18."
+        },
+        {
+          "text": "Only work on weekends",
+          "correct": false,
+          "explanation": "Federal rules do not limit hours at 16 and 17."
+        }
+      ],
+      "id": "s14"
+    },
+    {
+      "type": "reflection",
+      "prompt": "What would you do if a job asked you to break one of these rules?",
+      "id": "s15"
+    }
+  ],
+  "sources": [
+    "https://www.dol.gov/agencies/whd/minimum-wage",
+    "https://www.dol.gov/agencies/whd/YouthRules/young-workers/non-ag-14-15",
+    "https://www.dol.gov/agencies/whd/YouthRules/young-workers/non-ag-16-17",
+    "https://www.eeoc.gov/youth/your-rights"
+  ],
+  "review_date": "2026-12-12",
+  "keywords": "workplace rights young workers minimum wage child labor hours discrimination harassment EEOC"
+}

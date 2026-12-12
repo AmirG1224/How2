@@ -1,0 +1,169 @@
+{
+  "slug": "write-a-professional-email",
+  "category": "Careers & Jobs",
+  "title": "How2 Write a Professional Email",
+  "description": "Clear subject, polite greeting, short message: emails that employers take seriously.",
+  "minutes": 8,
+  "difficulty": "Beginner",
+  "audience": "Teens and young adults (about 15 to 24)",
+  "objectives": [
+    "Write a clear subject line and greeting",
+    "Keep a message short, polite and specific",
+    "Write a thank-you email after an interview"
+  ],
+  "vocabulary": [
+    {
+      "term": "Subject line",
+      "definition": "The short title of an email that says what it is about."
+    },
+    {
+      "term": "Greeting",
+      "definition": "The opening line, like \"Dear Ms. Lee\" or \"Hello Mr. Ortiz.\""
+    },
+    {
+      "term": "Signature",
+      "definition": "Your name and contact information at the end of an email."
+    },
+    {
+      "term": "Tone",
+      "definition": "How your writing sounds: friendly, formal, rushed or rude."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "body": "## Quick explanation\n\nA professional email has a clear subject, a polite greeting, a short message, a closing and your name. California's Employment Development Department suggests a thank-you email as one way to follow up after an interview.",
+      "id": "s1"
+    },
+    {
+      "type": "text",
+      "body": "## Why it matters\n\nEmails are often your first impression with an employer, teacher or landlord. Clear, polite emails get better answers.",
+      "id": "s2"
+    },
+    {
+      "type": "flashcards",
+      "title": "Flashcards: key words",
+      "id": "s3"
+    },
+    {
+      "type": "text",
+      "body": "## Step by step\n\n**1. Use a professional email address.** Ideally a version of your name.\n\n**2. Write a clear subject line.** For example: \"Thank you: Cashier interview on May 3.\"\n\n**3. Start with a greeting.** \"Dear Ms. Lee,\" or \"Hello Mr. Ortiz,\". If you do not know the name, \"Hello,\" works.\n\n**4. Keep it short.** Say why you are writing in the first sentence. Use short paragraphs.",
+      "id": "s4"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which subject line is best?",
+      "options": [
+        {
+          "text": "\"Thank you: Cashier interview on May 3\"",
+          "correct": true,
+          "explanation": "Right. It says exactly what the email is about."
+        },
+        {
+          "text": "\"hey\"",
+          "correct": false,
+          "explanation": "It tells the reader nothing."
+        },
+        {
+          "text": "No subject",
+          "correct": false,
+          "explanation": "Emails without a subject are easy to ignore."
+        }
+      ],
+      "id": "s5"
+    },
+    {
+      "type": "text",
+      "body": "**5. Be polite and specific.** Say please and thank you. Include details like dates, times or the job title.\n\n**6. Close and sign.** End with \"Thank you,\" or \"Best regards,\" then your full name and phone number.\n\n**7. Proofread before you send.** Check spelling, the recipient's name and any attachments.",
+      "id": "s6"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the parts of an email in order.",
+      "items": [
+        "Subject line",
+        "Greeting",
+        "Main message",
+        "Closing",
+        "Your name and phone number"
+      ],
+      "explanation": "Every professional email follows this shape.",
+      "id": "s7"
+    },
+    {
+      "type": "text",
+      "body": "## Worked example\n\n**Subject:** Thank you: Cashier interview on May 3\n\nDear Ms. Lee,\n\nThank you for meeting with me today about the cashier position. I enjoyed learning about your team, and I am excited about the chance to help customers at your store.\n\nPlease let me know if you need anything else from me.\n\nThank you,\nJordan Rivera\n(555) 555-0100",
+      "id": "s8"
+    },
+    {
+      "type": "checklist",
+      "title": "Try it at home",
+      "items": [
+        "Create or choose a professional email address",
+        "Write a practice thank-you email",
+        "Add a signature with your name and phone number",
+        "Read it out loud before sending"
+      ],
+      "id": "s9"
+    },
+    {
+      "type": "callout",
+      "style": "mistakes",
+      "title": "",
+      "body": "- Using slang, emojis or all capital letters.\n- Leaving the subject line empty.\n- Writing one long paragraph.\n- Spelling the reader's name wrong.",
+      "id": "s10"
+    },
+    {
+      "type": "text",
+      "body": "## Knowledge check\n\nAnswer the questions below. You get feedback on every answer, and you can try again.",
+      "id": "s11"
+    },
+    {
+      "type": "true_false",
+      "statement": "A professional email should start by saying why you are writing.",
+      "answer": true,
+      "explanation": "Right. Get to the point in the first sentence.",
+      "id": "s12"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What should go at the end of the email?",
+      "options": [
+        {
+          "text": "A closing and your name and phone number",
+          "correct": true,
+          "explanation": "Right."
+        },
+        {
+          "text": "Nothing",
+          "correct": false,
+          "explanation": "Sign it so they know who wrote it and how to reach you."
+        },
+        {
+          "text": "A list of emojis",
+          "correct": false,
+          "explanation": "Keep it professional."
+        }
+      ],
+      "id": "s13"
+    },
+    {
+      "type": "true_false",
+      "statement": "It is fine to send an email without reading it over.",
+      "answer": false,
+      "explanation": "Proofread for spelling, names and attachments.",
+      "id": "s14"
+    },
+    {
+      "type": "reflection",
+      "prompt": "Who is one person you could practice sending a professional email to?",
+      "id": "s15"
+    }
+  ],
+  "sources": [
+    "https://edd.ca.gov/en/jobs_and_training/step-6-interview/",
+    "https://edd.ca.gov/en/jobs_and_training/step-5-apply/"
+  ],
+  "review_date": "2026-12-12",
+  "keywords": "professional email communication writing thank you job career"
+}

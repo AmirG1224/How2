@@ -1,0 +1,199 @@
+{
+  "slug": "job-applications-and-new-hire-forms",
+  "category": "Careers & Jobs",
+  "title": "How2 Fill Out Job Applications and New-Hire Forms",
+  "description": "Get your information ready, apply carefully and understand the W-4 and I-9.",
+  "minutes": 12,
+  "difficulty": "Beginner",
+  "audience": "Teens and young adults (about 15 to 24)",
+  "objectives": [
+    "Gather the information job applications ask for",
+    "Explain what Form W-4 and Form I-9 are for",
+    "Spot red flags for job scams"
+  ],
+  "vocabulary": [
+    {
+      "term": "Form W-4",
+      "definition": "An IRS form you give your employer so it can withhold the right amount of federal income tax from your pay."
+    },
+    {
+      "term": "Form I-9",
+      "definition": "A form used to verify the identity and work authorization of every person hired in the U.S."
+    },
+    {
+      "term": "Withholding",
+      "definition": "Money your employer takes out of your pay and sends to the government for taxes."
+    },
+    {
+      "term": "Direct deposit",
+      "definition": "Having your pay sent straight to your bank account."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "body": "## Quick explanation\n\nApplying for a job means filling out an application with your personal information and work history. Once you are hired, you complete new-hire forms, including the IRS **Form W-4** and the **Form I-9**.",
+      "id": "s1"
+    },
+    {
+      "type": "text",
+      "body": "## Why it matters\n\nAccurate applications help you get hired. Correct new-hire forms help make sure the right amount of tax comes out of your pay and that you can legally start work.",
+      "id": "s2"
+    },
+    {
+      "type": "flashcards",
+      "title": "Flashcards: key words",
+      "id": "s3"
+    },
+    {
+      "type": "text",
+      "body": "## Step by step\n\n**1. Gather your information.** California's Employment Development Department says applications may ask for your name, birthday, address, email, phone number and Social Security number, plus contact information for past employers and supervisors.\n\n**2. Apply carefully.** Answer every question honestly. Check spelling before you submit.\n\n**3. Watch for scams.** Apply through the employer's official website. Never pay to get a job.",
+      "id": "s4"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "A \"recruiter\" asks you to pay a fee to get a job. What should you do?",
+      "options": [
+        {
+          "text": "Do not pay. Check the employer through its official website",
+          "correct": true,
+          "explanation": "Right. Do not pay to get a job or share banking details during an interview."
+        },
+        {
+          "text": "Pay it, that is normal",
+          "correct": false,
+          "explanation": "Paying to get a job is a common scam sign."
+        },
+        {
+          "text": "Send your bank login so they can set up direct deposit",
+          "correct": false,
+          "explanation": "Never share bank logins. Direct deposit forms come after you are hired, through the employer."
+        }
+      ],
+      "id": "s5"
+    },
+    {
+      "type": "text",
+      "body": "## After you are hired\n\n**4. Form W-4.** The IRS says to complete Form W-4 so your employer can withhold the correct federal income tax from your pay. Consider completing a new one each year and when your situation changes. The IRS Tax Withholding Estimator can help.\n\n**5. Form I-9.** USCIS says all U.S. employers must complete Form I-9 for every person they hire. You fill in your part and show your employer acceptable documents proving your identity and that you are allowed to work. Your employer examines the documents and records the information.\n\n**6. Other forms.** You may also fill out a state tax form and a direct deposit form.",
+      "id": "s6"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each form to its purpose.",
+      "pairs": [
+        {
+          "term": "Form W-4",
+          "definition": "Tells your employer how much federal income tax to withhold"
+        },
+        {
+          "term": "Form I-9",
+          "definition": "Verifies your identity and permission to work"
+        },
+        {
+          "term": "Direct deposit form",
+          "definition": "Sends your pay to your bank account"
+        },
+        {
+          "term": "Job application",
+          "definition": "Shares your information and work history before hiring"
+        }
+      ],
+      "explanation": "You fill out the application before hiring, and the others after.",
+      "id": "s7"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Who has to complete Form I-9?",
+      "options": [
+        {
+          "text": "Every person hired for a job in the U.S., including citizens",
+          "correct": true,
+          "explanation": "Right. Employers must complete it for every new hire."
+        },
+        {
+          "text": "Only people who were born in another country",
+          "correct": false,
+          "explanation": "USCIS says it applies to citizens and noncitizens alike."
+        },
+        {
+          "text": "Only managers",
+          "correct": false,
+          "explanation": "It is for every new hire."
+        }
+      ],
+      "id": "s8"
+    },
+    {
+      "type": "checklist",
+      "title": "Try it at home",
+      "items": [
+        "Make a list of your contact information and any past work or volunteer supervisors",
+        "Find where your Social Security card is kept safely",
+        "Look at the IRS page about Form W-4",
+        "Look up the Form I-9 list of acceptable documents on USCIS.gov"
+      ],
+      "id": "s9"
+    },
+    {
+      "type": "callout",
+      "style": "mistakes",
+      "title": "",
+      "body": "- Leaving parts of an application blank.\n- Sharing your Social Security number before you know the job is real.\n- Never updating your W-4 when your situation changes.\n- Forgetting to bring documents for the I-9 on your first day.",
+      "id": "s10"
+    },
+    {
+      "type": "text",
+      "body": "## Knowledge check\n\nAnswer the questions below. You get feedback on every answer, and you can try again.",
+      "id": "s11"
+    },
+    {
+      "type": "true_false",
+      "statement": "The W-4 tells your employer how much federal income tax to withhold.",
+      "answer": true,
+      "explanation": "Right.",
+      "id": "s12"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "When does the IRS suggest updating your W-4?",
+      "options": [
+        {
+          "text": "Each year and when your personal or financial situation changes",
+          "correct": true,
+          "explanation": "Right."
+        },
+        {
+          "text": "Never, once is enough",
+          "correct": false,
+          "explanation": "Your situation can change, so review it."
+        },
+        {
+          "text": "Only when you retire",
+          "correct": false,
+          "explanation": "Review it each year and after big changes."
+        }
+      ],
+      "id": "s13"
+    },
+    {
+      "type": "true_false",
+      "statement": "Paying a fee to get a job is a normal part of applying.",
+      "answer": false,
+      "explanation": "It is a common scam sign. Do not pay.",
+      "id": "s14"
+    },
+    {
+      "type": "reflection",
+      "prompt": "What documents would you need to gather before your first day at a new job?",
+      "id": "s15"
+    }
+  ],
+  "sources": [
+    "https://edd.ca.gov/en/jobs_and_training/step-5-apply/",
+    "https://www.irs.gov/forms-pubs/about-form-w-4",
+    "https://www.uscis.gov/i-9",
+    "https://www.irs.gov/individuals/tax-withholding-estimator"
+  ],
+  "review_date": "2026-12-12",
+  "keywords": "job application W-4 I-9 new hire paperwork taxes first job scams"
+}

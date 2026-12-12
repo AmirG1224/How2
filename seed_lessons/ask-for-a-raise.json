@@ -1,0 +1,179 @@
+{
+  "slug": "ask-for-a-raise",
+  "category": "Careers & Jobs",
+  "title": "How2 Ask for a Raise or Negotiate Pay",
+  "description": "Prepare your case, pick the right time and know your right to equal pay.",
+  "minutes": 12,
+  "difficulty": "Intermediate",
+  "audience": "Teens and young adults (about 15 to 24)",
+  "objectives": [
+    "Prepare evidence of your work for a pay conversation",
+    "Ask for a raise clearly and professionally",
+    "Know your right to equal pay and how a raise affects take-home pay"
+  ],
+  "vocabulary": [
+    {
+      "term": "Raise",
+      "definition": "An increase in your pay."
+    },
+    {
+      "term": "Negotiate",
+      "definition": "To discuss terms, like pay, to reach an agreement."
+    },
+    {
+      "term": "Performance review",
+      "definition": "A meeting where a manager discusses how well you are doing your job."
+    },
+    {
+      "term": "Equal Pay Act",
+      "definition": "A federal law requiring employers to pay men and women equally for the same work at the same workplace."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "body": "## Quick explanation\n\nAsking for a raise is a normal part of working. You are more likely to succeed if you prepare, show what you have done and choose a good time.",
+      "id": "s1"
+    },
+    {
+      "type": "text",
+      "body": "## Why it matters\n\nYour starting pay affects future raises. Asking clearly and politely can increase what you earn over time. Federal law also protects you from unfair pay differences.",
+      "id": "s2"
+    },
+    {
+      "type": "flashcards",
+      "title": "Flashcards: key words",
+      "id": "s3"
+    },
+    {
+      "type": "text",
+      "body": "## Step by step\n\n**1. Keep a list of your wins.** Write down extra tasks, compliments, training you finished and problems you solved.\n\n**2. Research pay.** Look at job postings for similar roles in your area. Check your state's minimum wage too.\n\n**3. Pick a good time.** A performance review, the end of a successful project or after you take on new duties are good times. Ask for a meeting instead of bringing it up in passing.",
+      "id": "s4"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "When is usually a good time to ask for a raise?",
+      "options": [
+        {
+          "text": "After you take on new responsibilities or during a review",
+          "correct": true,
+          "explanation": "Right. You have clear evidence then."
+        },
+        {
+          "text": "In the middle of a busy rush",
+          "correct": false,
+          "explanation": "Ask for a planned meeting instead."
+        },
+        {
+          "text": "Your first day",
+          "correct": false,
+          "explanation": "Build a record of good work first."
+        }
+      ],
+      "id": "s5"
+    },
+    {
+      "type": "text",
+      "body": "**4. Make your case.** Be specific: \"Since March, I have trained three new hires and covered extra shifts. I would like to discuss a raise to $X an hour.\"\n\n**5. Listen and stay professional.** If the answer is no, ask what you would need to do to earn a raise, and when you can talk again.\n\n**6. Know your rights.** The EEOC says employers cannot pay workers differently based on race, color, religion, sex, national origin, disability, age (40 or older) or genetic information. The Equal Pay Act requires employers to pay men and women equally for the same work at the same workplace.\n\n**7. Update your W-4 if needed.** A raise changes your pay, and the IRS Tax Withholding Estimator can help you check your withholding.",
+      "id": "s6"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the steps in order.",
+      "items": [
+        "List your accomplishments",
+        "Research pay for similar jobs",
+        "Ask for a meeting at a good time",
+        "Make a specific request",
+        "Listen and agree on next steps"
+      ],
+      "explanation": "Prepare, then ask, then follow up.",
+      "id": "s7"
+    },
+    {
+      "type": "text",
+      "body": "## Worked example\n\n**Example numbers only.** You earn **$15.00 an hour** and work **20 hours a week**. You get a raise to **$16.50**.",
+      "id": "s8"
+    },
+    {
+      "type": "fill_blank",
+      "prompt": "How much more do you earn per week before taxes, in dollars?",
+      "kind": "number",
+      "answer": 30,
+      "tolerance": 0,
+      "explanation": "$1.50 more per hour × 20 hours = $30 more per week, before taxes.",
+      "id": "s9"
+    },
+    {
+      "type": "checklist",
+      "title": "Try it at home",
+      "items": [
+        "Start a list of your accomplishments at work or school",
+        "Look up pay for a job you want in your area",
+        "Write one sentence asking for a raise",
+        "Practice the conversation with someone you trust"
+      ],
+      "id": "s10"
+    },
+    {
+      "type": "callout",
+      "style": "mistakes",
+      "title": "",
+      "body": "- Asking without any examples of your work.\n- Comparing yourself to a coworker instead of focusing on your own work.\n- Getting upset if the answer is no.\n- Never asking at all.",
+      "id": "s11"
+    },
+    {
+      "type": "text",
+      "body": "## Knowledge check\n\nAnswer the questions below. You get feedback on every answer, and you can try again.",
+      "id": "s12"
+    },
+    {
+      "type": "true_false",
+      "statement": "The Equal Pay Act requires equal pay for men and women doing the same work at the same workplace.",
+      "answer": true,
+      "explanation": "Right.",
+      "id": "s13"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Your manager says no to a raise right now. What is a good response?",
+      "options": [
+        {
+          "text": "Ask what you would need to do to earn one, and when you can revisit it",
+          "correct": true,
+          "explanation": "Right. It turns a no into a plan."
+        },
+        {
+          "text": "Quit on the spot",
+          "correct": false,
+          "explanation": "Stay professional and ask about next steps."
+        },
+        {
+          "text": "Complain to coworkers",
+          "correct": false,
+          "explanation": "Keep it professional."
+        }
+      ],
+      "id": "s14"
+    },
+    {
+      "type": "true_false",
+      "statement": "A raise can change how much tax is withheld from your paycheck.",
+      "answer": true,
+      "explanation": "Right. The IRS estimator can help you check your W-4.",
+      "id": "s15"
+    },
+    {
+      "type": "reflection",
+      "prompt": "What would you say to your manager to start a conversation about a raise?",
+      "id": "s16"
+    }
+  ],
+  "sources": [
+    "https://www.eeoc.gov/youth/pay-discrimination",
+    "https://www.dol.gov/agencies/whd/minimum-wage",
+    "https://www.irs.gov/individuals/tax-withholding-estimator"
+  ],
+  "review_date": "2026-12-12",
+  "keywords": "raise negotiate salary pay equal pay career job"
+}
