@@ -12,7 +12,7 @@ import { lessonPage } from "./pages/lesson.js";
 import { teachPage } from "./pages/teach.js";
 import { filterLessons, libraryPage } from "./pages/library.js";
 import { mountPlayer } from "./lessons/player.js";
-import { calculate, toolsPage } from "./tools/calculators.js";
+import { calculate, loadSaved, toolsPage } from "./tools/calculators.js";
 
 let renderVersion = 0;
 
@@ -42,7 +42,7 @@ export async function render() {
   else if (parts[0] === "lesson") content = lessonPage(Number(parts[1]));
   else if (path === "/saved") content = savedPage();
   else if (path === "/progress") content = progressPage();
-  else if (path === "/tools") content = toolsPage();
+  else if (parts[0] === "tools") content = toolsPage(parts[1]);
   else if (path === "/login" || path === "/signup") content = loginPage(path === "/signup");
   else if (path === "/onboarding") content = onboarding();
   else if (path === "/profile") content = profilePage();
@@ -59,6 +59,7 @@ export async function render() {
   document.title = ($("#main h1")?.textContent || "Life, figured out.") + " — How2";
   if ($("#results")) filterLessons();
   document.querySelectorAll(".calc").forEach(calculate);
+  loadSaved();
   quizBuilder();
   pathBuilder();
   blockBuilder();

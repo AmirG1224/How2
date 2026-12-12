@@ -5,6 +5,7 @@ import { bindAppEvents } from "./events.js";
 import { bindPlayerEvents } from "./lessons/player.js";
 import { render } from "./router.js";
 import { bindMealPlannerEvents } from "./tools/meal-planner.js";
+import { bindToolEvents } from "./tools/calculators.js";
 
 async function boot() {
   try {
@@ -25,5 +26,6 @@ bindAppEvents();
 boot();
 bindBuilderEvents();
 bindMealPlannerEvents();
+bindToolEvents();
 bindPlayerEvents();
 bindBlockEditorEvents();

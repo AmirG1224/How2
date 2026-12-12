@@ -3,7 +3,7 @@ from pathlib import Path
 from datetime import timedelta
 from flask import Flask, request, session, jsonify, g, abort, render_template
 from werkzeug.security import generate_password_hash, check_password_hash
-from blocks import BlockError, GRADED, validate_blocks, validate_lesson_extras, grade
+from blocks import BlockError, GRADED, TOOL_FIELDS, validate_blocks, validate_lesson_extras, grade
 
 ROOT = Path(__file__).parent
 state_dir = os.getenv('HOW2_STATE_DIR')
@@ -83,6 +83,7 @@ def init():
     CREATE TABLE IF NOT EXISTS settings(id INTEGER PRIMARY KEY CHECK(id=1),data TEXT);
     CREATE TABLE IF NOT EXISTS activity(id INTEGER PRIMARY KEY,user_id INTEGER,action TEXT,date TEXT DEFAULT CURRENT_TIMESTAMP);
     CREATE TABLE IF NOT EXISTS attempts(key TEXT PRIMARY KEY,count INTEGER,until REAL);
+    CREATE TABLE IF NOT EXISTS saved_tools(id INTEGER PRIMARY KEY,user_id INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,tool TEXT NOT NULL,name TEXT NOT NULL,inputs TEXT NOT NULL DEFAULT '{}',updated TEXT DEFAULT CURRENT_TIMESTAMP);
     CREATE TABLE IF NOT EXISTS lesson_progress(user_id INTEGER REFERENCES users(id) ON DELETE CASCADE,lesson_id INTEGER REFERENCES lessons(id),step_index INTEGER DEFAULT 0,answers TEXT DEFAULT '{}',score REAL,best_score REAL,started TEXT DEFAULT CURRENT_TIMESTAMP,updated TEXT DEFAULT CURRENT_TIMESTAMP,completed_at TEXT,PRIMARY KEY(user_id,lesson_id));
     ''')
     if 'auth_version' not in [r['name'] for r in rows('PRAGMA table_info(users)')]:
@@ -174,6 +175,47 @@ def learn(lid,action):
     elif action in ('answer','step','checklist','reflection','complete'):
         return jsonify(lesson_action(uid,lid,action,d))
     else: abort(404)
+    return jsonify(ok=True)
+
+MAX_SAVED_TOOLS=20
+def tool_inputs(v):
+    """Saved tool entries: a small JSON object of short strings/booleans, or lists of such rows."""
+    def cell(x): return isinstance(x,bool) or (isinstance(x,(int,float)) and not isinstance(x,bool)) or (isinstance(x,str) and len(x)<=200)
+    def key(k): return isinstance(k,str) and 0<len(k)<=40
+    if not isinstance(v,dict) or len(v)>40 or not all(key(k) for k in v): abort(400,'Those entries could not be saved.')
+    for x in v.values():
+        if isinstance(x,list):
+            if len(x)>20 or not all(isinstance(r,dict) and len(r)<=10 and all(key(k) and cell(c) for k,c in r.items()) for r in x): abort(400,'Those entries could not be saved.')
+        elif not cell(x): abort(400,'Those entries could not be saved.')
+    text=json.dumps(v)
+    if len(text)>20000: abort(400,'Those entries are too large to save.')
+    return text
+@app.get('/api/tools/saved')
+@require()
+def saved_tools():
+    out=rows('SELECT id,tool,name,inputs,updated FROM saved_tools WHERE user_id=? ORDER BY updated DESC,id DESC',(session['uid'],))
+    for r in out: r['inputs']=json.loads(r['inputs'])
+    return jsonify(saved=out)
+@app.post('/api/tools/saved')
+@require()
+def save_tool():
+    uid=session['uid']; d=data()
+    tool,name,sid=d.get('tool'),d.get('name'),d.get('id')
+    if tool not in TOOL_FIELDS: abort(400,'Unknown tool.')
+    if not isinstance(name,str) or not 1<=len(name.strip())<=60: abort(400,'Give these entries a name of 1 to 60 characters.')
+    inputs=tool_inputs(d.get('inputs'))
+    if sid is not None:
+        if isinstance(sid,bool) or not isinstance(sid,int): abort(400)
+        if not rows('SELECT id FROM saved_tools WHERE id=? AND user_id=? AND tool=?',(sid,uid,tool)): abort(404,'Those saved entries no longer exist.')
+        run('UPDATE saved_tools SET name=?,inputs=?,updated=CURRENT_TIMESTAMP WHERE id=? AND user_id=?',(name.strip(),inputs,sid,uid))
+        return jsonify(id=sid)
+    if rows('SELECT COUNT(*) n FROM saved_tools WHERE user_id=?',(uid,))[0]['n']>=MAX_SAVED_TOOLS: abort(400,f'You can save up to {MAX_SAVED_TOOLS}. Delete one to save another.')
+    return jsonify(id=run('INSERT INTO saved_tools(user_id,tool,name,inputs) VALUES(?,?,?,?)',(uid,tool,name.strip(),inputs)))
+@app.delete('/api/tools/saved/<int:sid>')
+@require()
+def delete_tool(sid):
+    if not db().execute('DELETE FROM saved_tools WHERE id=? AND user_id=?',(sid,session['uid'])).rowcount: abort(404)
+    db().commit()
     return jsonify(ok=True)
 
 def lesson_state(uid,lid):

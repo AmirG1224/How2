@@ -12,8 +12,18 @@ TYPES = ('text', 'callout', 'multiple_choice', 'true_false', 'ordering', 'matchi
 # Fields of the browser money tools a calculator block can pre-fill (see static/js/tools/calculators.js).
 TOOL_FIELDS = {
     'budget': ('income', 'housing', 'food', 'transport', 'utilities', 'other', 'savings'),
-    'savings': ('goal', 'current', 'monthly'),
+    'paycheck': ('rate', 'hours', 'salary', 'federal', 'state', 'ss', 'medicare'),
+    'savings': ('goal', 'current', 'monthly', 'rate'),
+    'emergency': ('costs', 'months', 'current', 'monthly'),
+    'debt': ('extra',),
+    'card': ('balance', 'apr', 'minPct', 'minFloor', 'fixed'),
+    'loan': ('principal', 'apr', 'term', 'insurance', 'gas', 'maintenance', 'registration'),
+    'rent': ('income', 'pct', 'first', 'deposit', 'fees', 'moving', 'other'),
     'apartment': ('rent', 'utilities', 'groceries', 'transport', 'internet', 'other'),
+    'hourly': ('hourly', 'yearly', 'hours', 'unpaid'),
+    'compound': ('monthly', 'rate', 'startA', 'startB', 'endAge'),
+    'unit': (),
+    'tip': ('bill', 'tipPct', 'people'),
 }
 VIDEO = re.compile(r'https://www\.youtube-nocookie\.com/embed/[A-Za-z0-9_-]+')
 MAX_BLOCKS = 60

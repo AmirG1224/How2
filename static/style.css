@@ -1572,6 +1572,217 @@ button.text-link {
   gap: 32px;
   flex-wrap: wrap;
 }
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+.calc [hidden] {
+  display: none !important;
+}
+.calc .form-grid label.field {
+  margin: 10px 0;
+}
+.rows {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 10px 14px 14px;
+  margin: 16px 0;
+}
+.rows legend {
+  font-weight: 700;
+  padding: 0 6px;
+}
+.trow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 12px;
+  align-items: end;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 6px;
+}
+.trow label.field {
+  flex: 1 1 130px;
+  margin: 8px 0;
+}
+.trow label.check {
+  flex: 1 1 130px;
+  margin: 8px 0 14px;
+  font-size: 13px;
+}
+.trow .text-link {
+  margin: 0 0 16px;
+  color: #a83232;
+}
+.rows [data-row-add] {
+  margin-top: 12px;
+}
+.kv {
+  margin: 0 0 12px;
+}
+.kv div {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  border-bottom: 1px solid #d9e2d3;
+  padding: 3px 0;
+}
+.kv dd {
+  margin: 0;
+  font-weight: 600;
+  text-align: right;
+}
+.warn {
+  color: #8a2b0f;
+  background: #fff3e8;
+  border-radius: 8px;
+  padding: 8px 12px;
+  margin: 10px 0 0;
+}
+.result p,
+.result-more p {
+  color: var(--ink);
+  font-size: 14px;
+}
+.result-more {
+  margin-top: 14px;
+}
+.table-wrap {
+  overflow-x: auto;
+  max-height: 420px;
+  margin: 10px 0;
+}
+.table-wrap table {
+  font-size: 13px;
+}
+.table-wrap caption {
+  text-align: left;
+  font-weight: 600;
+  padding: 4px 0;
+}
+.chart {
+  display: block;
+  width: 100%;
+  max-width: 560px;
+  height: auto;
+  margin: 12px 0;
+  font-size: 11px;
+  stroke-width: 1;
+}
+.chart text {
+  fill: var(--ink);
+  stroke: none;
+}
+.chart rect {
+  stroke: none;
+}
+.chart .s0,
+.legend .s0 {
+  fill: var(--primary);
+  stroke: var(--primary);
+  background: var(--primary);
+}
+.chart .s1,
+.legend .s1 {
+  fill: #0f766e;
+  stroke: #0f766e;
+  background: #0f766e;
+}
+.chart polyline[class] {
+  fill: none;
+  stroke-width: 2.5;
+}
+.chart .axis {
+  stroke: #b8c2bc;
+}
+.legend {
+  display: flex;
+  gap: 16px;
+  font-size: 13px;
+  margin: 12px 0 0;
+}
+.legend i {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border-radius: 3px;
+  margin-right: 6px;
+  vertical-align: -1px;
+}
+.explain {
+  margin-top: 16px;
+}
+.explain summary,
+.result-more summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+.tool-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 16px;
+}
+.tool-page,
+.tool-save {
+  margin-bottom: 24px;
+}
+.saved-tools {
+  list-style: none;
+  padding: 0;
+}
+.saved-tools li {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  padding: 6px 0;
+  border-bottom: 1px solid var(--line);
+}
+.saved-tools li > span {
+  flex: 1 1 160px;
+}
+.tool-cards {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 16px;
+  margin: 24px 0 45px;
+}
+.tool-card {
+  display: block;
+  height: 100%;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 20px;
+  color: var(--ink);
+  text-decoration: none;
+}
+.tool-card:hover {
+  border-color: var(--primary);
+}
+.tool-card h2 {
+  font-size: 18px;
+  margin: 0 0 6px;
+}
+.tool-card p {
+  color: var(--muted);
+  font-size: 13px;
+  margin: 0;
+}
+@media (max-width: 760px) {
+  .calc .form-grid {
+    grid-template-columns: 1fr;
+  }
+  .panel.calc {
+    padding: 18px;
+  }
+}
 @media print {
   #header,
   #footer,
@@ -1613,5 +1824,14 @@ button.text-link {
   .teach h2,
   .teach h3 {
     break-after: avoid;
+  }
+  body.print-one .panel:not(.printing):not(:has(.printing)),
+  body.print-one .notice,
+  body.print-one .page-head {
+    display: none !important;
+  }
+  .table-wrap {
+    max-height: none;
+    overflow: visible;
   }
 }

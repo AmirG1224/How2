@@ -2,7 +2,7 @@
 // The JSON lives in hidden textareas (name="blocks" | "objectives" | "vocabulary") that the
 // editor form submits; every input below writes straight back into that JSON.
 import { $, S, api, esc, toast } from "../core.js";
-import { TOOLS } from "../tools/calculators.js";
+import { TOOLS, prefill } from "../tools/calculators.js";
 
 const TYPE_LABELS = {
   text: "Text",
@@ -190,13 +190,12 @@ function input(name, path, kind, value, label, extra, ctx) {
     );
   }
   if (kind === "toolvalues") {
-    const tool = TOOLS[ctx.block.tool];
     return (
       `<fieldset class="field wide"><legend>${esc(label)} (leave blank for 0)</legend><div class="form-grid">` +
-      tool.fields
+      prefill(ctx.block.tool)
         .map(
-          ([l, k]) =>
-            `<label class="field">${esc(l)} ($)<input type="number" min="0" step="0.01" data-b="${ref(name, join(path, k))}" data-bk="money" value="${esc(value?.[k] ?? "")}"></label>`,
+          ([l, k, o = {}]) =>
+            `<label class="field">${esc(l)}${o.unit ? ` (${esc(o.unit)})` : ""}<input type="number" min="0" step="0.01" data-b="${ref(name, join(path, k))}" data-bk="money" value="${esc(value?.[k] ?? "")}"></label>`,
         )
         .join("") +
       `</div></fieldset>`

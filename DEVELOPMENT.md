@@ -37,10 +37,11 @@ Email delivery, self-service email verification, and email password recovery are
 .venv/bin/python -m unittest discover -s tests -v
 for f in $(find static/js -name "*.js"); do node --check "$f"; done
 node tests/grade.test.mjs
+node tests/finance.test.mjs
 curl --fail http://127.0.0.1:3000/api/catalog
 ```
 
-Tests use temporary databases and verify draft visibility, publish/archive, dynamic categories, permission boundaries for owner/content/learner, per-user progress isolation, deletion, feedback, settings, paths, CSRF, quiz validation, login throttling, password-change session revocation, and recipe review visibility. `tests/test_lessons.py` covers lesson steps: schema validation for every block type, hidden drafts, per-user answers, checklists and private reflections, server grading and scores, old single-page lessons, and running `init` on an old database without losing data. `tests/grade.test.mjs` checks that browser grading matches the server rules.
+Tests use temporary databases and verify draft visibility, publish/archive, dynamic categories, permission boundaries for owner/content/learner, per-user progress isolation, deletion, feedback, settings, paths, CSRF, quiz validation, login throttling, password-change session revocation, and recipe review visibility. `tests/test_lessons.py` covers lesson steps: schema validation for every block type, hidden drafts, per-user answers, checklists and private reflections, server grading and scores, old single-page lessons, and running `init` on an old database without losing data. `tests/grade.test.mjs` checks that browser grading matches the server rules. `tests/finance.test.mjs` covers the money math (amortization, compounding, debt-payoff order, rounding to cents, zero and edge inputs), and `tests/test_tools.py` covers saved tools (per user, at most 20, deleted with the account) and re-running `init` on an older database.
 
 ## Front-end layout
 
@@ -76,6 +77,14 @@ Learning paths live in `seed_paths.json` (lessons listed by slug) and load with 
 ## Teach this
 
 Every interactive lesson has a printable teacher guide at `/lesson/<id>/teach` (`static/js/pages/teach.js`), linked from the lesson page. It is built in the browser from the lesson's own blocks: objectives, a timing table scaled to the lesson's minutes, key words, discussion questions (from scenarios and reflections), the hands-on activity, an answer key and a black-and-white worksheet that starts on a new printed page. Print styles are at the end of `static/style.css`.
+
+## Money tools
+
+`/tools` lists the tools; each one lives at `/tools/<name>` (`budget`, `paycheck`, `savings`, `emergency`, `debt`, `card`, `loan`, `rent`, `apartment`, `hourly`, `compound`, `unit`, `tip`, plus `meals`). All math is in `static/js/tools/finance.js`, which has no DOM code. Each tool is a spec in `static/js/tools/calculators.js` (fields, repeatable rows, `run()`), drawn by one shared renderer with Reset, Print / Save as PDF and Export CSV. Charts are plain SVG strings from `static/js/tools/charts.js`.
+
+Everything runs in the browser. Only a signed-in user pressing "Save to my account" sends entries to the server (`GET/POST /api/tools/saved`, `DELETE /api/tools/saved/<id>`; table `saved_tools`, at most 20 per user, removed with the account). Social Security and Medicare rates are in `PAYROLL` in `finance.js` with the year and the IRS source; update them together each year.
+
+A lesson's calculator block can use any tool. `TOOL_FIELDS` in `blocks.py` lists the number fields a block may pre-fill and must match `prefill()` in `calculators.js`. The `budget` tool still accepts the old flat values (`income`, `housing`, `food`, ...).
 
 ## Current implementation and limits
 
