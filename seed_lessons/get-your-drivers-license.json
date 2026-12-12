@@ -1,0 +1,206 @@
+{
+  "slug": "get-your-drivers-license",
+  "category": "Cars & Transportation",
+  "title": "How2 Get Your Driver's License",
+  "description": "Learner's permit, practice hours and the road test: how it works and where to find your state's rules.",
+  "minutes": 12,
+  "difficulty": "Beginner",
+  "audience": "Teens and young adults (about 15 to 24)",
+  "objectives": [
+    "Explain the stages of graduated driver licensing",
+    "Find your state's official license rules",
+    "Name the biggest risks for new drivers and how to reduce them"
+  ],
+  "vocabulary": [
+    {
+      "term": "Learner's permit",
+      "definition": "A permit that lets you practice driving with a licensed adult."
+    },
+    {
+      "term": "Graduated driver licensing (GDL)",
+      "definition": "A system that gives new drivers more freedom in stages as they gain experience."
+    },
+    {
+      "term": "Provisional license",
+      "definition": "A license with limits, such as on night driving or passengers, for newer drivers."
+    },
+    {
+      "term": "Supervised driving",
+      "definition": "Practice driving with a licensed adult in the car."
+    },
+    {
+      "term": "Road test",
+      "definition": "A driving test with an examiner to get your license."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "body": "## Quick explanation\n\nEvery state uses **graduated driver licensing (GDL)**. The CDC describes three stages: a learner's permit, an intermediate or provisional license, and a full license. The ages, hours and limits are different in every state, so always check your state's official motor vehicle website.",
+      "id": "s1"
+    },
+    {
+      "type": "text",
+      "body": "## Why it matters\n\nThe CDC says teens have a higher risk of crashes because they lack driving experience. GDL gives you supervised practice before you drive alone, and it reduces crash injuries and deaths.",
+      "id": "s2"
+    },
+    {
+      "type": "flashcards",
+      "title": "Flashcards: key words",
+      "id": "s3"
+    },
+    {
+      "type": "text",
+      "body": "## Step by step\n\n**1. Find your state's rules.** Use USA.gov's list of state motor vehicle services to reach your state's official site. Avoid sites that charge to \"help\" with forms.\n\n**2. Study the driver handbook.** Your state's handbook covers the rules for the written test.\n\n**3. Get your learner's permit.** You usually pass a knowledge test and a vision test, and bring proof of identity and residency.\n\n**4. Practice with a licensed adult.** Log your hours if your state requires it, including night driving.",
+      "id": "s4"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each GDL stage to what it means.",
+      "pairs": [
+        {
+          "term": "Stage 1: Learner's permit",
+          "definition": "Practice only with a licensed adult"
+        },
+        {
+          "term": "Stage 2: Provisional license",
+          "definition": "Drive alone with limits, like on nights or passengers"
+        },
+        {
+          "term": "Stage 3: Full license",
+          "definition": "Full driving privileges"
+        }
+      ],
+      "explanation": "These are the three stages the CDC describes.",
+      "id": "s5"
+    },
+    {
+      "type": "text",
+      "body": "## A real example: California\n\n**This is one state's rules, as an example only.** California's handbook says teen drivers must hold a permit for at least 6 months (or turn 18) before the road test, and practice at least **50 hours** with a licensed driver who is at least 25, including **10 hours at night**. For the first 12 months, provisional drivers under 18 cannot drive between 11 p.m. and 5 a.m., or carry passengers under 20 unless a qualified adult rides along, with some exceptions.",
+      "id": "s6"
+    },
+    {
+      "type": "fill_blank",
+      "prompt": "In the California example, how many of the 50 practice hours must be at night?",
+      "kind": "number",
+      "answer": 10,
+      "tolerance": 0,
+      "explanation": "Ten of the 50 hours must be at night. Your state's number may be different.",
+      "id": "s7"
+    },
+    {
+      "type": "text",
+      "body": "**5. Take the road test.** Bring the documents your state lists and a vehicle that passes the safety check.\n\n**6. Follow your license limits.** Provisional licenses often limit night driving and passengers. Breaking the rules can mean fines or losing your license.\n\n## Lower your risk\n\nThe CDC lists the main crash risks for teens: inexperience, teen passengers, night driving, not using seat belts, and distracted, drowsy, reckless or impaired driving. It says seat belts reduce serious crash injuries and deaths by about half.",
+      "id": "s8"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does the CDC say about distracted driving?",
+      "options": [
+        {
+          "text": "Taking your eyes off the road, hands off the wheel or mind off driving are all distractions",
+          "correct": true,
+          "explanation": "Right. Texting does all three."
+        },
+        {
+          "text": "Only phone calls count",
+          "correct": false,
+          "explanation": "Eating, using navigation and texting are distractions too."
+        },
+        {
+          "text": "It only matters on highways",
+          "correct": false,
+          "explanation": "Distraction is dangerous on any road."
+        }
+      ],
+      "id": "s9"
+    },
+    {
+      "type": "checklist",
+      "title": "Try it at home",
+      "items": [
+        "Find your state's official motor vehicle website",
+        "Download or read your state's driver handbook",
+        "Find your state's permit age and practice-hour rules",
+        "Start a practice log with dates and hours"
+      ],
+      "id": "s10"
+    },
+    {
+      "type": "callout",
+      "style": "mistakes",
+      "title": "",
+      "body": "- Assuming another state's rules apply to you.\n- Using an unofficial site that charges fees for free forms.\n- Skipping night practice.\n- Carrying passengers your provisional license does not allow.",
+      "id": "s11"
+    },
+    {
+      "type": "text",
+      "body": "## Knowledge check\n\nAnswer the questions below. You get feedback on every answer, and you can try again.",
+      "id": "s12"
+    },
+    {
+      "type": "true_false",
+      "statement": "License ages and practice hours are the same in every state.",
+      "answer": false,
+      "explanation": "They vary by state. Check your state's official site.",
+      "id": "s13"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "About how much do seat belts reduce serious crash injuries and deaths, according to the CDC?",
+      "options": [
+        {
+          "text": "About half",
+          "correct": true,
+          "explanation": "Right. Buckle up every trip."
+        },
+        {
+          "text": "Barely at all",
+          "correct": false,
+          "explanation": "The CDC says about half."
+        },
+        {
+          "text": "They only matter at highway speeds",
+          "correct": false,
+          "explanation": "Seat belts matter on every trip."
+        }
+      ],
+      "id": "s14"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which is one of the CDC's main teen crash risks?",
+      "options": [
+        {
+          "text": "Driving at night",
+          "correct": true,
+          "explanation": "Right. Night driving is riskier for new drivers."
+        },
+        {
+          "text": "Driving with the radio off",
+          "correct": false,
+          "explanation": "That is not on the list."
+        },
+        {
+          "text": "Driving in daylight with a parent",
+          "correct": false,
+          "explanation": "That is supervised practice, which lowers risk."
+        }
+      ],
+      "id": "s15"
+    },
+    {
+      "type": "reflection",
+      "prompt": "Which driving situation makes you most nervous, and how could you practice it safely?",
+      "id": "s16"
+    }
+  ],
+  "sources": [
+    "https://www.usa.gov/state-motor-vehicle-services",
+    "https://www.cdc.gov/teen-drivers/prevention/index.html",
+    "https://www.cdc.gov/distracted-driving/about/index.html",
+    "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/getting-an-instruction-permit-and-drivers-license/"
+  ],
+  "review_date": "2026-12-12",
+  "keywords": "driver license permit learner road test GDL teen driving state DMV"
+}

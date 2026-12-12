@@ -1,0 +1,193 @@
+{
+  "slug": "check-your-tire-pressure",
+  "category": "Cars & Transportation",
+  "title": "How2 Check Your Tire Pressure",
+  "description": "A small check that helps you look after your first car.",
+  "minutes": 8,
+  "difficulty": "Beginner",
+  "audience": "Teens and young adults (about 15 to 24)",
+  "objectives": [
+    "Find the right tire pressure for your vehicle",
+    "Check and adjust tire pressure with a gauge",
+    "Know when a tire problem needs a professional"
+  ],
+  "vocabulary": [
+    {
+      "term": "PSI",
+      "definition": "Pounds per square inch, the unit used for tire pressure."
+    },
+    {
+      "term": "Tire gauge",
+      "definition": "A small tool that measures the air pressure in a tire."
+    },
+    {
+      "term": "Door placard",
+      "definition": "A label, usually on the driver's door frame, that lists the recommended tire pressure."
+    },
+    {
+      "term": "Cold tires",
+      "definition": "Tires that have not been driven on recently, usually checked before driving."
+    },
+    {
+      "term": "Valve stem",
+      "definition": "The small nozzle on a tire where air goes in."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "body": "## Quick explanation\n\nTire pressure is measured in pounds per square inch (PSI). Use the pressure your vehicle's manufacturer recommends. You can find it on the label on the driver's door frame or in the owner's manual.",
+      "id": "s1"
+    },
+    {
+      "type": "text",
+      "body": "## Why it matters\n\nTires with too much or too little air can affect handling, wear out faster and be less safe. A dashboard warning light is a reason to check, not an exact measurement.",
+      "id": "s2"
+    },
+    {
+      "type": "flashcards",
+      "title": "Flashcards: key words",
+      "id": "s3"
+    },
+    {
+      "type": "text",
+      "body": "## Step by step\n\n**1. Park safely.** Choose level ground away from traffic. If you cannot do that safely, call roadside assistance.\n\n**2. Find the right number.** Look at the label on the driver's door frame or in the owner's manual. Do not use the maximum pressure printed on the tire's sidewall as your target.\n\n**3. Check when the tires are cold.** That usually means before driving, or after the car has been parked for at least three hours. Remove the valve cap and press the gauge firmly onto the valve stem.",
+      "id": "s4"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Where do you find the recommended tire pressure?",
+      "options": [
+        {
+          "text": "On the driver's door label or in the owner's manual",
+          "correct": true,
+          "explanation": "Right. The vehicle maker sets the correct cold pressure."
+        },
+        {
+          "text": "The maximum number on the tire's sidewall",
+          "correct": false,
+          "explanation": "That is the most the tire can hold, not the target for your car."
+        },
+        {
+          "text": "From a friend's car",
+          "correct": false,
+          "explanation": "Every vehicle can be different. Use your own car's label."
+        }
+      ],
+      "id": "s5"
+    },
+    {
+      "type": "text",
+      "body": "**4. Compare and adjust.** If the reading is low, add air in short bursts and check again. If it is high, press the pin in the valve to let a little air out, then recheck.\n\n**5. Finish up.** Put the valve caps back on. Check all four tires, and the spare if your manual says to. If a tire keeps losing air or looks damaged, have it inspected.",
+      "id": "s6"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the steps in order.",
+      "items": [
+        "Park on level ground away from traffic",
+        "Find the pressure on the door label",
+        "Remove the valve cap and use the gauge",
+        "Add or release air and recheck",
+        "Replace the valve caps"
+      ],
+      "explanation": "Park safely, find your target, measure, adjust and finish.",
+      "id": "s7"
+    },
+    {
+      "type": "text",
+      "body": "## Worked example\n\nThe door label says **32 PSI** cold. Your gauge reads 28 PSI.",
+      "id": "s8"
+    },
+    {
+      "type": "fill_blank",
+      "prompt": "How many PSI do you need to add to reach 32?",
+      "kind": "number",
+      "answer": 4,
+      "tolerance": 0,
+      "explanation": "32 − 28 = 4 PSI. Add air in short bursts and check again.",
+      "id": "s9"
+    },
+    {
+      "type": "checklist",
+      "title": "Try it at home",
+      "items": [
+        "Find the tire pressure label on your car's door frame",
+        "Check one tire with a gauge when it is cold",
+        "Check all four tires and the spare",
+        "Write down the date you checked"
+      ],
+      "id": "s10"
+    },
+    {
+      "type": "callout",
+      "style": "mistakes",
+      "title": "",
+      "body": "- Filling tires to the maximum on the sidewall.\n- Checking right after a long drive, when tires are warm.\n- Forgetting to put the valve caps back.\n- Ignoring a tire that keeps losing air.",
+      "id": "s11"
+    },
+    {
+      "type": "text",
+      "body": "## Knowledge check\n\nAnswer the questions below. You get feedback on every answer, and you can try again.",
+      "id": "s12"
+    },
+    {
+      "type": "true_false",
+      "statement": "A tire pressure warning light tells you exactly how much air to add.",
+      "answer": false,
+      "explanation": "It is a reason to check with a gauge, not an exact measurement.",
+      "id": "s13"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "When is the best time to check tire pressure?",
+      "options": [
+        {
+          "text": "When the tires are cold, before driving",
+          "correct": true,
+          "explanation": "Right. The recommended pressure is a cold pressure."
+        },
+        {
+          "text": "Right after a long highway drive",
+          "correct": false,
+          "explanation": "Warm tires read higher. Check when they are cold."
+        },
+        {
+          "text": "Only once a year",
+          "correct": false,
+          "explanation": "Check more often, and whenever the warning light comes on."
+        }
+      ],
+      "id": "s14"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "A tire keeps going flat every few days. What should you do?",
+      "options": [
+        {
+          "text": "Have it inspected by a qualified technician",
+          "correct": true,
+          "explanation": "Right. Repeated air loss can mean damage or a leak."
+        },
+        {
+          "text": "Keep adding air and ignore it",
+          "correct": false,
+          "explanation": "A leaking tire can fail while you drive."
+        },
+        {
+          "text": "Fill it way above the recommended pressure",
+          "correct": false,
+          "explanation": "Overinflating does not fix a leak and can be unsafe."
+        }
+      ],
+      "id": "s15"
+    }
+  ],
+  "sources": [
+    "https://www.nhtsa.gov/equipment/tires",
+    "https://www.michigan.gov/sos/-/media/Project/Websites/sos/Resources/Forms-and-publications/WEDMK/WEDMK.pdf?rev=1d5d149168ab42f899e9eaa720457043"
+  ],
+  "review_date": "2026-12-12",
+  "keywords": "car tire pressure maintenance transportation PSI",
+  "replaces": "How2 Check Your Tire Pressure"
+}

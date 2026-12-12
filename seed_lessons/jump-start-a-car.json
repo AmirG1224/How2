@@ -1,0 +1,180 @@
+{
+  "slug": "jump-start-a-car",
+  "category": "Cars & Transportation",
+  "title": "How2 Jump-Start a Car",
+  "description": "Use jumper cables safely, and know when to call for help instead.",
+  "minutes": 10,
+  "difficulty": "Intermediate",
+  "audience": "Teens and young adults (about 15 to 24)",
+  "objectives": [
+    "Recognize signs of a dead battery",
+    "Connect and remove jumper cables in a safe order",
+    "Know when to call roadside assistance instead"
+  ],
+  "vocabulary": [
+    {
+      "term": "Jumper cables",
+      "definition": "Heavy cables with clamps used to connect a dead battery to a working one."
+    },
+    {
+      "term": "Terminal",
+      "definition": "A metal post on a battery. Positive (+) is often red; negative (−) is often black."
+    },
+    {
+      "term": "Ground",
+      "definition": "An unpainted metal part of the car's engine or frame used as the final connection."
+    },
+    {
+      "term": "Roadside assistance",
+      "definition": "A service, often through insurance or a membership, that helps when your car breaks down."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "body": "## Quick explanation\n\nIf your car clicks or will not start and the lights are dim, the battery may be dead. A jump-start uses another car's battery to get yours going. Ready.gov lists **jumper cables** in its emergency kit for your car.",
+      "id": "s1"
+    },
+    {
+      "type": "text",
+      "body": "## Why it matters\n\nA dead battery is a common problem, but connecting cables wrong can cause sparks or damage. **Always follow your owner's manual first:** some cars have special jump-start points or rules, and some say not to jump-start at all.",
+      "id": "s2"
+    },
+    {
+      "type": "flashcards",
+      "title": "Flashcards: key words",
+      "id": "s3"
+    },
+    {
+      "type": "text",
+      "body": "## Step by step\n\n**1. Get safe.** Park both cars off the road, in park, engines off, with hazard lights on. Do not let the cars touch.\n\n**2. Check the manual and the battery.** Find the jump points in your manual. If the battery is cracked, leaking or smells bad, do not jump it: call for help.\n\n**3. Connect in this usual order:**\n- Red clamp to the dead battery's positive (+)\n- Other red clamp to the working battery's positive (+)\n- Black clamp to the working battery's negative (−)\n- Last black clamp to unpainted metal on the dead car, away from the battery",
+      "id": "s4"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the cable connections in the usual order.",
+      "items": [
+        "Red to the dead battery's positive (+)",
+        "Red to the working battery's positive (+)",
+        "Black to the working battery's negative (−)",
+        "Black to unpainted metal on the dead car"
+      ],
+      "explanation": "Positives first, then negative on the good car, and the last clamp on metal away from the dead battery.",
+      "id": "s5"
+    },
+    {
+      "type": "text",
+      "body": "**4. Start the cars.** Start the working car and let it run a few minutes, then try the dead car.\n\n**5. Remove the cables in reverse order.** Take off the last clamp first. Do not let the clamps touch each other.\n\n**6. Keep it running.** Drive for a while so the battery can recharge. If it dies again, have the battery and charging system checked.",
+      "id": "s6"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Why does the last black clamp go on unpainted metal away from the battery?",
+      "options": [
+        {
+          "text": "To keep any spark away from the battery",
+          "correct": true,
+          "explanation": "Right. That is the reason for the usual order."
+        },
+        {
+          "text": "Because it looks neater",
+          "correct": false,
+          "explanation": "It is about safety, not looks."
+        },
+        {
+          "text": "It does not matter where it goes",
+          "correct": false,
+          "explanation": "Where it goes matters. Follow your manual."
+        }
+      ],
+      "id": "s7"
+    },
+    {
+      "type": "callout",
+      "style": "safety",
+      "title": "If your car breaks down",
+      "body": "If your car breaks down, Michigan's driver manual says to pull as far off the road as possible, turn on your hazard lights and stay inside with your seat belt fastened while you call roadside assistance, your insurance company or a towing company. If you must get out, watch for traffic and walk directly to a safe place away from the road.",
+      "id": "s8"
+    },
+    {
+      "type": "checklist",
+      "title": "Try it at home",
+      "items": [
+        "Check if your car has jumper cables",
+        "Find the jump-start section in your owner's manual",
+        "Save your roadside assistance or insurance phone number",
+        "Look at your battery and find the + and − terminals"
+      ],
+      "id": "s9"
+    },
+    {
+      "type": "callout",
+      "style": "mistakes",
+      "title": "",
+      "body": "- Skipping the owner's manual.\n- Letting the metal clamps touch each other.\n- Jumping a battery that is cracked or leaking.\n- Removing the cables in the wrong order.",
+      "id": "s10"
+    },
+    {
+      "type": "text",
+      "body": "## Knowledge check\n\nAnswer the questions below. You get feedback on every answer, and you can try again.",
+      "id": "s11"
+    },
+    {
+      "type": "true_false",
+      "statement": "You should jump-start a battery that is cracked or leaking.",
+      "answer": false,
+      "explanation": "Do not. Call for help instead.",
+      "id": "s12"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "In what order do you remove jumper cables?",
+      "options": [
+        {
+          "text": "The reverse of the order you connected them",
+          "correct": true,
+          "explanation": "Right. Start with the last clamp you attached."
+        },
+        {
+          "text": "The same order you connected them",
+          "correct": false,
+          "explanation": "Remove them in reverse order."
+        },
+        {
+          "text": "Any order",
+          "correct": false,
+          "explanation": "Reverse order is safest."
+        }
+      ],
+      "id": "s13"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Your car breaks down on a busy road. According to Michigan's driver manual, what should you usually do?",
+      "options": [
+        {
+          "text": "Pull far off the road, turn on hazards, stay in the car with your seat belt on and call for help",
+          "correct": true,
+          "explanation": "Right."
+        },
+        {
+          "text": "Stand behind the car to wave at traffic",
+          "correct": false,
+          "explanation": "Standing near traffic is dangerous."
+        },
+        {
+          "text": "Walk along the freeway to find help",
+          "correct": false,
+          "explanation": "Michigan says it is illegal to walk on interstates and freeways."
+        }
+      ],
+      "id": "s14"
+    }
+  ],
+  "sources": [
+    "https://www.ready.gov/car",
+    "https://www.michigan.gov/sos/-/media/Project/Websites/sos/Resources/Forms-and-publications/WEDMK/WEDMK.pdf?rev=1d5d149168ab42f899e9eaa720457043"
+  ],
+  "review_date": "2026-12-12",
+  "keywords": "car battery jump start jumper cables roadside breakdown"
+}

@@ -10,7 +10,7 @@ FILES = sorted(SEED_DIR.glob('*.json'))
 # Official and nonprofit sources the content plan allows (plus subdomains).
 APPROVED = ('consumerfinance.gov', 'irs.gov', 'fdic.gov', 'ncua.gov', 'ftc.gov', 'identitytheft.gov', 'investor.gov', 'studentaid.gov',
             'annualcreditreport.com', 'healthcare.gov', 'foodsafety.gov', 'usda.gov', 'fda.gov', 'nhtsa.gov', 'nfpa.org', 'ready.gov',
-            'hud.gov', 'dol.gov', 'youthrules.gov', 'careeronestop.org', 'naic.org', 'vote.gov', 'usa.gov', 'myplate.gov', 'cdc.gov', 'energy.gov', 'epa.gov', 'fema.gov')
+            'hud.gov', 'dol.gov', 'youthrules.gov', 'careeronestop.org', 'naic.org', 'vote.gov', 'usa.gov', 'myplate.gov', 'cdc.gov', 'energy.gov', 'epa.gov', 'fema.gov', 'ca.gov', 'michigan.gov')
 
 
 class SeedContentTests(unittest.TestCase):

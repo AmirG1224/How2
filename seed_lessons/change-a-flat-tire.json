@@ -1,0 +1,170 @@
+{
+  "slug": "change-a-flat-tire",
+  "category": "Cars & Transportation",
+  "title": "How2 Handle a Flat Tire",
+  "description": "Get somewhere safe, then change to the spare, or call for help.",
+  "minutes": 12,
+  "difficulty": "Intermediate",
+  "audience": "Teens and young adults (about 15 to 24)",
+  "objectives": [
+    "Get your car to a safe place when a tire goes flat",
+    "Change to a spare tire using the owner's manual",
+    "Know when to call roadside assistance"
+  ],
+  "vocabulary": [
+    {
+      "term": "Spare tire",
+      "definition": "An extra tire in the car. Some are small temporary spares with speed and distance limits."
+    },
+    {
+      "term": "Jack",
+      "definition": "A tool that lifts the car so you can remove a wheel."
+    },
+    {
+      "term": "Lug nuts",
+      "definition": "The nuts that hold a wheel on the car."
+    },
+    {
+      "term": "Lug wrench",
+      "definition": "A tool for loosening and tightening lug nuts."
+    },
+    {
+      "term": "Jack point",
+      "definition": "The spot under the car, shown in the manual, where the jack goes."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "body": "## Quick explanation\n\nIf a tire goes flat, your first job is getting safe. Changing to the spare comes second, and only if you can do it away from traffic. **Your owner's manual shows where the spare, jack and jack points are for your car.**",
+      "id": "s1"
+    },
+    {
+      "type": "text",
+      "body": "## Why it matters\n\nMichigan's driver manual says about 10 percent of pedestrian crash deaths involve people who got out of their vehicles during emergencies and were hit by traffic. Your safety matters more than the tire.",
+      "id": "s2"
+    },
+    {
+      "type": "flashcards",
+      "title": "Flashcards: key words",
+      "id": "s3"
+    },
+    {
+      "type": "text",
+      "body": "## Step by step\n\n**1. Get off the road.** Slow down gently, signal and pull as far off the road as you can, onto level ground. Turn on your hazard lights.\n\n**2. Decide: change it or call.** On a busy road or highway, or if the ground is not level, stay in the car with your seat belt on and call roadside assistance.\n\n**3. Get ready.** Put the car in park and set the parking brake. Get out the spare, jack and lug wrench.",
+      "id": "s4"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Your tire goes flat on a busy highway with a narrow shoulder. What is safest?",
+      "options": [
+        {
+          "text": "Stay in the car with hazards on and call for help",
+          "correct": true,
+          "explanation": "Right. Michigan's manual says to stay inside with your seat belt fastened."
+        },
+        {
+          "text": "Change it right there",
+          "correct": false,
+          "explanation": "Working next to fast traffic is very dangerous."
+        },
+        {
+          "text": "Keep driving fast to the next exit",
+          "correct": false,
+          "explanation": "Drive slowly only if you must reach a safer spot nearby."
+        }
+      ],
+      "id": "s5"
+    },
+    {
+      "type": "text",
+      "body": "**4. Loosen the lug nuts.** Loosen them a little while the tire is still on the ground.\n\n**5. Jack up the car.** Place the jack at the jack point shown in your manual. Raise the car until the flat tire is off the ground. Never put any part of your body under the car.\n\n**6. Swap the tire.** Remove the lug nuts and the flat. Put on the spare and hand-tighten the nuts.\n\n**7. Lower and tighten.** Lower the car, then tighten the nuts firmly in a star pattern. Check your manual for limits on a temporary spare, and get the flat repaired or replaced soon.",
+      "id": "s6"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the steps in order.",
+      "items": [
+        "Pull off the road and turn on hazard lights",
+        "Set the parking brake and get out the spare",
+        "Loosen the lug nuts slightly",
+        "Jack up the car at the jack point",
+        "Swap the tire, lower the car and tighten the nuts"
+      ],
+      "explanation": "Safety first, loosen before lifting, tighten after lowering.",
+      "id": "s7"
+    },
+    {
+      "type": "callout",
+      "style": "safety",
+      "title": "If your car breaks down",
+      "body": "If your car breaks down, Michigan's driver manual says to pull as far off the road as possible, turn on your hazard lights and stay inside with your seat belt fastened while you call roadside assistance, your insurance company or a towing company. If you must get out, watch for traffic and walk directly to a safe place away from the road.",
+      "id": "s8"
+    },
+    {
+      "type": "checklist",
+      "title": "Try it at home",
+      "items": [
+        "Find your spare, jack and lug wrench",
+        "Find the jack points in your owner's manual",
+        "Check the spare's air pressure",
+        "Save your roadside assistance number in your phone"
+      ],
+      "id": "s9"
+    },
+    {
+      "type": "callout",
+      "style": "mistakes",
+      "title": "",
+      "body": "- Changing a tire next to fast traffic.\n- Jacking the car before loosening the lug nuts.\n- Putting the jack in the wrong spot.\n- Driving long distances or at high speed on a temporary spare.",
+      "id": "s10"
+    },
+    {
+      "type": "text",
+      "body": "## Knowledge check\n\nAnswer the questions below. You get feedback on every answer, and you can try again.",
+      "id": "s11"
+    },
+    {
+      "type": "true_false",
+      "statement": "You should loosen the lug nuts a little before you jack up the car.",
+      "answer": true,
+      "explanation": "Right. The tire on the ground keeps the wheel from spinning.",
+      "id": "s12"
+    },
+    {
+      "type": "true_false",
+      "statement": "It is safe to reach under a car that is held up only by a jack.",
+      "answer": false,
+      "explanation": "Never put any part of your body under a car on a jack.",
+      "id": "s13"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Where does the jack go?",
+      "options": [
+        {
+          "text": "At the jack point shown in the owner's manual",
+          "correct": true,
+          "explanation": "Right. The wrong spot can damage the car or slip."
+        },
+        {
+          "text": "Anywhere under the bumper",
+          "correct": false,
+          "explanation": "Use the jack point in your manual."
+        },
+        {
+          "text": "Under the flat tire",
+          "correct": false,
+          "explanation": "Use the jack point in your manual."
+        }
+      ],
+      "id": "s14"
+    }
+  ],
+  "sources": [
+    "https://www.michigan.gov/sos/-/media/Project/Websites/sos/Resources/Forms-and-publications/WEDMK/WEDMK.pdf?rev=1d5d149168ab42f899e9eaa720457043",
+    "https://www.ready.gov/car"
+  ],
+  "review_date": "2026-12-12",
+  "keywords": "flat tire spare change tire jack lug nuts roadside"
+}
