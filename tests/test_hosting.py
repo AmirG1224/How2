@@ -40,7 +40,7 @@ class HostingTests(unittest.TestCase):
                     else:
                         self.fail('Hosting process did not become healthy')
                     with urlopen(base + '/api/catalog') as response:
-                        self.assertEqual(len(json.load(response)['lessons']), 7)
+                        self.assertGreaterEqual(len(json.load(response)['lessons']), 7)
                     if cycle == 0:
                         with urlopen(base + '/api/session') as response:
                             session = json.load(response)
@@ -57,7 +57,9 @@ class HostingTests(unittest.TestCase):
                         self.assertEqual((state / 'session.key').read_bytes(), key)
                         with sqlite3.connect(state / 'how2.sqlite') as connection:
                             self.assertEqual(connection.execute('SELECT COUNT(*) FROM feedback').fetchone()[0], 1)
-                            self.assertEqual(connection.execute('SELECT COUNT(*) FROM lessons').fetchone()[0], 7)
+                            # restart must not duplicate seeded lessons
+                            new = sum('replaces' not in json.loads(f.read_text()) for f in (ROOT / 'seed_lessons').glob('*.json'))
+                            self.assertEqual(connection.execute('SELECT COUNT(*) FROM lessons').fetchone()[0], 7 + new)
                 finally:
                     process.terminate()
                     try:

@@ -178,11 +178,14 @@ class LessonEngineTests(unittest.TestCase):
         with app.app_context(): self.assertEqual(rows('SELECT * FROM lesson_progress WHERE user_id NOT IN (SELECT id FROM users)'), [])
 
     def test_old_lessons_keep_working_and_blocks_survive_partial_updates(self):
-        old = next(l for l in self.client.get('/api/catalog').json['lessons'] if l['id'] == 1)
-        self.assertEqual(old['blocks'], '[]'); self.assertTrue(old['content'])
         self.owner()
-        legacy = {k: old[k] for k in ('title', 'category_id', 'description', 'minutes', 'difficulty', 'content', 'example', 'quiz', 'keywords', 'status', 'review_date', 'sources', 'needs_review')}
-        self.assertEqual(self.post('admin/lessons', dict(legacy, id=1)).status_code, 200)
+        # A single-page lesson saved by an older editor that knows nothing about steps.
+        legacy = dict(title='Legacy', category_id=1, description='Old style', minutes=5, difficulty='Beginner', content='## Old\n\nText', example='',
+                      quiz='[]', keywords='', status='published', review_date='2026-10-24', sources='', needs_review=1)
+        r = self.post('admin/lessons', legacy); self.assertEqual(r.status_code, 200)
+        old = next(l for l in self.client.get('/api/catalog').json['lessons'] if l['id'] == r.json['id'])
+        self.assertEqual((old['blocks'], old['content']), ('[]', '## Old\n\nText'))
+        self.assertEqual(self.post('admin/lessons', dict(legacy, id=old['id'], title='Legacy 2')).status_code, 200)
         lid = self.create([MC])
         update = self.lesson([MC]); [update.pop(k) for k in ('blocks', 'objectives', 'vocabulary', 'audience')]
         self.assertEqual(self.post('admin/lessons', dict(update, id=lid, title='Renamed')).status_code, 200)

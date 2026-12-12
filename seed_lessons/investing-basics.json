@@ -1,0 +1,201 @@
+{
+  "slug": "investing-basics",
+  "category": "Money & Budgeting",
+  "title": "How2 Start Investing Basics",
+  "description": "Understand compound growth, risk and index funds before you invest.",
+  "minutes": 15,
+  "difficulty": "Intermediate",
+  "audience": "Teens and young adults (about 15 to 24)",
+  "objectives": [
+    "Explain compound growth with an example",
+    "Describe the link between risk and return",
+    "Explain what an index fund is and why fees matter"
+  ],
+  "vocabulary": [
+    {
+      "term": "Investing",
+      "definition": "Buying assets, like stocks or bonds, hoping they grow in value over time."
+    },
+    {
+      "term": "Compound growth",
+      "definition": "Earning returns on your earlier returns, not just on what you put in."
+    },
+    {
+      "term": "Risk",
+      "definition": "The chance that an investment loses value or earns less than you hoped."
+    },
+    {
+      "term": "Diversification",
+      "definition": "Spreading money across many investments so one loss hurts less."
+    },
+    {
+      "term": "Index fund",
+      "definition": "A fund that tries to match a market index by holding the investments in it."
+    },
+    {
+      "term": "Expense ratio",
+      "definition": "The yearly fee a fund charges, as a percentage of what you invest."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "body": "## Quick explanation\n\nInvesting means putting money into things like stocks, bonds or funds that may grow over time. Investments can also lose value. Unlike bank deposits, they are **not** FDIC-insured.\n\n**This lesson is general education, not advice about any specific investment.**",
+      "id": "s1"
+    },
+    {
+      "type": "text",
+      "body": "## Why it matters\n\nOver long periods, investing can help money grow faster than saving alone, thanks to compound growth. Starting early gives growth more time to work.",
+      "id": "s2"
+    },
+    {
+      "type": "flashcards",
+      "title": "Flashcards: key words",
+      "id": "s3"
+    },
+    {
+      "type": "text",
+      "body": "## Step by step\n\n**1. Get your base in place first.** Many people build an emergency fund and pay down high-interest debt before investing.\n\n**2. Understand compound growth.** When your investment earns a return, the next return is figured on the new, larger amount.\n\n**3. Understand risk.** Investments that might earn more usually come with a bigger chance of losses. Money you need soon should not be in investments that can drop in value.",
+      "id": "s4"
+    },
+    {
+      "type": "true_false",
+      "statement": "Stocks and investment funds are protected by FDIC insurance like a savings account.",
+      "answer": false,
+      "explanation": "FDIC insurance covers bank deposits, not investments. Investments can lose value.",
+      "id": "s5"
+    },
+    {
+      "type": "text",
+      "body": "**4. Diversify.** Spreading money across many investments means one bad one does less damage.\n\n**5. Learn about index funds.** An index fund holds the investments in a market index, so one fund gives you many investments at once. Many have low fees.\n\n**6. Watch fees.** A fund's yearly fee (expense ratio) comes out of your returns every year, so small differences add up over time.",
+      "id": "s6"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each term to its meaning.",
+      "pairs": [
+        {
+          "term": "Diversification",
+          "definition": "Spreading money across many investments"
+        },
+        {
+          "term": "Expense ratio",
+          "definition": "A fund's yearly fee"
+        },
+        {
+          "term": "Index fund",
+          "definition": "A fund that tracks a market index"
+        },
+        {
+          "term": "Compound growth",
+          "definition": "Earning returns on earlier returns"
+        }
+      ],
+      "explanation": "These four ideas are the core of long-term investing basics.",
+      "id": "s7"
+    },
+    {
+      "type": "text",
+      "body": "## Worked example\n\n**This uses an assumed 10% yearly return only to make the math easy. Real returns go up and down and are never guaranteed.**\n\nYou invest **$1,000**. After year one it is $1,000 × 1.10 = $1,100. In year two, the 10% is figured on $1,100.",
+      "id": "s8"
+    },
+    {
+      "type": "fill_blank",
+      "prompt": "What is it worth after two years at the assumed 10% a year?",
+      "kind": "number",
+      "answer": 1210,
+      "tolerance": 0,
+      "explanation": "$1,100 × 1.10 = $1,210. The extra $10 compared with simple interest is compound growth.",
+      "id": "s9"
+    },
+    {
+      "type": "checklist",
+      "title": "Try it at home",
+      "items": [
+        "Open the Investor.gov compound interest calculator",
+        "Try $50 a month for 10 years at an assumed rate",
+        "Change only the number of years and see what happens",
+        "Write down one question to ask a trusted adult or a fee-only adviser"
+      ],
+      "id": "s10"
+    },
+    {
+      "type": "callout",
+      "style": "mistakes",
+      "title": "",
+      "body": "- Investing money you will need soon.\n- Putting everything into one stock or one popular tip.\n- Ignoring fees.\n- Selling in a panic when prices drop.",
+      "id": "s11"
+    },
+    {
+      "type": "callout",
+      "style": "safety",
+      "title": "Watch out for investment fraud",
+      "body": "Be suspicious of anyone who promises guaranteed high returns, pressures you to act fast, or contacts you out of nowhere, especially about crypto. Check Investor.gov before you invest.",
+      "id": "s12"
+    },
+    {
+      "type": "text",
+      "body": "## Knowledge check\n\nAnswer the questions below. You get feedback on every answer, and you can try again.",
+      "id": "s13"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What is compound growth?",
+      "options": [
+        {
+          "text": "Earning returns on your earlier returns",
+          "correct": true,
+          "explanation": "Right. That is why time matters so much."
+        },
+        {
+          "text": "A guaranteed return",
+          "correct": false,
+          "explanation": "No investment return is guaranteed."
+        },
+        {
+          "text": "A type of bank fee",
+          "correct": false,
+          "explanation": "Compound growth is about earnings, not fees."
+        }
+      ],
+      "id": "s14"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which money probably should not be invested in stocks?",
+      "options": [
+        {
+          "text": "Money you need for rent next month",
+          "correct": true,
+          "explanation": "Right. Short-term money should be safe and easy to reach."
+        },
+        {
+          "text": "Money for retirement decades away",
+          "correct": false,
+          "explanation": "Long time horizons can handle more ups and downs."
+        }
+      ],
+      "id": "s15"
+    },
+    {
+      "type": "true_false",
+      "statement": "An offer that promises high returns with no risk is a warning sign.",
+      "answer": true,
+      "explanation": "Higher returns come with higher risk. \"Guaranteed\" high returns are a classic fraud sign.",
+      "id": "s16"
+    },
+    {
+      "type": "reflection",
+      "prompt": "What is one long-term goal you might invest for someday? How long until you would need the money?",
+      "id": "s17"
+    }
+  ],
+  "sources": [
+    "https://www.investor.gov/introduction-investing",
+    "https://www.investor.gov/financial-tools-calculators/calculators/compound-interest-calculator",
+    "https://www.investor.gov/introduction-investing/investing-basics/investment-products/mutual-funds-and-exchange-traded-1",
+    "https://www.investor.gov/introduction-investing/getting-started/assessing-your-risk-tolerance"
+  ],
+  "review_date": "2026-12-12",
+  "keywords": "investing compound interest index fund stocks risk diversification"
+}

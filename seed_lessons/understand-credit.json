@@ -1,0 +1,215 @@
+{
+  "slug": "understand-credit",
+  "category": "Money & Budgeting",
+  "title": "How2 Understand Credit",
+  "description": "Learn what borrowing costs and how to read the terms before you sign.",
+  "minutes": 12,
+  "difficulty": "Beginner",
+  "audience": "Teens and young adults (about 15 to 24)",
+  "objectives": [
+    "Explain what credit is and how interest works",
+    "Find the APR, fees and minimum payment in an offer",
+    "Estimate how much interest a balance costs each month"
+  ],
+  "vocabulary": [
+    {
+      "term": "Credit",
+      "definition": "Borrowing money now and agreeing to pay it back later, usually with interest."
+    },
+    {
+      "term": "Interest",
+      "definition": "The cost of borrowing money."
+    },
+    {
+      "term": "APR",
+      "definition": "Annual percentage rate: the yearly cost of borrowing, shown as a percentage."
+    },
+    {
+      "term": "Minimum payment",
+      "definition": "The smallest amount you must pay each month to keep the account in good standing."
+    },
+    {
+      "term": "Balance",
+      "definition": "The amount you still owe."
+    },
+    {
+      "term": "Credit limit",
+      "definition": "The most you are allowed to borrow on a card or line of credit."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "body": "## Quick explanation\n\nCredit means borrowing money under an agreement to pay it back later. Credit cards, car loans and student loans are all kinds of credit. Most credit costs money in the form of **interest** and sometimes **fees**.",
+      "id": "s1"
+    },
+    {
+      "type": "text",
+      "body": "## Why it matters\n\nUsed carefully, credit can help you handle big purchases and build a credit history. Used carelessly, interest can make a small purchase cost much more than its price tag.",
+      "id": "s2"
+    },
+    {
+      "type": "flashcards",
+      "title": "Flashcards: key words",
+      "id": "s3"
+    },
+    {
+      "type": "text",
+      "body": "## Step by step\n\n**1. Find the APR.** The annual percentage rate tells you the yearly cost of borrowing. A card can have different APRs for purchases, cash advances and balance transfers.\n\n**2. Look for fees.** Common ones are annual fees, late fees and cash advance fees.\n\n**3. Read the minimum payment.** Paying only the minimum keeps the account current, but most of a small payment can go to interest, so the balance shrinks slowly.",
+      "id": "s4"
+    },
+    {
+      "type": "true_false",
+      "statement": "If you pay your full credit card statement balance by the due date, you usually avoid paying interest on purchases.",
+      "answer": true,
+      "explanation": "Most cards give a grace period on purchases when you pay the full statement balance on time. Check your card agreement to be sure.",
+      "id": "s5"
+    },
+    {
+      "type": "text",
+      "body": "**4. Estimate the monthly interest.** A rough estimate: balance × APR ÷ 12. Card companies usually calculate interest daily, so the real number can differ a little.\n\n**5. Decide if you need to borrow at all.** Waiting and saving costs nothing in interest.",
+      "id": "s6"
+    },
+    {
+      "type": "text",
+      "body": "## Worked example\n\n**Example numbers only.** You carry a **$1,200** balance on a card with a **24% APR**. A rough monthly interest estimate is $1,200 × 0.24 ÷ 12.",
+      "id": "s7"
+    },
+    {
+      "type": "fill_blank",
+      "prompt": "Using the rough estimate, about how many dollars of interest is that for one month?",
+      "kind": "number",
+      "answer": 24,
+      "tolerance": 0.5,
+      "explanation": "$1,200 × 0.24 = $288 a year, and $288 ÷ 12 = $24 a month.",
+      "id": "s8"
+    },
+    {
+      "type": "scenario",
+      "title": "Your first card offer",
+      "nodes": [
+        {
+          "text": "A store offers you a card at the register: \"Save 15% today if you open a card!\" The APR is printed in small type.",
+          "choices": [
+            {
+              "label": "Sign up right away for the discount",
+              "feedback": "The discount is real, but if you carry a balance, the interest can cost more than you saved.",
+              "next": 1
+            },
+            {
+              "label": "Ask to read the terms first",
+              "feedback": "Good call. Reading the APR and fees first means no surprises.",
+              "next": 2
+            }
+          ]
+        },
+        {
+          "text": "You signed up. Your first statement shows a balance of $200.",
+          "choices": [
+            {
+              "label": "Pay the full statement balance by the due date",
+              "feedback": "Nice. Paying in full usually means no interest on purchases.",
+              "next": null
+            },
+            {
+              "label": "Pay only the minimum",
+              "feedback": "The account stays current, but interest gets added to what is left.",
+              "next": null
+            }
+          ]
+        },
+        {
+          "text": "The terms show a high APR and a yearly fee. You decide you do not need another card right now.",
+          "choices": []
+        }
+      ],
+      "id": "s9"
+    },
+    {
+      "type": "checklist",
+      "title": "Try it at home",
+      "items": [
+        "Find a credit card offer or loan ad (online or in the mail)",
+        "Circle the APR for purchases",
+        "Find any yearly or late fees",
+        "Find what happens if you pay late"
+      ],
+      "id": "s10"
+    },
+    {
+      "type": "callout",
+      "style": "mistakes",
+      "title": "",
+      "body": "- Looking only at the monthly payment, not the APR and total cost.\n- Paying only the minimum every month.\n- Missing payments. Late payments can add fees and hurt your credit history.\n- Using a cash advance, which often has a higher APR and a fee.",
+      "id": "s11"
+    },
+    {
+      "type": "callout",
+      "style": "safety",
+      "title": "",
+      "body": "Never give your card number or login to someone who contacts you first, even if they say they are from your bank. Call the number on the back of your card instead.",
+      "id": "s12"
+    },
+    {
+      "type": "text",
+      "body": "## Knowledge check\n\nAnswer the questions below. You get feedback on every answer, and you can try again.",
+      "id": "s13"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does APR tell you?",
+      "options": [
+        {
+          "text": "The yearly cost of borrowing as a percentage",
+          "correct": true,
+          "explanation": "Right. A higher APR means borrowing costs more."
+        },
+        {
+          "text": "How much you are allowed to borrow",
+          "correct": false,
+          "explanation": "That is the credit limit."
+        },
+        {
+          "text": "Your credit score",
+          "correct": false,
+          "explanation": "Your score is a separate number based on your credit history."
+        }
+      ],
+      "id": "s14"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each term to what it means.",
+      "pairs": [
+        {
+          "term": "Balance",
+          "definition": "What you still owe"
+        },
+        {
+          "term": "Credit limit",
+          "definition": "The most you can borrow"
+        },
+        {
+          "term": "Minimum payment",
+          "definition": "The least you must pay this month"
+        }
+      ],
+      "explanation": "Knowing these three terms helps you read any statement.",
+      "id": "s15"
+    },
+    {
+      "type": "true_false",
+      "statement": "Paying only the minimum is the cheapest way to pay off a card.",
+      "answer": false,
+      "explanation": "Paying more than the minimum reduces your balance faster and lowers total interest.",
+      "id": "s16"
+    }
+  ],
+  "sources": [
+    "https://www.consumerfinance.gov/consumer-tools/credit-cards/",
+    "https://www.consumerfinance.gov/ask-cfpb/what-is-a-credit-card-interest-rate-what-does-apr-mean-en-44/"
+  ],
+  "review_date": "2026-12-12",
+  "keywords": "credit card interest apr debt borrowing",
+  "replaces": "How2 Understand Credit"
+}

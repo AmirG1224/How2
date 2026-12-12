@@ -1,0 +1,199 @@
+{
+  "slug": "pay-off-debt",
+  "category": "Money & Budgeting",
+  "title": "How2 Pay Off Debt",
+  "description": "Compare the avalanche and snowball methods and make a plan you can stick to.",
+  "minutes": 15,
+  "difficulty": "Intermediate",
+  "audience": "Teens and young adults (about 15 to 24)",
+  "objectives": [
+    "List your debts with balance, APR and minimum payment",
+    "Compare the avalanche and snowball methods",
+    "Recognize debt relief red flags and your rights with debt collectors"
+  ],
+  "vocabulary": [
+    {
+      "term": "Avalanche method",
+      "definition": "Paying extra on the debt with the highest interest rate first."
+    },
+    {
+      "term": "Snowball method",
+      "definition": "Paying extra on the smallest balance first."
+    },
+    {
+      "term": "Minimum payment",
+      "definition": "The smallest payment due each month on a debt."
+    },
+    {
+      "term": "APR",
+      "definition": "The yearly cost of borrowing, as a percentage."
+    },
+    {
+      "term": "Debt collector",
+      "definition": "A company that tries to collect debts, often for another company."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "body": "## Quick explanation\n\nPaying off debt means paying more than the minimum on at least one debt while keeping up with the minimums on all the others. Two popular ways to choose which debt gets the extra money are the **avalanche** and **snowball** methods.",
+      "id": "s1"
+    },
+    {
+      "type": "text",
+      "body": "## Why it matters\n\nInterest keeps adding to what you owe. A clear plan helps you pay less interest, get out of debt sooner, and free up money for your goals.",
+      "id": "s2"
+    },
+    {
+      "type": "flashcards",
+      "title": "Flashcards: key words",
+      "id": "s3"
+    },
+    {
+      "type": "text",
+      "body": "## Step by step\n\n**1. List every debt.** Write down the balance, APR and minimum payment for each.\n\n**2. Pay every minimum.** Missing a minimum can bring late fees and hurt your credit.\n\n**3. Find extra money.** Look at your budget for an amount you can add each month.\n\n**4. Choose a method.**\n\n- **Avalanche:** put the extra toward the **highest APR** first. This usually saves the most interest.\n- **Snowball:** put the extra toward the **smallest balance** first. Paying off a debt quickly can keep you motivated.",
+      "id": "s4"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Debt A: $500 at 25% APR. Debt B: $1,500 at 18% APR. With the avalanche method, which gets the extra money first?",
+      "options": [
+        {
+          "text": "Debt A",
+          "correct": true,
+          "explanation": "Right. It has the higher APR."
+        },
+        {
+          "text": "Debt B",
+          "correct": false,
+          "explanation": "Debt B has the bigger balance but a lower APR."
+        }
+      ],
+      "id": "s5"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Same debts. With the snowball method, which gets the extra money first?",
+      "options": [
+        {
+          "text": "Debt A",
+          "correct": true,
+          "explanation": "Right. It has the smaller balance. In this example both methods start with Debt A."
+        },
+        {
+          "text": "Debt B",
+          "correct": false,
+          "explanation": "The snowball method starts with the smallest balance."
+        }
+      ],
+      "id": "s6"
+    },
+    {
+      "type": "text",
+      "body": "**5. Roll it over.** When one debt is paid off, add its payment to the next one on your list.\n\n**6. Know your rights.** If a debt collector contacts you, you have rights under federal law. You can ask the collector to verify the debt. The CFPB explains your options.",
+      "id": "s7"
+    },
+    {
+      "type": "text",
+      "body": "## Worked example\n\n**Example numbers only, using a rough estimate.** A **$1,200** balance at **24% APR** costs about $1,200 × 0.24 ÷ 12 in interest a month.",
+      "id": "s8"
+    },
+    {
+      "type": "fill_blank",
+      "prompt": "About how many dollars of interest is that per month?",
+      "kind": "number",
+      "answer": 24,
+      "tolerance": 0.5,
+      "explanation": "$1,200 × 0.24 ÷ 12 = $24. Paying extra on the highest-APR debt cuts this cost first.",
+      "id": "s9"
+    },
+    {
+      "type": "checklist",
+      "title": "Try it at home",
+      "items": [
+        "List each debt with its balance, APR and minimum payment",
+        "Add up all minimum payments",
+        "Find one amount you could pay extra each month",
+        "Choose avalanche or snowball and write down your first target"
+      ],
+      "id": "s10"
+    },
+    {
+      "type": "callout",
+      "style": "mistakes",
+      "title": "",
+      "body": "- Skipping minimum payments on the other debts.\n- Adding new debt while paying old debt off.\n- Picking a plan so tight that one surprise expense breaks it. Keep a small emergency fund.",
+      "id": "s11"
+    },
+    {
+      "type": "callout",
+      "style": "safety",
+      "title": "Watch out for debt relief scams",
+      "body": "Be careful with companies that promise to make your debt disappear or ask for fees before they have settled any of your debts. Check the CFPB's debt collection guidance before you sign anything.",
+      "id": "s12"
+    },
+    {
+      "type": "text",
+      "body": "## Knowledge check\n\nAnswer the questions below. You get feedback on every answer, and you can try again.",
+      "id": "s13"
+    },
+    {
+      "type": "true_false",
+      "statement": "The avalanche method usually saves the most money on interest.",
+      "answer": true,
+      "explanation": "Paying the highest-APR debt first reduces the most expensive interest first.",
+      "id": "s14"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What should you always keep paying on every debt?",
+      "options": [
+        {
+          "text": "At least the minimum payment",
+          "correct": true,
+          "explanation": "Right. Then put any extra toward your target debt."
+        },
+        {
+          "text": "Nothing until the first one is paid off",
+          "correct": false,
+          "explanation": "Missing minimums leads to late fees and credit damage."
+        },
+        {
+          "text": "Whatever is left after wants",
+          "correct": false,
+          "explanation": "Debt minimums are needs in your budget."
+        }
+      ],
+      "id": "s15"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "A debt collector contacts you about a debt you do not recognize. What can you do?",
+      "options": [
+        {
+          "text": "Pay right away so they stop calling",
+          "correct": false,
+          "explanation": "First make sure the debt is real and yours."
+        },
+        {
+          "text": "Ask them to verify the debt",
+          "correct": true,
+          "explanation": "Right. You have the right to ask for information about the debt."
+        },
+        {
+          "text": "Give them your bank login so they can check",
+          "correct": false,
+          "explanation": "Never share your login with anyone."
+        }
+      ],
+      "id": "s16"
+    }
+  ],
+  "sources": [
+    "https://www.consumerfinance.gov/consumer-tools/credit-cards/",
+    "https://www.consumerfinance.gov/consumer-tools/debt-collection/",
+    "https://www.consumerfinance.gov/consumer-tools/debt-collection/answers/"
+  ],
+  "review_date": "2026-12-12",
+  "keywords": "debt pay off avalanche snowball interest debt collector"
+}

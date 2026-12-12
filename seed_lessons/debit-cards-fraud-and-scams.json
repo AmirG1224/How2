@@ -1,0 +1,242 @@
+{
+  "slug": "debit-cards-fraud-and-scams",
+  "category": "Money & Budgeting",
+  "title": "How2 Use a Debit Card Safely and Spot Scams",
+  "description": "Protect your money from fraud, phishing, fake checks and payment-app scams.",
+  "minutes": 15,
+  "difficulty": "Beginner",
+  "audience": "Teens and young adults (about 15 to 24)",
+  "objectives": [
+    "Use a debit card safely online and in person",
+    "Recognize phishing, fake check and payment-app scams",
+    "Know what to do and where to report if something goes wrong"
+  ],
+  "vocabulary": [
+    {
+      "term": "Debit card",
+      "definition": "A card that takes money straight from your checking account."
+    },
+    {
+      "term": "Fraud",
+      "definition": "Someone using your money or information without permission."
+    },
+    {
+      "term": "Phishing",
+      "definition": "Fake messages that try to get you to click a link or share passwords or codes."
+    },
+    {
+      "term": "Fake check scam",
+      "definition": "Someone sends you a check, asks you to send part of the money back, and the check later bounces."
+    },
+    {
+      "term": "Payment app",
+      "definition": "An app for sending money to other people, often instantly."
+    },
+    {
+      "term": "Two-factor authentication",
+      "definition": "A second login step, such as a code, that protects your account."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "body": "## Quick explanation\n\nA debit card spends money straight from your checking account. That makes it convenient, and it also means a thief can drain real money fast. Scammers also try to trick you into sending money yourself.",
+      "id": "s1"
+    },
+    {
+      "type": "text",
+      "body": "## Why it matters\n\nMoney you send to a scammer can be very hard to get back. Knowing the warning signs, and acting fast when something looks wrong, protects you.",
+      "id": "s2"
+    },
+    {
+      "type": "flashcards",
+      "title": "Flashcards: key words",
+      "id": "s3"
+    },
+    {
+      "type": "text",
+      "body": "## Step by step\n\n**1. Protect your card and PIN.** Cover the keypad, never write your PIN on the card, and use ATMs in well-lit, busy places.\n\n**2. Turn on alerts.** Text or app alerts for every purchase help you spot a charge you did not make.\n\n**3. Use strong logins.** Use a unique password for your bank and turn on two-factor authentication.\n\n**4. Report problems right away.** If your card is lost or you see a charge you do not recognize, contact your bank immediately. The sooner you report, the more federal rules limit what you can lose.",
+      "id": "s4"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "You get a text: \"Your bank account is locked. Click here and enter your login to unlock it.\" What do you do?",
+      "options": [
+        {
+          "text": "Click the link and log in",
+          "correct": false,
+          "explanation": "This is a classic phishing message. The link may lead to a fake site that steals your login."
+        },
+        {
+          "text": "Reply with your account number",
+          "correct": false,
+          "explanation": "Never send account details to someone who contacts you first."
+        },
+        {
+          "text": "Ignore the link and contact your bank using the number on your card or the official app",
+          "correct": true,
+          "explanation": "Right. Go to the bank directly, never through the message."
+        }
+      ],
+      "id": "s5"
+    },
+    {
+      "type": "text",
+      "body": "## Common scams\n\n- **Phishing:** messages that pretend to be your bank, a delivery company or a government agency and ask you to click, log in or share a code.\n- **Fake checks:** someone overpays you with a check and asks you to send back the difference. The money may show as available before the check clears, and when it bounces you owe the bank.\n- **Payment-app scams:** sending money on a payment app is like handing over cash. Scammers pose as sellers, landlords or \"support\" agents.\n- **Pay-this-way requests:** anyone who insists on gift cards, wire transfers or cryptocurrency is almost always a scammer.",
+      "id": "s6"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each warning sign to the scam.",
+      "pairs": [
+        {
+          "term": "\"Send back the extra money from the check\"",
+          "definition": "Fake check scam"
+        },
+        {
+          "term": "\"Verify your account by entering this code\"",
+          "definition": "Phishing"
+        },
+        {
+          "term": "\"Pay the deposit on the app before you see the apartment\"",
+          "definition": "Payment-app scam"
+        },
+        {
+          "term": "\"Pay the fine with gift cards\"",
+          "definition": "Pay-this-way scam"
+        }
+      ],
+      "explanation": "Pressure, secrecy and unusual payment methods are red flags in every scam.",
+      "id": "s7"
+    },
+    {
+      "type": "scenario",
+      "title": "Online sale",
+      "nodes": [
+        {
+          "text": "You are selling a used bike online. A buyer offers to pay $400 by check, which is $100 more than your price. They ask you to send the extra $100 to their \"mover\" with a payment app.",
+          "choices": [
+            {
+              "label": "Deposit the check and send the $100",
+              "feedback": "This is a fake check scam. When the check bounces, you lose the bike, the $100, and you may owe the bank.",
+              "next": 1
+            },
+            {
+              "label": "Say no and ask to be paid the exact price in person",
+              "feedback": "Good call. Overpayment with a request to send money back is a major warning sign.",
+              "next": 2
+            }
+          ]
+        },
+        {
+          "text": "A week later, your bank tells you the check was fake. Report it to your bank and at ReportFraud.ftc.gov.",
+          "choices": []
+        },
+        {
+          "text": "The \"buyer\" stops replying. You avoided the scam.",
+          "choices": []
+        }
+      ],
+      "id": "s8"
+    },
+    {
+      "type": "checklist",
+      "title": "Try it at home",
+      "items": [
+        "Turn on purchase alerts in your bank app",
+        "Turn on two-factor authentication for your bank login",
+        "Save your bank's official phone number in your contacts",
+        "Review last month's transactions for anything you do not recognize"
+      ],
+      "id": "s9"
+    },
+    {
+      "type": "callout",
+      "style": "mistakes",
+      "title": "",
+      "body": "- Clicking links in unexpected texts or emails about your account.\n- Sharing one-time login codes. A real bank will not ask for them.\n- Using payment apps to pay strangers.\n- Waiting days to report a lost card.",
+      "id": "s10"
+    },
+    {
+      "type": "callout",
+      "style": "safety",
+      "title": "",
+      "body": "If you think you have been scammed: contact your bank right away, change your passwords, and report it at ReportFraud.ftc.gov. If someone is using your identity, go to IdentityTheft.gov for a recovery plan.",
+      "id": "s11"
+    },
+    {
+      "type": "text",
+      "body": "## Knowledge check\n\nAnswer the questions below. You get feedback on every answer, and you can try again.",
+      "id": "s12"
+    },
+    {
+      "type": "true_false",
+      "statement": "If money from a check shows as available in your account, the check has definitely cleared.",
+      "answer": false,
+      "explanation": "Banks must make deposited funds available quickly, but a fake check can still bounce days or weeks later.",
+      "id": "s13"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which payment request is a strong sign of a scam?",
+      "options": [
+        {
+          "text": "Paying a known company through its official website",
+          "correct": false,
+          "explanation": "That is normal, as long as you typed the address yourself."
+        },
+        {
+          "text": "Being told to pay with gift cards",
+          "correct": true,
+          "explanation": "Right. Real government agencies and businesses do not demand gift cards."
+        },
+        {
+          "text": "Paying a friend back for lunch on a payment app",
+          "correct": false,
+          "explanation": "That is normal, because you know the person."
+        }
+      ],
+      "id": "s14"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "You see a debit card charge you did not make. What first?",
+      "options": [
+        {
+          "text": "Wait a month to see if it happens again",
+          "correct": false,
+          "explanation": "Waiting can increase how much you lose."
+        },
+        {
+          "text": "Contact your bank right away",
+          "correct": true,
+          "explanation": "Right. Reporting quickly gives you the most protection."
+        },
+        {
+          "text": "Post about it on social media",
+          "correct": false,
+          "explanation": "That does not stop the fraud and may expose more of your information."
+        }
+      ],
+      "id": "s15"
+    },
+    {
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: Sending money on a payment app is a lot like paying with ____.",
+      "kind": "text",
+      "accepted": [
+        "cash"
+      ],
+      "explanation": "Once sent, it is usually hard or impossible to get back, so only pay people you know and trust.",
+      "id": "s16"
+    }
+  ],
+  "sources": [
+    "https://www.consumerfinance.gov/consumer-tools/fraud/",
+    "https://www.consumerfinance.gov/consumer-tools/fraud/answers/",
+    "https://reportfraud.ftc.gov/",
+    "https://identitytheft.gov/"
+  ],
+  "review_date": "2026-12-12",
+  "keywords": "debit card fraud scam phishing fake check payment app identity theft"
+}

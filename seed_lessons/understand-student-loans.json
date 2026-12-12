@@ -1,0 +1,221 @@
+{
+  "slug": "understand-student-loans",
+  "category": "Money & Budgeting",
+  "title": "How2 Understand Student Loans",
+  "description": "Compare federal and private loans, see how interest adds up, and know where to find repayment options.",
+  "minutes": 15,
+  "difficulty": "Intermediate",
+  "audience": "Teens and young adults (about 15 to 24)",
+  "objectives": [
+    "Explain the differences between federal and private student loans",
+    "Describe how interest builds up on a loan",
+    "Find official repayment information and tools"
+  ],
+  "vocabulary": [
+    {
+      "term": "Federal student loan",
+      "definition": "A loan from the U.S. Department of Education, applied for through the FAFSA."
+    },
+    {
+      "term": "Private student loan",
+      "definition": "A loan from a bank, credit union or other lender, usually with a credit check."
+    },
+    {
+      "term": "FAFSA",
+      "definition": "The Free Application for Federal Student Aid."
+    },
+    {
+      "term": "Subsidized loan",
+      "definition": "A federal loan where the government pays the interest while you are in school at least half-time and during some other periods."
+    },
+    {
+      "term": "Unsubsidized loan",
+      "definition": "A loan where interest builds up from the start."
+    },
+    {
+      "term": "Principal",
+      "definition": "The amount you borrowed, not counting interest."
+    },
+    {
+      "term": "Cosigner",
+      "definition": "Someone who agrees to repay a loan if the borrower does not."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "body": "## Quick explanation\n\nStudent loans are money borrowed for education that you must pay back, with interest. They come from the federal government or from private lenders, and the two work differently.",
+      "id": "s1"
+    },
+    {
+      "type": "text",
+      "body": "## Why it matters\n\nStudent loan payments can last for years. Knowing the differences before you borrow, and borrowing only what you need, can save you a lot of money and stress.",
+      "id": "s2"
+    },
+    {
+      "type": "flashcards",
+      "title": "Flashcards: key words",
+      "id": "s3"
+    },
+    {
+      "type": "text",
+      "body": "## Step by step\n\n**1. Start with free money.** Look for grants and scholarships first; they usually do not have to be repaid.\n\n**2. Fill out the FAFSA.** It is free and is how you apply for federal student aid, including federal loans.\n\n**3. Compare federal and private loans.** Federal loans generally have fixed interest rates set by law and offer repayment options, such as plans based on income, and ways to pause payments in hardship. Private loans usually require a credit check, often a cosigner, and offer fewer protections.",
+      "id": "s4"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which statement about federal student loans is generally true?",
+      "options": [
+        {
+          "text": "They require a parent to cosign",
+          "correct": false,
+          "explanation": "Most federal student loans for students do not require a cosigner."
+        },
+        {
+          "text": "They offer repayment options, such as plans based on income",
+          "correct": true,
+          "explanation": "Right. Private loans usually offer fewer options."
+        },
+        {
+          "text": "They do not charge interest",
+          "correct": false,
+          "explanation": "Federal loans charge interest, though the government pays it on subsidized loans during certain periods."
+        }
+      ],
+      "id": "s5"
+    },
+    {
+      "type": "text",
+      "body": "**4. Understand interest.** On unsubsidized and private loans, interest starts building right away. Unpaid interest can later be added to your principal, so you then pay interest on a bigger amount.\n\n**5. Borrow only what you need.** Estimate your total cost before accepting the full amount offered.\n\n**6. Know where to find repayment options.** Repayment plans and rules change over time. Use StudentAid.gov and its Loan Simulator for the current federal options, and contact your loan servicer with questions.",
+      "id": "s6"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each term to its meaning.",
+      "pairs": [
+        {
+          "term": "Principal",
+          "definition": "The amount you borrowed"
+        },
+        {
+          "term": "Subsidized",
+          "definition": "Government pays interest during certain periods"
+        },
+        {
+          "term": "Unsubsidized",
+          "definition": "Interest builds up from the start"
+        },
+        {
+          "term": "Cosigner",
+          "definition": "Someone who agrees to repay if you do not"
+        }
+      ],
+      "explanation": "These terms appear in every loan offer.",
+      "id": "s7"
+    },
+    {
+      "type": "text",
+      "body": "## Worked example\n\n**Example numbers only, using simple interest for one year to keep the math easy.** You borrow **$10,000** at **5%** a year.",
+      "id": "s8"
+    },
+    {
+      "type": "fill_blank",
+      "prompt": "How many dollars of interest is that for one year?",
+      "kind": "number",
+      "answer": 500,
+      "tolerance": 0,
+      "explanation": "$10,000 × 0.05 = $500.",
+      "id": "s9"
+    },
+    {
+      "type": "checklist",
+      "title": "Try it at home",
+      "items": [
+        "Make a free account at StudentAid.gov (or explore it with a family member)",
+        "Find the FAFSA deadline for your state and school",
+        "Search for two scholarships you could apply for",
+        "Try the Loan Simulator with an example loan amount"
+      ],
+      "id": "s10"
+    },
+    {
+      "type": "callout",
+      "style": "mistakes",
+      "title": "",
+      "body": "- Accepting more loan money than you need.\n- Taking private loans before federal options.\n- Ignoring interest while you are in school.\n- Losing track of who your loan servicer is.",
+      "id": "s11"
+    },
+    {
+      "type": "callout",
+      "style": "safety",
+      "title": "Watch out for student loan scams",
+      "body": "You never have to pay for help with the FAFSA or with federal student loans. Be wary of companies that charge fees for \"loan forgiveness\" or ask for your FSA ID login. Never share it.",
+      "id": "s12"
+    },
+    {
+      "type": "text",
+      "body": "## Knowledge check\n\nAnswer the questions below. You get feedback on every answer, and you can try again.",
+      "id": "s13"
+    },
+    {
+      "type": "true_false",
+      "statement": "The FAFSA costs money to submit.",
+      "answer": false,
+      "explanation": "The FAFSA is free. Its name starts with \"Free\".",
+      "id": "s14"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Where should you look for current federal repayment plans?",
+      "options": [
+        {
+          "text": "StudentAid.gov and its Loan Simulator",
+          "correct": true,
+          "explanation": "Right. It is the official source, and plans change over time."
+        },
+        {
+          "text": "A social media post",
+          "correct": false,
+          "explanation": "Posts can be outdated or wrong."
+        },
+        {
+          "text": "A company that charges to explain forgiveness",
+          "correct": false,
+          "explanation": "Official help is free."
+        }
+      ],
+      "id": "s15"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which usually comes first when paying for school?",
+      "options": [
+        {
+          "text": "Grants and scholarships",
+          "correct": true,
+          "explanation": "Right. They usually do not have to be paid back."
+        },
+        {
+          "text": "Private loans",
+          "correct": false,
+          "explanation": "Private loans usually have fewer protections, so most people look at them last."
+        },
+        {
+          "text": "A credit card",
+          "correct": false,
+          "explanation": "Credit cards often have high interest rates."
+        }
+      ],
+      "id": "s16"
+    }
+  ],
+  "sources": [
+    "https://studentaid.gov/understand-aid/types/loans",
+    "https://studentaid.gov/understand-aid/types/loans/federal-vs-private",
+    "https://studentaid.gov/manage-loans/repayment/plans",
+    "https://studentaid.gov/loan-simulator/",
+    "https://www.consumerfinance.gov/consumer-tools/student-loans/"
+  ],
+  "review_date": "2026-12-12",
+  "keywords": "student loans fafsa federal private interest repayment college"
+}

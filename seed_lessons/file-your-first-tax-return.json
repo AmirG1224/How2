@@ -1,0 +1,201 @@
+{
+  "slug": "file-your-first-tax-return",
+  "category": "Money & Budgeting",
+  "title": "How2 File Your First Tax Return",
+  "description": "Understand your W-2, W-4 and Form 1040, and find free ways to file.",
+  "minutes": 20,
+  "difficulty": "Intermediate",
+  "audience": "Teens and young adults (about 15 to 24)",
+  "objectives": [
+    "Explain what Forms W-4, W-2 and 1040 are for",
+    "Decide whether you may need to file, and why you might want to",
+    "Find free, official ways to file and avoid tax scams"
+  ],
+  "vocabulary": [
+    {
+      "term": "Form W-4",
+      "definition": "The form you give your employer to set how much federal income tax is withheld."
+    },
+    {
+      "term": "Form W-2",
+      "definition": "The form your employer sends after the year ends showing your pay and taxes withheld."
+    },
+    {
+      "term": "Form 1040",
+      "definition": "The federal individual income tax return."
+    },
+    {
+      "term": "Refund",
+      "definition": "Money the IRS pays back when more tax was withheld than you owe."
+    },
+    {
+      "term": "Dependent",
+      "definition": "Someone, often a child or student, whom another person can claim on their tax return."
+    },
+    {
+      "term": "Filing deadline",
+      "definition": "The date your return is due, usually around April 15."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "body": "## Quick explanation\n\nIf you earned money last year, you may need to file a federal tax return (Form 1040). Filing compares the tax you actually owe with the tax already withheld from your pay. You either get a **refund** or **owe** the difference.",
+      "id": "s1"
+    },
+    {
+      "type": "text",
+      "body": "## Why it matters\n\nEven if you are not required to file, you may need to file to get back tax that was withheld from your paychecks. Filing correctly and on time also helps you avoid penalties.",
+      "id": "s2"
+    },
+    {
+      "type": "flashcards",
+      "title": "Flashcards: key words",
+      "id": "s3"
+    },
+    {
+      "type": "text",
+      "body": "## Step by step\n\n**1. Know your forms.** You fill out a **W-4** when you start a job. After the year ends, your employer must send you a **W-2** showing what you earned and what was withheld. If you did gig or freelance work, you may get a Form 1099 instead.\n\n**2. Check if you need to file.** It depends on your income, filing status, age and whether someone can claim you as a dependent. The IRS has an interactive tool to check.\n\n**3. If a parent can claim you,** say so on your return. Talk with them before you file.",
+      "id": "s4"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each form to its job.",
+      "pairs": [
+        {
+          "term": "W-4",
+          "definition": "Tells your employer how much to withhold"
+        },
+        {
+          "term": "W-2",
+          "definition": "Shows your yearly pay and taxes withheld"
+        },
+        {
+          "term": "1040",
+          "definition": "Your federal tax return"
+        }
+      ],
+      "explanation": "W-4 at the start, W-2 after the year ends, 1040 when you file.",
+      "id": "s5"
+    },
+    {
+      "type": "text",
+      "body": "**4. Choose a free way to file.** **IRS Free File** offers free guided tax software if your income is under a yearly limit. **VITA** sites offer free help in person from IRS-certified volunteers for people who qualify. Check IRS.gov for this year's rules.\n\n**5. Check your state.** Many states have their own income tax return. Rules vary, so check your state's revenue department.\n\n**6. File by the deadline** (usually around April 15), and keep copies of your return and forms.",
+      "id": "s6"
+    },
+    {
+      "type": "true_false",
+      "statement": "If you earned only a small amount, you might still want to file to get a refund of tax that was withheld.",
+      "answer": true,
+      "explanation": "If tax was withheld but you owe less (or nothing), filing is how you get it back.",
+      "id": "s7"
+    },
+    {
+      "type": "text",
+      "body": "## Worked example\n\n**Example numbers only.** Your W-2 shows **$1,100** of federal income tax withheld. When you fill out your return, your actual tax comes to **$800**.",
+      "id": "s8"
+    },
+    {
+      "type": "fill_blank",
+      "prompt": "How many dollars should your refund be?",
+      "kind": "number",
+      "answer": 300,
+      "tolerance": 0,
+      "explanation": "$1,100 withheld − $800 owed = $300 refund.",
+      "id": "s9"
+    },
+    {
+      "type": "checklist",
+      "title": "Try it at home",
+      "items": [
+        "Find your W-2 (or ask your employer if it has not arrived by early February)",
+        "Use the IRS \"Do I need to file?\" tool",
+        "Ask a parent or guardian whether they plan to claim you as a dependent",
+        "Look up IRS Free File and a VITA site near you",
+        "Mark the filing deadline on your calendar"
+      ],
+      "id": "s10"
+    },
+    {
+      "type": "callout",
+      "style": "mistakes",
+      "title": "",
+      "body": "- Not filing when you could have gotten a refund.\n- Claiming yourself when a parent is also claiming you.\n- Paying for tax software when you qualify for a free option.\n- Throwing away your W-2 or a copy of your return.",
+      "id": "s11"
+    },
+    {
+      "type": "callout",
+      "style": "safety",
+      "title": "Watch out for tax scams",
+      "body": "The IRS usually contacts people first by mail. It will not demand immediate payment with gift cards, wire transfers or cryptocurrency, or threaten to have you arrested. Those are scams.",
+      "id": "s12"
+    },
+    {
+      "type": "text",
+      "body": "## Knowledge check\n\nAnswer the questions below. You get feedback on every answer, and you can try again.",
+      "id": "s13"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "When should your employer send your W-2?",
+      "options": [
+        {
+          "text": "After the tax year ends",
+          "correct": true,
+          "explanation": "Right. If it has not arrived by early in the year, ask your employer."
+        },
+        {
+          "text": "When you start the job",
+          "correct": false,
+          "explanation": "That is when you fill out a W-4."
+        },
+        {
+          "text": "Only if you ask for it",
+          "correct": false,
+          "explanation": "Employers must send it."
+        }
+      ],
+      "id": "s14"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which is a free, official way to get tax help?",
+      "options": [
+        {
+          "text": "VITA volunteer sites",
+          "correct": true,
+          "explanation": "Right. VITA offers free help for people who qualify."
+        },
+        {
+          "text": "Anyone who calls offering to file for you",
+          "correct": false,
+          "explanation": "Unexpected calls are a common scam."
+        },
+        {
+          "text": "A refund advance with high fees",
+          "correct": false,
+          "explanation": "These can be costly and are not free help."
+        }
+      ],
+      "id": "s15"
+    },
+    {
+      "type": "true_false",
+      "statement": "Every state has the same tax rules.",
+      "answer": false,
+      "explanation": "State rules vary. Check your state revenue department.",
+      "id": "s16"
+    }
+  ],
+  "sources": [
+    "https://www.irs.gov/forms-pubs/about-form-1040",
+    "https://www.irs.gov/forms-pubs/about-form-w-2",
+    "https://www.irs.gov/forms-pubs/about-form-w-4",
+    "https://www.irs.gov/help/ita/do-i-need-to-file-a-tax-return",
+    "https://www.irs.gov/e-file-do-your-taxes-for-free",
+    "https://www.irs.gov/individuals/free-tax-return-preparation-for-qualifying-taxpayers",
+    "https://www.irs.gov/filing/individuals/when-to-file"
+  ],
+  "review_date": "2026-12-12",
+  "keywords": "taxes tax return w-2 w-4 1040 refund irs free file vita"
+}
