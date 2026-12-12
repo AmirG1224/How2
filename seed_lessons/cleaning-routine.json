@@ -1,0 +1,209 @@
+{
+  "slug": "cleaning-routine",
+  "category": "Home & Repairs",
+  "title": "How2 Build a Cleaning Routine",
+  "description": "Keep your place clean with simple habits, safe products and a weekly plan.",
+  "minutes": 10,
+  "difficulty": "Beginner",
+  "audience": "Teens and young adults (about 15 to 24)",
+  "objectives": [
+    "Explain the difference between cleaning, sanitizing and disinfecting",
+    "Use cleaning products safely",
+    "Build a simple daily and weekly routine"
+  ],
+  "vocabulary": [
+    {
+      "term": "Cleaning",
+      "definition": "Removing dirt and most germs with soap or detergent and water."
+    },
+    {
+      "term": "Sanitizing",
+      "definition": "Reducing germs to a safer level, often with a weaker bleach solution or sanitizing product."
+    },
+    {
+      "term": "Disinfecting",
+      "definition": "Killing most germs on a surface with a stronger product."
+    },
+    {
+      "term": "Contact time",
+      "definition": "How long a disinfectant must stay wet on a surface to work."
+    },
+    {
+      "term": "Ventilation",
+      "definition": "Fresh air moving through a room, for example from an open window or fan."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "body": "## Quick explanation\n\nThe CDC says cleaning regularly is enough to prevent the spread of germs in most situations. Clean first, then sanitize or disinfect only when needed.",
+      "id": "s1"
+    },
+    {
+      "type": "text",
+      "body": "## Why it matters\n\nA little cleaning every day is easier than a big mess once a month. It also keeps pests and mold away.",
+      "id": "s2"
+    },
+    {
+      "type": "flashcards",
+      "title": "Flashcards: key words",
+      "id": "s3"
+    },
+    {
+      "type": "text",
+      "body": "## Step by step\n\n**1. Clean first.** Use soap or detergent and water. Dirt makes it harder for sanitizers and disinfectants to work.\n\n**2. Follow the label.** Use a product made for each surface, and follow the instructions on the label, including the contact time.\n\n**3. Protect yourself.** Wear gloves if the label says to, and make sure there is fresh air: open a window or use a fan.",
+      "id": "s4"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each word to what it does.",
+      "pairs": [
+        {
+          "term": "Cleaning",
+          "definition": "Removes dirt and most germs"
+        },
+        {
+          "term": "Sanitizing",
+          "definition": "Reduces germs to a safer level"
+        },
+        {
+          "term": "Disinfecting",
+          "definition": "Kills most germs on a surface"
+        },
+        {
+          "term": "Contact time",
+          "definition": "How long a product must stay wet"
+        }
+      ],
+      "explanation": "Clean first, then sanitize or disinfect if needed.",
+      "id": "s5"
+    },
+    {
+      "type": "text",
+      "body": "**4. Never mix products.** The EPA warns never to mix bleach with cleaners that contain ammonia, because toxic fumes could be produced.\n\n**5. Control moisture.** Fix leaks quickly and dry wet areas within 24 to 48 hours to prevent mold. The EPA suggests keeping indoor humidity below 60 percent, ideally between 30 and 50 percent.\n\n**6. Make a routine.** Do a few small things daily, like dishes and wiping counters, and bigger jobs weekly, like the bathroom, floors and trash.",
+      "id": "s6"
+    },
+    {
+      "type": "true_false",
+      "statement": "It is fine to mix bleach with other cleaners to make them stronger.",
+      "answer": false,
+      "explanation": "Never mix bleach with cleaners that contain ammonia. The EPA warns it can make toxic fumes.",
+      "id": "s7"
+    },
+    {
+      "type": "scenario",
+      "title": "Mold in the shower",
+      "nodes": [
+        {
+          "text": "You notice a small patch of mold on the shower wall.",
+          "choices": [
+            {
+              "label": "Scrub it off with detergent and water and dry the area",
+              "feedback": "Right. The EPA says to scrub mold off hard surfaces with detergent and water, then dry completely.",
+              "next": 1
+            },
+            {
+              "label": "Mix bleach and another cleaner to make it stronger",
+              "feedback": "Never mix bleach with ammonia cleaners. It can produce toxic fumes.",
+              "next": 2
+            }
+          ]
+        },
+        {
+          "text": "Good. Run the fan or open a window after showers to keep moisture down.",
+          "choices": []
+        },
+        {
+          "text": "That is dangerous. Use one product at a time and follow its label.",
+          "choices": []
+        }
+      ],
+      "id": "s8"
+    },
+    {
+      "type": "checklist",
+      "title": "Try it at home",
+      "items": [
+        "Write a list of 3 daily and 3 weekly cleaning jobs",
+        "Read the label on one cleaning product you own",
+        "Store cleaning products away from food",
+        "Open a window or run the fan when you clean"
+      ],
+      "id": "s9"
+    },
+    {
+      "type": "callout",
+      "style": "mistakes",
+      "title": "",
+      "body": "- Spraying disinfectant on a dirty surface without cleaning it first.\n- Wiping a disinfectant off before its contact time.\n- Mixing cleaning products.\n- Leaving wet areas to dry on their own.",
+      "id": "s10"
+    },
+    {
+      "type": "text",
+      "body": "## Knowledge check\n\nAnswer the questions below. You get feedback on every answer, and you can try again.",
+      "id": "s11"
+    },
+    {
+      "type": "true_false",
+      "statement": "In most homes, regular cleaning is enough to prevent the spread of germs.",
+      "answer": true,
+      "explanation": "Right. That is what the CDC says.",
+      "id": "s12"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Why clean a surface before you disinfect it?",
+      "options": [
+        {
+          "text": "Dirt can stop the disinfectant from reaching germs",
+          "correct": true,
+          "explanation": "Right. Clean first, then disinfect."
+        },
+        {
+          "text": "It is not needed",
+          "correct": false,
+          "explanation": "The CDC says to clean surfaces before you disinfect them."
+        },
+        {
+          "text": "So the surface smells better",
+          "correct": false,
+          "explanation": "The reason is that dirt blocks the chemicals."
+        }
+      ],
+      "id": "s13"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What indoor humidity does the EPA suggest to help prevent mold?",
+      "options": [
+        {
+          "text": "Below 60 percent, ideally 30 to 50 percent",
+          "correct": true,
+          "explanation": "Right."
+        },
+        {
+          "text": "Above 80 percent",
+          "correct": false,
+          "explanation": "That is very damp and helps mold grow."
+        },
+        {
+          "text": "It does not matter",
+          "correct": false,
+          "explanation": "Moisture control is the key to mold control."
+        }
+      ],
+      "id": "s14"
+    },
+    {
+      "type": "reflection",
+      "prompt": "Which cleaning job do you put off the most, and when could you fit it into your week?",
+      "id": "s15"
+    }
+  ],
+  "sources": [
+    "https://www.cdc.gov/hygiene/about/when-and-how-to-clean-and-disinfect-your-home.html",
+    "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home"
+  ],
+  "review_date": "2026-12-12",
+  "keywords": "cleaning routine disinfect sanitize mold bleach chores home"
+}

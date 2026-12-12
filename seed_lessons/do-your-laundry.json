@@ -1,0 +1,196 @@
+{
+  "slug": "do-your-laundry",
+  "category": "Home & Repairs",
+  "title": "How2 Do Your Laundry",
+  "description": "Decode the care label and keep your favorites in good shape.",
+  "minutes": 8,
+  "difficulty": "Beginner",
+  "audience": "Teens and young adults (about 15 to 24)",
+  "objectives": [
+    "Read a care label before washing and drying",
+    "Sort, load and wash clothes with the right settings",
+    "Use a washer and dryer safely"
+  ],
+  "vocabulary": [
+    {
+      "term": "Care label",
+      "definition": "The tag sewn into clothing that says how to wash, dry and iron it."
+    },
+    {
+      "term": "Sort",
+      "definition": "Splitting laundry into loads, for example darks, lights and delicates."
+    },
+    {
+      "term": "Lint filter",
+      "definition": "The screen in a dryer that catches fluff from clothes. It needs cleaning before every load."
+    },
+    {
+      "term": "Cycle",
+      "definition": "A washer or dryer setting, such as normal, delicate or heavy duty."
+    },
+    {
+      "term": "Pretreat",
+      "definition": "Putting stain remover on a stain before washing."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "body": "## Quick explanation\n\nLaundry works best when you follow the care label in each piece of clothing and the instructions for your machine and detergent.",
+      "id": "s1"
+    },
+    {
+      "type": "text",
+      "body": "## Why it matters\n\nSorting and using the right settings protect your clothes, so they last longer and you do not have to wash things twice. A shrunken sweater or a pink load of whites costs money to replace.",
+      "id": "s2"
+    },
+    {
+      "type": "flashcards",
+      "title": "Flashcards: key words",
+      "id": "s3"
+    },
+    {
+      "type": "text",
+      "body": "## Step by step\n\n**1. Read the care labels.** Set aside anything that says hand wash or dry clean only.\n\n**2. Sort and prepare.** Check pockets, close zippers and separate items that might bleed color, like new dark jeans. Pretreat stains following the product instructions.\n\n**3. Load loosely.** Follow the machine's size limits. Measure detergent using the product instructions for your load size.",
+      "id": "s4"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What should guide your wash and dry settings?",
+      "options": [
+        {
+          "text": "The care label on the clothing",
+          "correct": true,
+          "explanation": "Right. Care labels say what each piece can handle."
+        },
+        {
+          "text": "Only the color of the clothes",
+          "correct": false,
+          "explanation": "Color helps you sort, but the care label tells you the settings."
+        },
+        {
+          "text": "Always the hottest setting",
+          "correct": false,
+          "explanation": "Hot water and high heat can shrink or damage many fabrics."
+        }
+      ],
+      "id": "s5"
+    },
+    {
+      "type": "text",
+      "body": "**4. Choose the cycle and temperature.** Use the care label. Cold water works for many everyday loads.\n\n**5. Dry safely.** Clean the dryer lint filter before every load. The U.S. Fire Administration says failure to clean is the leading factor in home clothes dryer fires. Dry items as the label says: some must lay flat or hang.\n\n**6. Store detergent safely.** Keep detergent and laundry packets away from children and pets. Never mix cleaning products.",
+      "id": "s6"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the laundry steps in order.",
+      "items": [
+        "Read the care labels",
+        "Check pockets and sort the clothes",
+        "Load the washer and measure detergent",
+        "Choose the cycle and start the wash",
+        "Clean the lint filter, then dry"
+      ],
+      "explanation": "Labels first, then sort, wash and dry. Clean the lint filter every time.",
+      "id": "s7"
+    },
+    {
+      "type": "text",
+      "body": "## Worked example\n\nA sweater labeled **\"lay flat to dry\"** should not go in a hot dryer. Reshape it gently and let it dry on a clean towel or drying rack.",
+      "id": "s8"
+    },
+    {
+      "type": "checklist",
+      "title": "Try it at home",
+      "items": [
+        "Read the care label on three pieces of clothing",
+        "Sort one load by color and fabric",
+        "Measure detergent using the product's instructions",
+        "Clean the lint filter before you start the dryer"
+      ],
+      "id": "s9"
+    },
+    {
+      "type": "callout",
+      "style": "safety",
+      "title": "Appliance safety",
+      "body": "Plug washers and dryers directly into a wall outlet. The U.S. Fire Administration says never to use an extension cord with a major appliance, because it can overheat and start a fire.",
+      "id": "s10"
+    },
+    {
+      "type": "callout",
+      "style": "mistakes",
+      "title": "",
+      "body": "- Overloading the machine so clothes do not get clean.\n- Using too much detergent.\n- Washing a new dark item with whites.\n- Forgetting to clean the lint filter.",
+      "id": "s11"
+    },
+    {
+      "type": "text",
+      "body": "## Knowledge check\n\nAnswer the questions below. You get feedback on every answer, and you can try again.",
+      "id": "s12"
+    },
+    {
+      "type": "true_false",
+      "statement": "You should clean the dryer lint filter before every load.",
+      "answer": true,
+      "explanation": "Right. Lint buildup is a fire risk.",
+      "id": "s13"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "A shirt's label says \"tumble dry low\". What does that mean?",
+      "options": [
+        {
+          "text": "Use the dryer on low heat",
+          "correct": true,
+          "explanation": "Right. High heat could shrink or damage it."
+        },
+        {
+          "text": "Never use a dryer",
+          "correct": false,
+          "explanation": "That would be \"do not tumble dry\" or \"line dry\"."
+        },
+        {
+          "text": "Dry it outside in the sun only",
+          "correct": false,
+          "explanation": "Tumble means a dryer is fine, on low heat."
+        }
+      ],
+      "id": "s14"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Where should you plug in a dryer?",
+      "options": [
+        {
+          "text": "Directly into a wall outlet",
+          "correct": true,
+          "explanation": "Right. Major appliances should not use extension cords."
+        },
+        {
+          "text": "Into an extension cord",
+          "correct": false,
+          "explanation": "An extension cord can overheat and start a fire."
+        },
+        {
+          "text": "Into a power strip",
+          "correct": false,
+          "explanation": "Major appliances go directly into a wall outlet."
+        }
+      ],
+      "id": "s15"
+    },
+    {
+      "type": "reflection",
+      "prompt": "Which piece of your clothing needs special care, and what does its label say?",
+      "id": "s16"
+    }
+  ],
+  "sources": [
+    "https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/appliance-and-electrical/",
+    "https://www.cdc.gov/hygiene/about/when-and-how-to-clean-and-disinfect-your-home.html"
+  ],
+  "review_date": "2026-12-12",
+  "keywords": "laundry cleaning clothes home care label dryer",
+  "replaces": "How2 Do Your Laundry"
+}
