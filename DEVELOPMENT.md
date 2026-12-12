@@ -1,11 +1,11 @@
 # How2 development
 
-Python 3.12, Flask, SQLite, and vanilla JavaScript. No external database or account provider is required for local development. The original profile README is preserved.
+Python 3.12, Flask, SQLite, and vanilla JavaScript. No external database or account provider is required for local development.
 
 ## Install and run
 
 ```sh
-cd /workspace/Baseboi13
+cd How2   # cd into your clone of the How2 repo
 python -m venv .venv
 .venv/bin/python -m pip install -r requirements.lock
 .venv/bin/python app.py init
