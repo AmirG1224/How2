@@ -1,0 +1,185 @@
+{
+  "slug": "basic-tool-kit",
+  "category": "Home & Repairs",
+  "title": "How2 Build a Basic Tool Kit and Hang Things",
+  "description": "The tools worth owning and how to hang a picture or shelf safely.",
+  "minutes": 10,
+  "difficulty": "Beginner",
+  "audience": "Teens and young adults (about 15 to 24)",
+  "objectives": [
+    "Choose a small set of useful tools",
+    "Pick the right hardware to hang something on a wall",
+    "Avoid hidden wires and pipes and follow rental rules"
+  ],
+  "vocabulary": [
+    {
+      "term": "Stud",
+      "definition": "A wooden or metal post inside a wall that can hold heavy things."
+    },
+    {
+      "term": "Wall anchor",
+      "definition": "A plug that goes into a drywall hole so a screw holds better."
+    },
+    {
+      "term": "Level",
+      "definition": "A tool that shows if something is perfectly straight."
+    },
+    {
+      "term": "Drywall",
+      "definition": "The flat panels that make up most indoor walls."
+    },
+    {
+      "term": "Weight rating",
+      "definition": "The most weight a hook, anchor or bracket is made to hold, printed on the package."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "body": "## Quick explanation\n\nA few basic tools let you handle most small jobs: hanging pictures, tightening loose handles and putting furniture together.",
+      "id": "s1"
+    },
+    {
+      "type": "text",
+      "body": "## Why it matters\n\nSmall fixes done yourself save time and money. The right tools also matter in an emergency: Ready.gov lists a **wrench or pliers (to turn off utilities)** and a **flashlight** in a basic emergency kit.",
+      "id": "s2"
+    },
+    {
+      "type": "flashcards",
+      "title": "Flashcards: key words",
+      "id": "s3"
+    },
+    {
+      "type": "text",
+      "body": "## A starter tool kit\n\n- A hammer\n- Screwdrivers, flat and Phillips (cross-shaped), or one with swappable bits\n- Adjustable wrench and pliers\n- Tape measure\n- A small level\n- Utility knife\n- Flashlight and extra batteries\n- Assorted nails, screws, picture hooks and wall anchors",
+      "id": "s4"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which tool does Ready.gov list for turning off utilities?",
+      "options": [
+        {
+          "text": "A wrench or pliers",
+          "correct": true,
+          "explanation": "Right. It is in Ready.gov's basic emergency kit list."
+        },
+        {
+          "text": "A hammer",
+          "correct": false,
+          "explanation": "Ready.gov lists a wrench or pliers."
+        },
+        {
+          "text": "A tape measure",
+          "correct": false,
+          "explanation": "Ready.gov lists a wrench or pliers."
+        }
+      ],
+      "id": "s5"
+    },
+    {
+      "type": "text",
+      "body": "## Hang something step by step\n\n**1. Check the rules.** In a rental, read your lease or ask your landlord before making holes.\n\n**2. Check the weight.** Find the weight of the item. Choose a hook or anchor with a weight rating higher than that.\n\n**3. Pick the spot.** Avoid drilling or nailing directly above or below outlets and switches, where wires often run, and near sinks and toilets, where pipes run. For heavy items, use a stud.\n\n**4. Measure and mark.** Use a tape measure and level, and mark the spot lightly with a pencil.\n\n**5. Install the hardware.** Follow the package instructions for the hook or anchor. Hang the item and check it with the level.",
+      "id": "s6"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the steps for hanging a picture in order.",
+      "items": [
+        "Check your lease or ask the landlord",
+        "Check the item's weight and choose hardware",
+        "Pick a spot away from outlets and pipes",
+        "Measure, level and mark",
+        "Install the hook and hang the item"
+      ],
+      "explanation": "Rules and weight first, then location, then measure and install.",
+      "id": "s7"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "A mirror weighs 15 pounds. Which hook should you use?",
+      "options": [
+        {
+          "text": "A hook rated for 20 pounds",
+          "correct": true,
+          "explanation": "Right. Choose a rating higher than the item's weight."
+        },
+        {
+          "text": "A hook rated for 10 pounds",
+          "correct": false,
+          "explanation": "It is rated for less than the mirror weighs."
+        },
+        {
+          "text": "Any small nail",
+          "correct": false,
+          "explanation": "Check the weight rating first."
+        }
+      ],
+      "id": "s8"
+    },
+    {
+      "type": "checklist",
+      "title": "Try it at home",
+      "items": [
+        "List the tools you already have",
+        "Add one missing tool to your shopping list",
+        "Find the weight rating on a pack of picture hooks",
+        "Check your lease for rules about holes in walls"
+      ],
+      "id": "s9"
+    },
+    {
+      "type": "callout",
+      "style": "mistakes",
+      "title": "",
+      "body": "- Hanging something heavy on a hook rated for less than its weight.\n- Drilling right above an outlet or switch.\n- Making holes in a rental without checking the lease.\n- Skipping the level and hanging things crooked.",
+      "id": "s10"
+    },
+    {
+      "type": "text",
+      "body": "## Knowledge check\n\nAnswer the questions below. You get feedback on every answer, and you can try again.",
+      "id": "s11"
+    },
+    {
+      "type": "true_false",
+      "statement": "You can find a hook's weight rating on its package.",
+      "answer": true,
+      "explanation": "Right. Always check it before you hang something.",
+      "id": "s12"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Where should you avoid nailing or drilling?",
+      "options": [
+        {
+          "text": "Directly above or below outlets and switches",
+          "correct": true,
+          "explanation": "Right. Wires often run there."
+        },
+        {
+          "text": "In the middle of an empty wall",
+          "correct": false,
+          "explanation": "That is usually a fine place, but still check for studs and pipes."
+        },
+        {
+          "text": "Into a stud",
+          "correct": false,
+          "explanation": "A stud is a good place for heavy items."
+        }
+      ],
+      "id": "s13"
+    },
+    {
+      "type": "true_false",
+      "statement": "In a rental, it is always fine to make holes in the walls.",
+      "answer": false,
+      "explanation": "Check your lease or ask your landlord first.",
+      "id": "s14"
+    }
+  ],
+  "sources": [
+    "https://www.ready.gov/kit",
+    "https://www.ready.gov/safety-skills"
+  ],
+  "review_date": "2026-12-12",
+  "keywords": "tools tool kit hammer screwdriver hang picture shelf wall anchor home repair"
+}

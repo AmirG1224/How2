@@ -1,0 +1,230 @@
+{
+  "slug": "smoke-co-alarms-fire-plan",
+  "category": "Home & Repairs",
+  "title": "How2 Check Smoke and CO Alarms and Make a Fire Escape Plan",
+  "description": "Test your alarms, know the signs of carbon monoxide and plan two ways out.",
+  "minutes": 12,
+  "difficulty": "Beginner",
+  "audience": "Teens and young adults (about 15 to 24)",
+  "objectives": [
+    "Test and maintain smoke and carbon monoxide alarms",
+    "Recognize the symptoms of carbon monoxide poisoning",
+    "Make and practice a home fire escape plan"
+  ],
+  "vocabulary": [
+    {
+      "term": "Smoke alarm",
+      "definition": "A device that sounds a loud alarm when it senses smoke."
+    },
+    {
+      "term": "Carbon monoxide (CO)",
+      "definition": "An odorless, colorless gas from burning fuel that can cause sudden illness and death."
+    },
+    {
+      "term": "CO alarm",
+      "definition": "A device that sounds an alarm when carbon monoxide builds up. Also called a CO detector."
+    },
+    {
+      "term": "Escape plan",
+      "definition": "A plan that shows two ways out of every room and a meeting place outside."
+    },
+    {
+      "term": "Meeting place",
+      "definition": "A safe spot outside, a safe distance from your home, where everyone meets after getting out."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "body": "## Quick explanation\n\nSmoke alarms and carbon monoxide (CO) alarms give you early warning. An escape plan makes sure everyone knows how to get out. The U.S. Fire Administration says that when you hear a smoke alarm, you may have less than 2 minutes to get everyone outside.",
+      "id": "s1"
+    },
+    {
+      "type": "text",
+      "body": "## Why it matters\n\nYou cannot see or smell carbon monoxide. Alarms that work, and a plan you have practiced, can save your life.",
+      "id": "s2"
+    },
+    {
+      "type": "flashcards",
+      "title": "Flashcards: key words",
+      "id": "s3"
+    },
+    {
+      "type": "text",
+      "body": "## Smoke alarms\n\n- Put smoke alarms inside and outside each bedroom and sleeping area, and on every level of the home.\n- **Test them every month.** Press the test button.\n- Replace 9-volt batteries at least once every year.\n- Replace smoke alarms every **10 years** from the manufacture date.",
+      "id": "s4"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "How often does the U.S. Fire Administration say to test smoke alarms?",
+      "options": [
+        {
+          "text": "Every month",
+          "correct": true,
+          "explanation": "Right. Press the test button once a month."
+        },
+        {
+          "text": "Every 10 years",
+          "correct": false,
+          "explanation": "Ten years is when to replace the alarm."
+        },
+        {
+          "text": "Only when the battery chirps",
+          "correct": false,
+          "explanation": "Test them every month so you know they work."
+        }
+      ],
+      "id": "s5"
+    },
+    {
+      "type": "text",
+      "body": "## Carbon monoxide\n\nThe CDC says furnaces, portable generators and charcoal grills can produce CO. The most common symptoms are headache, dizziness, weakness, upset stomach, vomiting, chest pain and confusion, often described as \"flu-like.\"\n\n- Install battery-operated or battery back-up CO alarms near every sleeping area.\n- Check CO alarm batteries each spring and fall, when clocks change.\n- Replace CO alarms following the manufacturer's instructions or every 5 years.\n- Never use a generator inside your home or garage, even with doors and windows open.\n\nIf a CO alarm sounds, get everyone into fresh air right away and call 911.",
+      "id": "s6"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each task to how often.",
+      "pairs": [
+        {
+          "term": "Test smoke alarms",
+          "definition": "Every month"
+        },
+        {
+          "term": "Replace 9-volt smoke alarm batteries",
+          "definition": "At least once a year"
+        },
+        {
+          "term": "Replace smoke alarms",
+          "definition": "Every 10 years"
+        },
+        {
+          "term": "Check CO alarm batteries",
+          "definition": "Each spring and fall"
+        }
+      ],
+      "explanation": "These come from the U.S. Fire Administration and the CDC.",
+      "id": "s7"
+    },
+    {
+      "type": "text",
+      "body": "## Make an escape plan\n\n**1. Draw your home.** Ready.gov says to learn two ways out of every room, in case one exit is blocked.\n\n**2. Choose a meeting place** a safe distance from your home.\n\n**3. Practice.** Have a home fire drill at least twice a year. Practice getting low and moving to your exits, in case there is smoke.\n\n**4. Check doors.** Use the back of your hand to check a door for heat before opening it. If it is hot, use your other way out.\n\n**5. Once you are out, stay out.** Never go back inside a burning building.",
+      "id": "s8"
+    },
+    {
+      "type": "scenario",
+      "title": "The alarm at night",
+      "nodes": [
+        {
+          "text": "The smoke alarm goes off at night. You see smoke in the hallway.",
+          "choices": [
+            {
+              "label": "Get low, check your bedroom door with the back of your hand",
+              "feedback": "Right. Smoke rises, and a hot door means fire on the other side.",
+              "next": 1
+            },
+            {
+              "label": "Stop to pack your laptop and phone charger",
+              "feedback": "You may have less than 2 minutes. Leave your things.",
+              "next": 2
+            }
+          ]
+        },
+        {
+          "text": "The door is hot.",
+          "choices": [
+            {
+              "label": "Use your second way out, like the window",
+              "feedback": "Right. That is why every room needs two ways out.",
+              "next": 3
+            },
+            {
+              "label": "Open it anyway",
+              "feedback": "A hot door can mean fire right behind it. Use your other exit.",
+              "next": 2
+            }
+          ]
+        },
+        {
+          "text": "Every second counts. Get out right away and leave belongings behind.",
+          "choices": []
+        },
+        {
+          "text": "You get out and go to the meeting place. Call 911 from outside, and do not go back in.",
+          "choices": []
+        }
+      ],
+      "id": "s9"
+    },
+    {
+      "type": "checklist",
+      "title": "Try it at home",
+      "items": [
+        "Press the test button on every smoke alarm",
+        "Check that you have a CO alarm near sleeping areas",
+        "Find two ways out of your bedroom",
+        "Pick an outside meeting place and tell everyone you live with"
+      ],
+      "id": "s10"
+    },
+    {
+      "type": "callout",
+      "style": "mistakes",
+      "title": "",
+      "body": "- Taking the battery out of a smoke alarm because it went off while cooking.\n- Keeping alarms past their replacement date.\n- Never practicing the escape plan.\n- Going back inside for belongings or pets.",
+      "id": "s11"
+    },
+    {
+      "type": "text",
+      "body": "## Knowledge check\n\nAnswer the questions below. You get feedback on every answer, and you can try again.",
+      "id": "s12"
+    },
+    {
+      "type": "true_false",
+      "statement": "You can smell carbon monoxide before it hurts you.",
+      "answer": false,
+      "explanation": "CO is odorless and colorless. Only an alarm can warn you.",
+      "id": "s13"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Where should CO alarms go?",
+      "options": [
+        {
+          "text": "Near every sleeping area",
+          "correct": true,
+          "explanation": "Right. The CDC says near every sleeping area."
+        },
+        {
+          "text": "Only in the garage",
+          "correct": false,
+          "explanation": "Put them near every sleeping area."
+        },
+        {
+          "text": "Inside the oven",
+          "correct": false,
+          "explanation": "Put them near every sleeping area."
+        }
+      ],
+      "id": "s14"
+    },
+    {
+      "type": "true_false",
+      "statement": "It is safe to run a portable generator in the garage if the door is open.",
+      "answer": false,
+      "explanation": "The CDC says never to use a generator inside your home or garage, even with doors and windows open.",
+      "id": "s15"
+    },
+    {
+      "type": "reflection",
+      "prompt": "What are the two ways out of the room you sleep in?",
+      "id": "s16"
+    }
+  ],
+  "sources": [
+    "https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/smoke-alarms/",
+    "https://www.cdc.gov/carbon-monoxide/about/index.html",
+    "https://www.ready.gov/home-fire-escape-plan"
+  ],
+  "review_date": "2026-12-12",
+  "keywords": "smoke alarm carbon monoxide CO detector fire escape plan safety home"
+}

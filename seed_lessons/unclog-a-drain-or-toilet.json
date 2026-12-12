@@ -1,0 +1,173 @@
+{
+  "slug": "unclog-a-drain-or-toilet",
+  "category": "Home & Repairs",
+  "title": "How2 Unclog a Drain or Toilet",
+  "description": "Clear a clog with a plunger, stop an overflow and check for leaks.",
+  "minutes": 10,
+  "difficulty": "Beginner",
+  "audience": "Teens and young adults (about 15 to 24)",
+  "objectives": [
+    "Use a plunger to clear a sink or toilet clog",
+    "Stop a toilet from overflowing",
+    "Check for a leaking toilet with the food coloring test"
+  ],
+  "vocabulary": [
+    {
+      "term": "Plunger",
+      "definition": "A rubber cup on a handle that pushes and pulls water to loosen a clog."
+    },
+    {
+      "term": "Shutoff valve",
+      "definition": "A small valve, often behind or under a fixture, that stops water to it."
+    },
+    {
+      "term": "Flapper",
+      "definition": "The rubber part at the bottom of a toilet tank that lets water into the bowl."
+    },
+    {
+      "term": "Clog",
+      "definition": "Something blocking a pipe so water drains slowly or not at all."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "body": "## Quick explanation\n\nMost clogs can be cleared with a plunger. The key is to stop more water from coming in first, so a small problem does not become a flood.",
+      "id": "s1"
+    },
+    {
+      "type": "text",
+      "body": "## Why it matters\n\nKnowing what to do saves you from water damage and an emergency repair bill. Leaks matter too: the EPA says the average household's leaks can waste more than 9,300 gallons of water a year.",
+      "id": "s2"
+    },
+    {
+      "type": "flashcards",
+      "title": "Flashcards: key words",
+      "id": "s3"
+    },
+    {
+      "type": "text",
+      "body": "## Step by step\n\n**1. Stop the water.** If a toilet bowl is filling up, do not flush again. Turn the shutoff valve behind the toilet clockwise to close it.\n\n**2. Use the right plunger.** A flat cup plunger works on sinks and tubs. A plunger with a flange (an extra rubber flap) seals better in a toilet.\n\n**3. Get a seal.** There should be enough water to cover the plunger cup. Press down gently, then push and pull firmly several times without breaking the seal.",
+      "id": "s4"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "A toilet bowl is close to overflowing. What should you do first?",
+      "options": [
+        {
+          "text": "Turn off the shutoff valve behind the toilet",
+          "correct": true,
+          "explanation": "Right. That stops more water from coming in."
+        },
+        {
+          "text": "Flush again",
+          "correct": false,
+          "explanation": "Flushing adds more water and can cause an overflow."
+        },
+        {
+          "text": "Pour in drain cleaner",
+          "correct": false,
+          "explanation": "Stop the water first. Chemicals can splash and do not stop an overflow."
+        }
+      ],
+      "id": "s5"
+    },
+    {
+      "type": "text",
+      "body": "**4. Check and repeat.** Pull the plunger away and see if the water drains. Repeat a few times. Turn the water back on once it drains.\n\n**5. Be careful with chemicals.** If you use a drain cleaner, follow the label exactly, wear gloves and eye protection, and never mix it with other products.\n\n**6. Know when to call.** If the clog will not clear, or several drains back up at once, tell your landlord or call a plumber.",
+      "id": "s6"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the steps in order for a clogged toilet.",
+      "items": [
+        "Stop flushing",
+        "Close the shutoff valve behind the toilet",
+        "Seal the plunger over the drain hole",
+        "Push and pull firmly several times",
+        "Check that it drains, then open the valve"
+      ],
+      "explanation": "Stop the water, plunge, then turn the water back on.",
+      "id": "s7"
+    },
+    {
+      "type": "text",
+      "body": "## Find a hidden leak\n\nThe EPA's **food coloring test**: put a few drops of food coloring in the toilet tank. If color shows up in the bowl after 10 minutes, you have a leak, often a worn flapper. Flush right after the test so the tank does not stain.",
+      "id": "s8"
+    },
+    {
+      "type": "fill_blank",
+      "prompt": "In the EPA's food coloring test, how many minutes do you wait before checking the bowl?",
+      "kind": "number",
+      "answer": 10,
+      "tolerance": 0,
+      "explanation": "Wait 10 minutes. Color in the bowl means a leak.",
+      "id": "s9"
+    },
+    {
+      "type": "checklist",
+      "title": "Try it at home",
+      "items": [
+        "Find the shutoff valve behind your toilet",
+        "Check which kind of plunger you have",
+        "Try the food coloring test on your toilet",
+        "Look under your sink for drips or water stains"
+      ],
+      "id": "s10"
+    },
+    {
+      "type": "callout",
+      "style": "mistakes",
+      "title": "",
+      "body": "- Flushing again when the bowl is already full.\n- Using a sink plunger on a toilet.\n- Mixing drain cleaners with other products.\n- Pouring cooking grease down the drain, where it can harden and clog pipes.",
+      "id": "s11"
+    },
+    {
+      "type": "text",
+      "body": "## Knowledge check\n\nAnswer the questions below. You get feedback on every answer, and you can try again.",
+      "id": "s12"
+    },
+    {
+      "type": "true_false",
+      "statement": "A plunger with a flange seals better in a toilet.",
+      "answer": true,
+      "explanation": "Right. The extra flap fits into the toilet drain.",
+      "id": "s13"
+    },
+    {
+      "type": "true_false",
+      "statement": "It is fine to mix bleach with other cleaners to make them stronger.",
+      "answer": false,
+      "explanation": "Never mix bleach with cleaners that contain ammonia. The EPA warns it can make toxic fumes.",
+      "id": "s14"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Color from the tank shows up in the toilet bowl during the food coloring test. What does it mean?",
+      "options": [
+        {
+          "text": "The toilet has a leak",
+          "correct": true,
+          "explanation": "Right. Often the flapper is worn and needs replacing."
+        },
+        {
+          "text": "The toilet is working normally",
+          "correct": false,
+          "explanation": "Without flushing, no color should reach the bowl."
+        },
+        {
+          "text": "The pipes are frozen",
+          "correct": false,
+          "explanation": "It means water is leaking from the tank into the bowl."
+        }
+      ],
+      "id": "s15"
+    }
+  ],
+  "sources": [
+    "https://www.epa.gov/watersense/fix-leak-week",
+    "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home"
+  ],
+  "review_date": "2026-12-12",
+  "keywords": "plumbing clog toilet drain plunger leak repair home"
+}

@@ -1,0 +1,190 @@
+{
+  "slug": "shutoffs-and-breaker-panel",
+  "category": "Home & Repairs",
+  "title": "How2 Find Your Shutoffs and Breaker Panel",
+  "description": "Know where to turn off water, power and gas before an emergency.",
+  "minutes": 10,
+  "difficulty": "Beginner",
+  "audience": "Teens and young adults (about 15 to 24)",
+  "objectives": [
+    "Find the main water shutoff and the electrical panel",
+    "Reset a tripped circuit breaker safely",
+    "Know what to do if you smell gas"
+  ],
+  "vocabulary": [
+    {
+      "term": "Main water shutoff",
+      "definition": "The valve that stops all water coming into your home."
+    },
+    {
+      "term": "Circuit breaker",
+      "definition": "A switch in the electrical panel that turns off power to part of the home when a circuit is overloaded."
+    },
+    {
+      "term": "Electrical panel",
+      "definition": "The box with circuit breakers or fuses. Also called a breaker box or circuit box."
+    },
+    {
+      "term": "Tripped breaker",
+      "definition": "A breaker that has switched off on its own to protect the circuit."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "body": "## Quick explanation\n\nEvery home has a way to turn off water, electricity and, in many homes, gas. Ready.gov says everyone in a household should know where these are and how to use them.",
+      "id": "s1"
+    },
+    {
+      "type": "text",
+      "body": "## Why it matters\n\nIn a burst pipe or a gas leak, minutes matter. If you know where the shutoffs are before something goes wrong, you can act fast. In a rental, ask your landlord to show you.",
+      "id": "s2"
+    },
+    {
+      "type": "flashcards",
+      "title": "Flashcards: key words",
+      "id": "s3"
+    },
+    {
+      "type": "text",
+      "body": "## Step by step\n\n**1. Find the main water valve.** It is where the main water line enters your home, often in a basement, utility room or near the water heater. Tag it so it is easy to find. Make sure it can close completely.\n\n**2. Find the electrical panel.** Look in a basement, garage, utility closet or hallway. Each breaker should be labeled with the area it controls.\n\n**3. Reset a tripped breaker.** A tripped breaker is often in the middle position. Unplug some devices on that circuit, push the breaker fully to off, then back to on. If it keeps tripping, tell your landlord or call an electrician.",
+      "id": "s4"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "A breaker keeps tripping every time you turn it back on. What should you do?",
+      "options": [
+        {
+          "text": "Stop resetting it and contact your landlord or an electrician",
+          "correct": true,
+          "explanation": "Right. Repeated tripping can mean a problem that needs a professional."
+        },
+        {
+          "text": "Tape it in the on position",
+          "correct": false,
+          "explanation": "Never do this. The breaker is protecting you from overheating wires."
+        },
+        {
+          "text": "Keep resetting it until it stays on",
+          "correct": false,
+          "explanation": "Something is wrong. Get it checked."
+        }
+      ],
+      "id": "s5"
+    },
+    {
+      "type": "text",
+      "body": "**4. Know about electricity in emergencies.** Ready.gov says, for safety, shut off all the individual circuits before shutting off the main circuit.\n\n**5. If you smell gas.** If you smell gas or hear a blowing or hissing noise, open a window and get everyone out quickly. Turn off the gas at the outside main valve if you can, and call the gas company from a neighbor's home. Only a qualified professional should turn the gas back on.\n\n**6. Ask your gas company.** Gas meters differ, so Ready.gov suggests calling your gas company to learn the right shutoff steps. Do not actually turn off the gas when practicing.",
+      "id": "s6"
+    },
+    {
+      "type": "ordering",
+      "prompt": "You smell gas in your home. Put the actions in order.",
+      "items": [
+        "Open a window",
+        "Get everyone out quickly",
+        "Turn off the gas at the outside main valve if you can",
+        "Call the gas company from a neighbor's home",
+        "Wait for a professional to turn the gas back on"
+      ],
+      "explanation": "Air out, get out, shut off if you can, call from somewhere safe.",
+      "id": "s7"
+    },
+    {
+      "type": "scenario",
+      "title": "Water on the floor",
+      "nodes": [
+        {
+          "text": "You wake up to water spraying from a pipe under the sink.",
+          "choices": [
+            {
+              "label": "Find the shutoff under the sink or the main water valve and close it",
+              "feedback": "Right. Stopping the water is the first step.",
+              "next": 1
+            },
+            {
+              "label": "Grab towels and start mopping",
+              "feedback": "The water keeps coming while you mop. Stop the source first.",
+              "next": 2
+            }
+          ]
+        },
+        {
+          "text": "The water stops. Dry the area within 24 to 48 hours to prevent mold, and tell your landlord.",
+          "choices": []
+        },
+        {
+          "text": "The floor keeps flooding. Go back and close the shutoff valve.",
+          "choices": []
+        }
+      ],
+      "id": "s8"
+    },
+    {
+      "type": "checklist",
+      "title": "Try it at home",
+      "items": [
+        "Find your main water shutoff and tag it",
+        "Find your electrical panel and check the labels",
+        "Find the shutoff valve under your kitchen sink",
+        "Ask your gas company or landlord how to shut off gas"
+      ],
+      "id": "s9"
+    },
+    {
+      "type": "callout",
+      "style": "mistakes",
+      "title": "",
+      "body": "- Waiting for an emergency to look for the shutoffs.\n- Turning gas back on yourself after it was shut off.\n- Ignoring a breaker that trips again and again.",
+      "id": "s10"
+    },
+    {
+      "type": "text",
+      "body": "## Knowledge check\n\nAnswer the questions below. You get feedback on every answer, and you can try again.",
+      "id": "s11"
+    },
+    {
+      "type": "true_false",
+      "statement": "After the gas is turned off, you can turn it back on yourself once the smell is gone.",
+      "answer": false,
+      "explanation": "Ready.gov says only a qualified professional should turn gas back on.",
+      "id": "s12"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What is the first thing to do if you smell gas?",
+      "options": [
+        {
+          "text": "Open a window and get everyone out quickly",
+          "correct": true,
+          "explanation": "Right. Then call the gas company from a safe place."
+        },
+        {
+          "text": "Turn on the lights to look for the leak",
+          "correct": false,
+          "explanation": "Do not create sparks. Get out first."
+        },
+        {
+          "text": "Light a candle to see better",
+          "correct": false,
+          "explanation": "An open flame could ignite gas. Get out."
+        }
+      ],
+      "id": "s13"
+    },
+    {
+      "type": "true_false",
+      "statement": "Ready.gov says to shut off individual circuits before shutting off the main circuit.",
+      "answer": true,
+      "explanation": "Right. That is the safer order.",
+      "id": "s14"
+    }
+  ],
+  "sources": [
+    "https://www.ready.gov/safety-skills",
+    "https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/appliance-and-electrical/",
+    "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home"
+  ],
+  "review_date": "2026-12-12",
+  "keywords": "shutoff valve breaker panel electricity gas leak water emergency home"
+}

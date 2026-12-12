@@ -1,0 +1,238 @@
+{
+  "slug": "rent-your-first-apartment",
+  "category": "Home & Repairs",
+  "title": "How2 Rent Your First Apartment",
+  "description": "Apply, read the lease and move in without surprises.",
+  "minutes": 14,
+  "difficulty": "Intermediate",
+  "audience": "Teens and young adults (about 15 to 24)",
+  "objectives": [
+    "Prepare for a rental application and tenant screening",
+    "Find the key terms in a lease before you sign",
+    "Document the unit's condition when you move in"
+  ],
+  "vocabulary": [
+    {
+      "term": "Lease",
+      "definition": "A contract between you and a landlord that sets the rent, length of stay and rules."
+    },
+    {
+      "term": "Security deposit",
+      "definition": "Money you pay before moving in that the landlord may keep to cover unpaid rent or damage, under your lease and local law."
+    },
+    {
+      "term": "Tenant screening report",
+      "definition": "A report landlords use to decide on applicants. It can include credit and rental history."
+    },
+    {
+      "term": "Move-in inspection",
+      "definition": "Checking and recording the condition of a unit before you move in."
+    },
+    {
+      "term": "Renters insurance",
+      "definition": "Insurance that can cover your belongings and liability when you rent."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "body": "## Quick explanation\n\nRenting usually means applying, being screened, signing a lease, paying a deposit and first month's rent, and then moving in. The lease is a legal contract, so read all of it before you sign.",
+      "id": "s1"
+    },
+    {
+      "type": "text",
+      "body": "## Why it matters\n\nA lease can lock you into rent for a year or more. Knowing the terms up front helps you avoid fees, disputes and losing your deposit. Tenant rights vary by state and city, so check your local rules. This lesson is general education, not legal advice.",
+      "id": "s2"
+    },
+    {
+      "type": "flashcards",
+      "title": "Flashcards: key words",
+      "id": "s3"
+    },
+    {
+      "type": "text",
+      "body": "## Step by step\n\n**1. Set your budget.** Add rent, utilities, internet, renters insurance and transport. Use the apartment calculator below to see the total. **The numbers in it are only an example.** Put renters insurance under \"other.\"\n\n**2. Get ready to apply.** Many landlords use a **tenant screening report**. The CFPB says these can include credit reports, rental history and eviction records. If a landlord denies you because of a report, you have the right to dispute it and to a free copy if you ask within 60 days.\n\n**3. Visit before you sign.** Check that the doors lock, water runs hot, and the windows, smoke alarms and appliances work.",
+      "id": "s4"
+    },
+    {
+      "type": "calculator",
+      "tool": "apartment",
+      "values": {
+        "rent": 900,
+        "utilities": 120,
+        "groceries": 300,
+        "transport": 100,
+        "internet": 50,
+        "other": 15
+      },
+      "id": "s5"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "A landlord denies your application because of a tenant screening report. What can you do?",
+      "options": [
+        {
+          "text": "Ask for a free copy within 60 days and dispute anything that is wrong",
+          "correct": true,
+          "explanation": "Right. The CFPB explains you have both rights."
+        },
+        {
+          "text": "Nothing, the decision is final",
+          "correct": false,
+          "explanation": "You have the right to see the report and dispute mistakes."
+        },
+        {
+          "text": "Pay the landlord extra to forget it",
+          "correct": false,
+          "explanation": "That does not fix the report. Check it and dispute errors."
+        }
+      ],
+      "id": "s6"
+    },
+    {
+      "type": "text",
+      "body": "**4. Read the whole lease.** Find the rent, due date and late fees; the lease length and how to end it early; the deposit amount and how it is returned; who pays which utilities; who handles repairs and how to request them; and rules on guests, pets and changes to the unit.\n\n**5. Get everything in writing.** If the landlord promises a repair or change, ask for it in the lease or in writing. Keep a copy of the signed lease.\n\n**6. Document move-in.** Walk through the unit, take dated photos and videos of any damage, and send a copy of your list to the landlord.",
+      "id": "s7"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match the lease question to the term.",
+      "pairs": [
+        {
+          "term": "When is rent due and what if it is late?",
+          "definition": "Rent and late fees"
+        },
+        {
+          "term": "How do I get my money back when I leave?",
+          "definition": "Security deposit"
+        },
+        {
+          "term": "What if I need to move out early?",
+          "definition": "Early termination"
+        },
+        {
+          "term": "Who fixes a broken heater?",
+          "definition": "Repairs and maintenance"
+        }
+      ],
+      "explanation": "Look for each of these in the lease before you sign.",
+      "id": "s8"
+    },
+    {
+      "type": "scenario",
+      "title": "The rushed signing",
+      "nodes": [
+        {
+          "text": "The landlord says another person wants the apartment and you must sign today. You have not read the lease.",
+          "choices": [
+            {
+              "label": "Sign now so you do not lose it",
+              "feedback": "Signing without reading means agreeing to terms you do not know, like big fees.",
+              "next": 1
+            },
+            {
+              "label": "Ask for 30 minutes to read it, and ask questions",
+              "feedback": "Good. A fair landlord will let you read a contract before signing.",
+              "next": 2
+            }
+          ]
+        },
+        {
+          "text": "Later you learn the lease charges a large fee to move out early, and pets are not allowed.",
+          "choices": []
+        },
+        {
+          "text": "You find a fee you did not expect, ask about it and decide with full information.",
+          "choices": []
+        }
+      ],
+      "id": "s9"
+    },
+    {
+      "type": "checklist",
+      "title": "Try it at home",
+      "items": [
+        "Add up rent, utilities and other monthly costs",
+        "Find your state's tenant rights information",
+        "Write down questions to ask a landlord",
+        "Make a move-in photo checklist"
+      ],
+      "id": "s10"
+    },
+    {
+      "type": "callout",
+      "style": "mistakes",
+      "title": "",
+      "body": "- Signing a lease you have not read.\n- Relying on spoken promises instead of written ones.\n- Skipping move-in photos, then disputing damage you did not cause.\n- Forgetting utilities and insurance in your budget.",
+      "id": "s11"
+    },
+    {
+      "type": "text",
+      "body": "## Knowledge check\n\nAnswer the questions below. You get feedback on every answer, and you can try again.",
+      "id": "s12"
+    },
+    {
+      "type": "true_false",
+      "statement": "Tenant rights are the same in every state.",
+      "answer": false,
+      "explanation": "They vary by state and city. USA.gov and HUD link to state resources.",
+      "id": "s13"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Why take dated photos when you move in?",
+      "options": [
+        {
+          "text": "To show the condition of the unit before you lived there",
+          "correct": true,
+          "explanation": "Right. It helps if there is a disagreement about damage later."
+        },
+        {
+          "text": "Landlords require it by law everywhere",
+          "correct": false,
+          "explanation": "Rules vary. Photos simply protect you."
+        },
+        {
+          "text": "To post online",
+          "correct": false,
+          "explanation": "The point is a record of the unit's condition."
+        }
+      ],
+      "id": "s14"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Before getting outside help with a landlord dispute, what does USA.gov suggest?",
+      "options": [
+        {
+          "text": "Read your lease carefully and make sure you are following its rules",
+          "correct": true,
+          "explanation": "Right. Then contact your state agency that handles tenant rights."
+        },
+        {
+          "text": "Stop paying rent",
+          "correct": false,
+          "explanation": "That could lead to eviction. Read your lease and get help."
+        },
+        {
+          "text": "Move out right away",
+          "correct": false,
+          "explanation": "You may still owe rent under the lease. Learn your rights first."
+        }
+      ],
+      "id": "s15"
+    },
+    {
+      "type": "reflection",
+      "prompt": "What is one question you would ask a landlord before signing a lease?",
+      "id": "s16"
+    }
+  ],
+  "sources": [
+    "https://www.consumerfinance.gov/ask-cfpb/what-is-a-tenant-screening-report-en-2102/",
+    "https://www.usa.gov/tenant-rights",
+    "https://www.hud.gov/topics/rental_assistance/tenantrights"
+  ],
+  "review_date": "2026-12-12",
+  "keywords": "apartment renting lease landlord security deposit tenant moving out"
+}
