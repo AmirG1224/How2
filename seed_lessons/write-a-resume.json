@@ -1,0 +1,201 @@
+{
+  "slug": "write-a-resume",
+  "category": "Careers & Jobs",
+  "title": "How2 Write a Résumé and Cover Letter",
+  "description": "Show your skills on one page, even if you have never had a job.",
+  "minutes": 14,
+  "difficulty": "Beginner",
+  "audience": "Teens and young adults (about 15 to 24)",
+  "objectives": [
+    "Build a simple résumé with contact information, experience, skills and education",
+    "Include school, volunteer and other experience if you have no work history",
+    "Write a short cover letter for a specific job"
+  ],
+  "vocabulary": [
+    {
+      "term": "Résumé",
+      "definition": "A short document that highlights your work experience, skills and education."
+    },
+    {
+      "term": "Cover letter",
+      "definition": "A short letter that introduces you and explains why you are a good fit for a job."
+    },
+    {
+      "term": "Tailor",
+      "definition": "To change your résumé or letter to match a specific job."
+    },
+    {
+      "term": "Action verb",
+      "definition": "A word that starts a bullet point by showing what you did, like \"organized\" or \"built.\""
+    },
+    {
+      "term": "Proofread",
+      "definition": "To check writing for spelling and grammar mistakes."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "body": "## Quick explanation\n\nCalifornia's Employment Development Department describes a résumé as a short document that highlights your work experience, skills and education. A cover letter introduces you and explains why you are a good fit.",
+      "id": "s1"
+    },
+    {
+      "type": "text",
+      "body": "## Why it matters\n\nEmployers often look at a résumé quickly. A clear, honest résumé tailored to the job helps you get an interview.",
+      "id": "s2"
+    },
+    {
+      "type": "flashcards",
+      "title": "Flashcards: key words",
+      "id": "s3"
+    },
+    {
+      "type": "text",
+      "body": "## Step by step\n\n**1. Add your contact information.** Name, phone number, a professional email address and your city.\n\n**2. List your experience.** If you have never had a job, the EDD says you can still build a strong résumé: include volunteer work, school projects, special skills and special interests.\n\n**3. Write strong bullet points.** Start with an action verb and show results. For example: \"Organized a canned food drive that collected 300 cans.\"\n\n**4. Add skills and education.** Include your school and expected graduation date, plus skills like languages, software or certifications.",
+      "id": "s4"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "You have never had a paid job. What can go on your résumé?",
+      "options": [
+        {
+          "text": "Volunteer work, school projects, skills and interests",
+          "correct": true,
+          "explanation": "Right. The EDD lists all of these."
+        },
+        {
+          "text": "Nothing, you need a paid job first",
+          "correct": false,
+          "explanation": "You can build a strong résumé without a paid job."
+        },
+        {
+          "text": "A made-up job",
+          "correct": false,
+          "explanation": "Always be honest."
+        }
+      ],
+      "id": "s5"
+    },
+    {
+      "type": "text",
+      "body": "**5. Keep it simple.** Use short sentences or bullet points, and keep it easy to read. One page is usually enough for a first résumé.\n\n**6. Tailor it to each job.** Use the job posting to choose which skills and experiences to put first.\n\n**7. Proofread.** Always check for spelling mistakes. Ask someone else to read it too.\n\n## Cover letter\n\nKeep it short and focused. Use the job description to guide what you include. Use the company's name, and if possible address it to the person who is hiring. Check spelling and grammar.",
+      "id": "s6"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each résumé section to an example.",
+      "pairs": [
+        {
+          "term": "Contact information",
+          "definition": "Your name, phone and email"
+        },
+        {
+          "term": "Experience",
+          "definition": "Volunteer at the food bank, 2025 to now"
+        },
+        {
+          "term": "Skills",
+          "definition": "Spanish, spreadsheets, first aid certified"
+        },
+        {
+          "term": "Education",
+          "definition": "High school, expected graduation 2027"
+        }
+      ],
+      "explanation": "These four sections make up a simple first résumé.",
+      "id": "s7"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which bullet point is stronger?",
+      "options": [
+        {
+          "text": "\"Trained 3 new volunteers on the check-in process\"",
+          "correct": true,
+          "explanation": "Right. It starts with an action verb and shows a result."
+        },
+        {
+          "text": "\"Was responsible for stuff at the front desk\"",
+          "correct": false,
+          "explanation": "It is vague and does not show what you did."
+        },
+        {
+          "text": "\"Very hard worker\"",
+          "correct": false,
+          "explanation": "Show it with an example instead."
+        }
+      ],
+      "id": "s8"
+    },
+    {
+      "type": "checklist",
+      "title": "Try it at home",
+      "items": [
+        "Write down your contact information with a professional email",
+        "List three experiences from school, volunteering or activities",
+        "Write one bullet point for each, starting with an action verb",
+        "Ask someone to proofread your résumé"
+      ],
+      "id": "s9"
+    },
+    {
+      "type": "callout",
+      "style": "mistakes",
+      "title": "",
+      "body": "- Spelling mistakes.\n- Using an unprofessional email address.\n- Sending the same résumé to every job without tailoring it.\n- Listing duties instead of what you actually did.",
+      "id": "s10"
+    },
+    {
+      "type": "text",
+      "body": "## Knowledge check\n\nAnswer the questions below. You get feedback on every answer, and you can try again.",
+      "id": "s11"
+    },
+    {
+      "type": "true_false",
+      "statement": "You should tailor your résumé for each job.",
+      "answer": true,
+      "explanation": "Right. It shows you read the posting and match what the employer needs.",
+      "id": "s12"
+    },
+    {
+      "type": "true_false",
+      "statement": "A cover letter should be as long as possible.",
+      "answer": false,
+      "explanation": "Keep it short and focused.",
+      "id": "s13"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Who should you address a cover letter to, if possible?",
+      "options": [
+        {
+          "text": "The person who is hiring",
+          "correct": true,
+          "explanation": "Right. Use their name if you can find it."
+        },
+        {
+          "text": "\"To whom it may concern\" every time",
+          "correct": false,
+          "explanation": "Use the hiring manager's name when you can."
+        },
+        {
+          "text": "Your best friend",
+          "correct": false,
+          "explanation": "Address it to the person hiring."
+        }
+      ],
+      "id": "s14"
+    },
+    {
+      "type": "reflection",
+      "prompt": "What skill do you have that a future employer would value?",
+      "id": "s15"
+    }
+  ],
+  "sources": [
+    "https://edd.ca.gov/en/jobs_and_training/step-5-apply/",
+    "https://edd.ca.gov/en/jobs_and_training/step-6-interview/"
+  ],
+  "review_date": "2026-12-12",
+  "keywords": "resume cover letter job application first job skills career"
+}
