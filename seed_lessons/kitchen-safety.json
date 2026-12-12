@@ -1,0 +1,235 @@
+{
+  "slug": "kitchen-safety",
+  "category": "Cooking & Food",
+  "title": "How2 Stay Safe in the Kitchen",
+  "description": "Prevent cooking fires and burns, use knives safely, and know what to do if something goes wrong.",
+  "minutes": 12,
+  "difficulty": "Beginner",
+  "audience": "Teens and young adults (about 15 to 24)",
+  "objectives": [
+    "Prevent the most common cause of cooking fires",
+    "Put out a small pan fire safely, or know when to get out",
+    "Handle knives and hot pans safely and treat a minor burn"
+  ],
+  "vocabulary": [
+    {
+      "term": "Unattended cooking",
+      "definition": "Leaving the stove or oven on while no one is watching it."
+    },
+    {
+      "term": "Grease fire",
+      "definition": "A fire that starts when cooking oil or fat gets too hot."
+    },
+    {
+      "term": "Fire extinguisher",
+      "definition": "A device that sprays a substance to put out a small fire."
+    },
+    {
+      "term": "PASS",
+      "definition": "Pull, Aim, Squeeze, Sweep: the steps for using a fire extinguisher."
+    },
+    {
+      "term": "Pot holder",
+      "definition": "A thick pad or mitt used to hold hot pans."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "body": "## Quick explanation\n\nThe U.S. Fire Administration says cooking is, by far, the leading cause of home fires and home fire injuries. Most kitchen accidents can be prevented with a few habits: stay with your pan, keep handles turned in, and know what to do before anything happens.",
+      "id": "s1"
+    },
+    {
+      "type": "text",
+      "body": "## Why it matters\n\nA small pan fire can become a house fire in moments. Knowing the right move ahead of time means you can act calmly.",
+      "id": "s2"
+    },
+    {
+      "type": "flashcards",
+      "title": "Flashcards: key words",
+      "id": "s3"
+    },
+    {
+      "type": "text",
+      "body": "## Step by step\n\n**1. Stand by your pan.** If you leave the kitchen, turn the burner off. Unattended cooking is the leading factor in home cooking fires.\n\n**2. Watch the heat.** Fires start when the heat is too high. If you see smoke or the grease starts to boil, turn the burner off.\n\n**3. Turn handles in.** Turn pot handles toward the back of the stove so no one can bump them or pull them over.",
+      "id": "s4"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "You need to answer the door while something is frying. What should you do?",
+      "options": [
+        {
+          "text": "Turn the burner off first",
+          "correct": true,
+          "explanation": "Right. If you leave the kitchen, turn the burner off."
+        },
+        {
+          "text": "Leave it, you will be quick",
+          "correct": false,
+          "explanation": "Unattended cooking is the leading cause of cooking fires."
+        },
+        {
+          "text": "Turn the heat up so it finishes faster",
+          "correct": false,
+          "explanation": "High heat makes a fire more likely."
+        }
+      ],
+      "id": "s5"
+    },
+    {
+      "type": "text",
+      "body": "**4. Keep a lid nearby.** If a pan catches fire, slide a lid or baking sheet over it to cover it, and turn off the burner. This puts out the fire. Do not carry a burning pan.\n\n**5. Know when to get out.** Only fight a fire if it is small and contained, like in one pan, and you are safe from smoke. For anything else, get everyone out, close the door behind you and call 911 from outside.\n\n**6. Handle knives with care.** Use a cutting board, curl your fingertips away from the blade and cut away from your body. Never try to catch a falling knife. Do not leave knives hidden in a sink of soapy water.",
+      "id": "s6"
+    },
+    {
+      "type": "ordering",
+      "prompt": "A small grease fire starts in a pan. Put the actions in order.",
+      "items": [
+        "Slide a lid or baking sheet over the pan",
+        "Turn off the burner",
+        "Leave the lid on until the pan cools",
+        "If the fire grows, get out and call 911"
+      ],
+      "explanation": "Cover it, cut the heat, keep it covered. If it is not out, leave and call for help.",
+      "id": "s7"
+    },
+    {
+      "type": "scenario",
+      "title": "Smoke from the stove",
+      "nodes": [
+        {
+          "text": "You are frying in oil. You look away for a minute and see smoke coming from the pan.",
+          "choices": [
+            {
+              "label": "Turn the burner off and watch it",
+              "feedback": "Good. Smoke means the oil is too hot. Turning off the heat is the first move.",
+              "next": 1
+            },
+            {
+              "label": "Carry the pan to the sink",
+              "feedback": "Moving a very hot pan of oil can spill it and cause burns or spread fire.",
+              "next": 2
+            }
+          ]
+        },
+        {
+          "text": "A small flame appears in the pan.",
+          "choices": [
+            {
+              "label": "Slide a lid over the pan and leave it there",
+              "feedback": "Right. Covering the pan smothers the fire.",
+              "next": 3
+            },
+            {
+              "label": "Fan it with a towel",
+              "feedback": "Fanning can feed the fire and the towel can catch fire.",
+              "next": 2
+            }
+          ]
+        },
+        {
+          "text": "That was risky. If a fire is not small and contained, get out, close the door and call 911.",
+          "choices": []
+        },
+        {
+          "text": "The fire is out. Leave the lid on until the pan has cooled.",
+          "choices": []
+        }
+      ],
+      "id": "s8"
+    },
+    {
+      "type": "callout",
+      "style": "safety",
+      "title": "Treating a minor burn",
+      "body": "For a minor burn, Ready.gov says to cool it with cool water for three to five minutes and cover it with a clean, dry cloth. Get medical help for serious burns.",
+      "id": "s9"
+    },
+    {
+      "type": "checklist",
+      "title": "Try it at home",
+      "items": [
+        "Find a lid or baking sheet that fits your biggest pan",
+        "Check where your smoke alarm is and press the test button",
+        "Find out if you have a fire extinguisher and where it is",
+        "Practice turning pot handles toward the back of the stove"
+      ],
+      "id": "s10"
+    },
+    {
+      "type": "callout",
+      "style": "mistakes",
+      "title": "",
+      "body": "- Leaving the kitchen with a burner on.\n- Cooking with very high heat to save time.\n- Trying to fight a fire that is spreading instead of getting out.\n- Grabbing a hot pan with a damp towel.",
+      "id": "s11"
+    },
+    {
+      "type": "text",
+      "body": "## Knowledge check\n\nAnswer the questions below. You get feedback on every answer, and you can try again.",
+      "id": "s12"
+    },
+    {
+      "type": "true_false",
+      "statement": "If a pan catches fire, covering it with a lid and turning off the burner can put it out.",
+      "answer": true,
+      "explanation": "Right. That is the U.S. Fire Administration's advice for a small pan fire.",
+      "id": "s13"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What do the letters in PASS stand for?",
+      "options": [
+        {
+          "text": "Pull, Aim, Squeeze, Sweep",
+          "correct": true,
+          "explanation": "Right. Pull the pin, aim low at the base of the fire, squeeze the lever and sweep side to side."
+        },
+        {
+          "text": "Push, Alert, Spray, Stop",
+          "correct": false,
+          "explanation": "Not quite. It is Pull, Aim, Squeeze, Sweep."
+        },
+        {
+          "text": "Point, Aim, Shoot, Spray",
+          "correct": false,
+          "explanation": "Not quite. It is Pull, Aim, Squeeze, Sweep."
+        }
+      ],
+      "id": "s14"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Where should you point a fire extinguisher?",
+      "options": [
+        {
+          "text": "At the base of the fire",
+          "correct": true,
+          "explanation": "Right. Aim low at the base."
+        },
+        {
+          "text": "At the top of the flames",
+          "correct": false,
+          "explanation": "Aim low, at the base of the fire."
+        },
+        {
+          "text": "At the ceiling",
+          "correct": false,
+          "explanation": "Aim low, at the base of the fire."
+        }
+      ],
+      "id": "s15"
+    },
+    {
+      "type": "reflection",
+      "prompt": "What is one thing you will change in your kitchen after this lesson?",
+      "id": "s16"
+    }
+  ],
+  "sources": [
+    "https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/cooking/",
+    "https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/fire-extinguishers/",
+    "https://www.ready.gov/home-fires"
+  ],
+  "review_date": "2026-12-12",
+  "keywords": "kitchen safety fire grease burn knife cooking extinguisher"
+}

@@ -1,0 +1,181 @@
+{
+  "slug": "cook-eggs-three-ways",
+  "category": "Cooking & Food",
+  "title": "How2 Cook Eggs Three Ways",
+  "description": "Make scrambled, fried and hard-cooked eggs, and handle eggs safely.",
+  "minutes": 10,
+  "difficulty": "Beginner",
+  "audience": "Teens and young adults (about 15 to 24)",
+  "objectives": [
+    "Cook scrambled, fried and hard-cooked eggs",
+    "Tell when an egg is safely cooked",
+    "Buy and store eggs safely"
+  ],
+  "vocabulary": [
+    {
+      "term": "Scramble",
+      "definition": "To beat eggs and stir them in a pan as they cook."
+    },
+    {
+      "term": "Hard-cooked egg",
+      "definition": "An egg cooked in its shell in hot water until the yolk and white are firm."
+    },
+    {
+      "term": "Yolk",
+      "definition": "The yellow center of an egg."
+    },
+    {
+      "term": "Salmonella",
+      "definition": "A type of bacteria that can be in raw eggs and cause food poisoning."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "body": "## Quick explanation\n\nEggs are cheap, fast and full of protein. Three methods cover most meals: **scrambled**, **fried** and **hard-cooked**. The FDA says to cook eggs until both the yolk and the white are firm.",
+      "id": "s1"
+    },
+    {
+      "type": "text",
+      "body": "## Why it matters\n\nRaw or undercooked eggs can carry Salmonella. Cooking them properly, and storing them cold, keeps them safe.",
+      "id": "s2"
+    },
+    {
+      "type": "flashcards",
+      "title": "Flashcards: key words",
+      "id": "s3"
+    },
+    {
+      "type": "text",
+      "body": "## Before you start\n\nBuy eggs from a refrigerated case. Open the carton and make sure the eggs are clean and not cracked. Store them in their original carton in the refrigerator, not on the door, and use them within 3 weeks for best quality. Wash your hands, tools and counter after touching raw eggs.",
+      "id": "s4"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Where should you keep eggs at home?",
+      "options": [
+        {
+          "text": "In their carton, inside the refrigerator",
+          "correct": true,
+          "explanation": "Right. The FDA says the door is warmer."
+        },
+        {
+          "text": "On the refrigerator door",
+          "correct": false,
+          "explanation": "The door is warmer than inside the refrigerator."
+        },
+        {
+          "text": "On the counter",
+          "correct": false,
+          "explanation": "In the U.S., eggs should be kept refrigerated."
+        }
+      ],
+      "id": "s5"
+    },
+    {
+      "type": "text",
+      "body": "## Scrambled\n\nBeat 2 eggs with a fork. Heat a little oil or butter in a pan over medium-low heat. Pour in the eggs and stir slowly as they set. Keep cooking until there is no runny egg left. **Scrambled eggs should not be runny.**\n\n## Fried\n\nHeat a little oil in a pan over medium heat. Crack an egg into a small bowl, then slide it into the pan. Cook until the white is set, then flip it and cook until the yolk is firm.\n\n## Hard-cooked\n\nPut eggs in a pot and cover them with cold water. Bring to a boil, then turn off the heat, cover the pot and let them sit until the yolks are firm all the way through. Cool them in cold water. Eat hard-cooked eggs within 1 week.",
+      "id": "s6"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the steps for hard-cooked eggs in order.",
+      "items": [
+        "Cover eggs with cold water in a pot",
+        "Bring the water to a boil",
+        "Turn off the heat, cover and let them sit",
+        "Cool the eggs in cold water",
+        "Refrigerate and eat within 1 week"
+      ],
+      "explanation": "Start in cold water, heat, let them finish cooking, cool and store.",
+      "id": "s7"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each egg fact to its number from the FDA.",
+      "pairs": [
+        {
+          "term": "Raw eggs in their carton, for best quality",
+          "definition": "Within 3 weeks"
+        },
+        {
+          "term": "Hard-cooked eggs in the refrigerator",
+          "definition": "Within 1 week"
+        },
+        {
+          "term": "Leftover cooked egg dishes",
+          "definition": "Within 3 to 4 days"
+        },
+        {
+          "term": "Casseroles and dishes with eggs",
+          "definition": "Cook to 160°F"
+        }
+      ],
+      "explanation": "All of these come from the FDA's egg safety page.",
+      "id": "s8"
+    },
+    {
+      "type": "checklist",
+      "title": "Try it at home",
+      "items": [
+        "Check eggs for cracks before you buy them",
+        "Make scrambled eggs with no runny parts",
+        "Make a fried egg with a firm yolk",
+        "Make hard-cooked eggs and label the date"
+      ],
+      "id": "s9"
+    },
+    {
+      "type": "callout",
+      "style": "mistakes",
+      "title": "",
+      "body": "- Cooking scrambled eggs on heat so high that the outside burns before the inside sets.\n- Getting shell in the pan. Crack eggs into a small bowl first.\n- Leaving cooked eggs out more than 2 hours.",
+      "id": "s10"
+    },
+    {
+      "type": "text",
+      "body": "## Knowledge check\n\nAnswer the questions below. You get feedback on every answer, and you can try again.",
+      "id": "s11"
+    },
+    {
+      "type": "true_false",
+      "statement": "Scrambled eggs are safe as long as they are warm, even if a little runny.",
+      "answer": false,
+      "explanation": "The FDA says scrambled eggs should not be runny. Cook until firm.",
+      "id": "s12"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "How long can cooked eggs or egg dishes stay out of the refrigerator?",
+      "options": [
+        {
+          "text": "No more than 2 hours, or 1 hour above 90°F",
+          "correct": true,
+          "explanation": "Right. Germs grow quickly at warm temperatures."
+        },
+        {
+          "text": "All day",
+          "correct": false,
+          "explanation": "Bacteria grow quickly at warm temperatures."
+        },
+        {
+          "text": "Until they feel cold",
+          "correct": false,
+          "explanation": "Time matters, not how they feel. The limit is 2 hours."
+        }
+      ],
+      "id": "s13"
+    },
+    {
+      "type": "reflection",
+      "prompt": "Which egg method will you try first, and what would you eat it with?",
+      "id": "s14"
+    }
+  ],
+  "sources": [
+    "https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-egg-safety",
+    "https://www.cdc.gov/food-safety/prevention/index.html"
+  ],
+  "review_date": "2026-12-12",
+  "keywords": "eggs breakfast cooking scrambled fried hard boiled food safety"
+}

@@ -1,0 +1,206 @@
+{
+  "slug": "cook-your-first-meal",
+  "category": "Cooking & Food",
+  "title": "How2 Cook Your First Meal",
+  "description": "A simple rice and bean bowl, from cupboard to table.",
+  "minutes": 12,
+  "difficulty": "Beginner",
+  "audience": "Teens and young adults (about 15 to 24)",
+  "objectives": [
+    "Prepare a simple rice and bean bowl safely",
+    "Follow the four food safety steps: clean, separate, cook, chill",
+    "Store leftovers the right way"
+  ],
+  "vocabulary": [
+    {
+      "term": "Perishable",
+      "definition": "Food that spoils if it is not kept cold, like cooked leftovers, meat, dairy and cut fruit."
+    },
+    {
+      "term": "Cross-contamination",
+      "definition": "Germs spreading from raw food, hands or tools to food that is ready to eat."
+    },
+    {
+      "term": "Simmer",
+      "definition": "Cooking just below boiling, with small bubbles."
+    },
+    {
+      "term": "Drain",
+      "definition": "Pouring off the liquid, for example from canned beans."
+    },
+    {
+      "term": "Shallow container",
+      "definition": "A flat container that helps leftovers cool quickly in the refrigerator."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "body": "## Quick explanation\n\nA rice and bean bowl combines a grain, beans and vegetables. It is cheap, filling and hard to get wrong. Start with a simple recipe and use the package directions for your ingredients.",
+      "id": "s1"
+    },
+    {
+      "type": "text",
+      "body": "## Why it matters\n\nOne meal you can make again and again builds confidence. It also makes grocery shopping easier, because you know what to buy. Costs vary by store and ingredients.",
+      "id": "s2"
+    },
+    {
+      "type": "flashcards",
+      "title": "Flashcards: key words",
+      "id": "s3"
+    },
+    {
+      "type": "text",
+      "body": "## Step by step\n\n**1. Prepare safely.** Wash your hands with soap and water for at least 20 seconds. Clean your counter and rinse fresh vegetables under running water.\n\n**2. Gather ingredients.** Rice, a can of beans, vegetables (frozen is fine), a little oil and seasonings. Check labels for allergens and serving sizes.\n\n**3. Cook the rice.** Follow the package directions. Use a stable pot, turn the handle toward the back of the stove and watch out for steam. Stay in the kitchen while the stove is on.",
+      "id": "s4"
+    },
+    {
+      "type": "true_false",
+      "statement": "Washing your hands for 5 seconds is enough before you cook.",
+      "answer": false,
+      "explanation": "The CDC says to wash for at least 20 seconds with soap and water.",
+      "id": "s5"
+    },
+    {
+      "type": "text",
+      "body": "**4. Heat the beans and vegetables.** Drain and rinse the canned beans. Heat them in a pan with the vegetables until hot, stirring now and then. Add seasonings to taste.\n\n**5. Serve and store.** Put rice in a bowl and top with beans and vegetables. Put leftovers in shallow containers and refrigerate them within 2 hours.",
+      "id": "s6"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the steps in order.",
+      "items": [
+        "Wash your hands and clean the counter",
+        "Gather ingredients and check labels",
+        "Cook the rice",
+        "Heat the beans and vegetables",
+        "Serve, then refrigerate leftovers"
+      ],
+      "explanation": "Start clean, get everything ready, cook, then put leftovers away quickly.",
+      "id": "s7"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each food safety step to what it means.",
+      "pairs": [
+        {
+          "term": "Clean",
+          "definition": "Wash hands, tools and counters"
+        },
+        {
+          "term": "Separate",
+          "definition": "Keep raw meat away from ready-to-eat food"
+        },
+        {
+          "term": "Cook",
+          "definition": "Heat food to a safe internal temperature"
+        },
+        {
+          "term": "Chill",
+          "definition": "Refrigerate perishable food quickly"
+        }
+      ],
+      "explanation": "These are the four steps the CDC uses to prevent food poisoning.",
+      "id": "s8"
+    },
+    {
+      "type": "text",
+      "body": "## Worked example\n\nFor a flexible meal, use rice, black beans and frozen vegetables. Choose portions based on your needs. Swap ingredients to suit allergies and food preferences: for example, use a different bean, or add an egg or leftover chicken.",
+      "id": "s9"
+    },
+    {
+      "type": "checklist",
+      "title": "Try it at home",
+      "items": [
+        "Wash your hands for 20 seconds",
+        "Cook rice following the package directions",
+        "Heat beans and vegetables until hot",
+        "Refrigerate leftovers in a shallow container within 2 hours"
+      ],
+      "id": "s10"
+    },
+    {
+      "type": "callout",
+      "style": "mistakes",
+      "title": "",
+      "body": "- Skipping handwashing because the recipe has no meat.\n- Leaving the pot alone on the stove.\n- Letting leftovers cool on the counter for hours before putting them away.",
+      "id": "s11"
+    },
+    {
+      "type": "callout",
+      "style": "safety",
+      "title": "Kitchen safety",
+      "body": "- Never leave the stove on when you leave the kitchen.\n- Keep your refrigerator at 40°F or below.\n- Eat refrigerated cooked leftovers within 3 to 4 days.",
+      "id": "s12"
+    },
+    {
+      "type": "text",
+      "body": "## Knowledge check\n\nAnswer the questions below. You get feedback on every answer, and you can try again.",
+      "id": "s13"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "How soon should most perishable leftovers go in the refrigerator at normal room temperature?",
+      "options": [
+        {
+          "text": "Within 2 hours",
+          "correct": true,
+          "explanation": "Right. Within 1 hour if it is above 90°F, like a hot car or a picnic."
+        },
+        {
+          "text": "The next morning",
+          "correct": false,
+          "explanation": "Germs can multiply quickly at room temperature. Overnight is far too long."
+        },
+        {
+          "text": "After 6 hours",
+          "correct": false,
+          "explanation": "The limit is 2 hours, or 1 hour above 90°F."
+        }
+      ],
+      "id": "s14"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What temperature should your refrigerator be?",
+      "options": [
+        {
+          "text": "40°F or below",
+          "correct": true,
+          "explanation": "Right. The CDC and FDA both say 40°F or below."
+        },
+        {
+          "text": "50°F",
+          "correct": false,
+          "explanation": "That is too warm. Germs grow faster above 40°F."
+        },
+        {
+          "text": "It does not matter",
+          "correct": false,
+          "explanation": "It matters. A cold refrigerator slows the growth of germs."
+        }
+      ],
+      "id": "s15"
+    },
+    {
+      "type": "true_false",
+      "statement": "Putting leftovers in shallow containers helps them cool faster.",
+      "answer": true,
+      "explanation": "Right. The FDA recommends dividing large amounts into shallow containers.",
+      "id": "s16"
+    },
+    {
+      "type": "reflection",
+      "prompt": "What would you add to or swap in your rice and bean bowl next time?",
+      "id": "s17"
+    }
+  ],
+  "sources": [
+    "https://www.cdc.gov/food-safety/prevention/index.html",
+    "https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling",
+    "https://www.fda.gov/media/74435/download"
+  ],
+  "review_date": "2026-12-12",
+  "keywords": "cooking beginner food safety meal rice beans vegetarian",
+  "replaces": "How2 Cook Your First Meal"
+}
