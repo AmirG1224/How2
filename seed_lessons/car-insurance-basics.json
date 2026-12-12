@@ -1,0 +1,179 @@
+{
+  "slug": "car-insurance-basics",
+  "category": "Insurance & Responsibilities",
+  "title": "How2 Understand Car Insurance",
+  "description": "Liability, collision, comprehensive and what your state requires.",
+  "minutes": 10,
+  "difficulty": "Intermediate",
+  "audience": "Teens and young adults (about 15 to 24)",
+  "objectives": [
+    "Explain the common types of car insurance coverage",
+    "Know that every state sets its own minimum coverage",
+    "Compare quotes and understand how a deductible works"
+  ],
+  "vocabulary": [
+    {
+      "term": "Liability coverage",
+      "definition": "Pays for injuries or damage you cause to other people."
+    },
+    {
+      "term": "Collision coverage",
+      "definition": "Pays for damage to your car from hitting another vehicle or object."
+    },
+    {
+      "term": "Comprehensive coverage",
+      "definition": "Pays for damage to your car from causes other than a collision, like fire, theft or vandalism."
+    },
+    {
+      "term": "Uninsured motorist coverage",
+      "definition": "Covers you if a driver without enough liability insurance hits you."
+    },
+    {
+      "term": "Proof of insurance",
+      "definition": "A card or document showing your car is insured."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "body": "## Quick explanation\n\nCar insurance is a set of coverages. The California Department of Insurance lists the common ones: liability for bodily injury and property damage, medical payments, uninsured motorist, comprehensive and collision. Every state sets its own minimum coverage.",
+      "id": "s1"
+    },
+    {
+      "type": "text",
+      "body": "## Why it matters\n\nDriving without required insurance can mean losing your license. A crash can cost far more than most people could pay. This lesson is general education, not individual insurance, legal or financial advice.",
+      "id": "s2"
+    },
+    {
+      "type": "flashcards",
+      "title": "Flashcards: key words",
+      "id": "s3"
+    },
+    {
+      "type": "text",
+      "body": "## Step by step\n\n**1. Learn your state's minimum.** Each state sets its own. **California example:** the DMV handbook says insurance must cover at least $30,000 for a single death or injury, $60,000 for more than one person, and $15,000 for property damage. Minimums are a floor, not a recommendation.\n\n**2. Know the main coverages.** Liability pays for harm you cause others. Collision pays for damage to your car from a crash. Comprehensive covers things like theft, fire and vandalism.\n\n**3. Choose a deductible.** The California Department of Insurance says the deductible applies to comprehensive or collision coverage.",
+      "id": "s4"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each coverage to what it pays for.",
+      "pairs": [
+        {
+          "term": "Liability",
+          "definition": "Harm you cause to others"
+        },
+        {
+          "term": "Collision",
+          "definition": "Your car, after hitting a vehicle or object"
+        },
+        {
+          "term": "Comprehensive",
+          "definition": "Your car, after theft, fire or vandalism"
+        },
+        {
+          "term": "Uninsured motorist",
+          "definition": "You, when the other driver lacks enough insurance"
+        }
+      ],
+      "explanation": "Definitions from the California Department of Insurance.",
+      "id": "s5"
+    },
+    {
+      "type": "text",
+      "body": "**4. Compare quotes.** Ask several licensed companies or agents for quotes with the same coverage, so you compare fairly.\n\n**5. Carry proof.** Keep proof of insurance in the car. In a crash, you may have to show it to the other drivers.\n\n**6. Know who is responsible.** In California, parents or guardians take financial responsibility for drivers under 18. Rules vary by state.",
+      "id": "s6"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Someone steals your car. Which coverage would usually help?",
+      "options": [
+        {
+          "text": "Comprehensive",
+          "correct": true,
+          "explanation": "Right. It covers damage from causes other than a collision, like theft."
+        },
+        {
+          "text": "Liability",
+          "correct": false,
+          "explanation": "Liability pays for harm you cause others."
+        },
+        {
+          "text": "Collision",
+          "correct": false,
+          "explanation": "Collision is for hitting another vehicle or object."
+        }
+      ],
+      "id": "s7"
+    },
+    {
+      "type": "checklist",
+      "title": "Try it at home",
+      "items": [
+        "Look up your state's minimum car insurance requirements",
+        "Find the coverages on a family policy",
+        "Get one practice quote with the same coverage from two companies",
+        "Check where proof of insurance is kept in the car"
+      ],
+      "id": "s8"
+    },
+    {
+      "type": "callout",
+      "style": "mistakes",
+      "title": "",
+      "body": "- Buying only the state minimum without thinking about what a crash could cost.\n- Comparing quotes with different coverages.\n- Letting a policy lapse.\n- Not adding a new driver to the policy.",
+      "id": "s9"
+    },
+    {
+      "type": "text",
+      "body": "## Knowledge check\n\nAnswer the questions below. You get feedback on every answer, and you can try again.",
+      "id": "s10"
+    },
+    {
+      "type": "true_false",
+      "statement": "Every state has the same minimum car insurance.",
+      "answer": false,
+      "explanation": "Each state sets its own. California is just one example.",
+      "id": "s11"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which coverage pays for injuries you cause to someone else?",
+      "options": [
+        {
+          "text": "Bodily injury liability",
+          "correct": true,
+          "explanation": "Right."
+        },
+        {
+          "text": "Comprehensive",
+          "correct": false,
+          "explanation": "Comprehensive covers your car from things like theft or fire."
+        },
+        {
+          "text": "Collision",
+          "correct": false,
+          "explanation": "Collision covers damage to your own car."
+        }
+      ],
+      "id": "s12"
+    },
+    {
+      "type": "true_false",
+      "statement": "A state minimum is a recommendation for how much coverage is enough.",
+      "answer": false,
+      "explanation": "It is the least you must carry, not a recommendation.",
+      "id": "s13"
+    },
+    {
+      "type": "reflection",
+      "prompt": "What would you ask an agent before buying your first car insurance policy?",
+      "id": "s14"
+    }
+  ],
+  "sources": [
+    "https://www.insurance.ca.gov/01-consumers/105-type/95-guides/01-auto/autoterms.cfm",
+    "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/financial-responsibility-insurance-requirements-and-collisions/"
+  ],
+  "review_date": "2026-12-12",
+  "keywords": "car insurance auto liability collision comprehensive state minimum deductible"
+}
