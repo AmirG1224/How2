@@ -35,11 +35,20 @@ Email delivery, self-service email verification, and email password recovery are
 
 ```sh
 .venv/bin/python -m unittest discover -s tests -v
-node --check static/app.js
+for f in $(find static/js -name "*.js"); do node --check "$f"; done
 curl --fail http://127.0.0.1:3000/api/catalog
 ```
 
 Tests use temporary databases and verify draft visibility, publish/archive, dynamic categories, permission boundaries for owner/content/learner, per-user progress isolation, deletion, feedback, settings, paths, CSRF, quiz validation, login throttling, password-change session revocation, and recipe review visibility.
+
+## Front-end layout
+
+The single-page app is plain ES modules loaded by `<script type="module" src="/static/js/main.js">`, with no build step:
+
+- `static/js/core.js`: shared state `S`, `api()`, `esc()`, `safeURL()`, `go()`, `toast()`, `modal()` and form helpers.
+- `static/js/router.js`: `render()`, which maps the URL to a page. `layout.js` draws the header and footer.
+- `static/js/events.js`: the document-wide click, input, change and submit handlers.
+- `static/js/pages/`, `lessons/`, `tools/`, `admin/`: page renderers and their helpers.
 
 ## Current implementation and limits
 
