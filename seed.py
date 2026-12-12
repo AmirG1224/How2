@@ -52,6 +52,10 @@ LESSONS=[
 'https://www.careeronestop.org/JobSearch/Interview/interview-and-negotiate.aspx',
 'Which is a useful interview example for a first job?',['An invented job','An honest school or volunteer experience','Someone else’s story presented as your own'],1,'Relevant skills can come from education, volunteering, and everyday responsibilities.')]
 
+ORIGINAL_PATHS = {'Financial Foundations': ('Start with a plan for your paycheck, then understand credit and protection.', [1,2,6]),
+                  'Living on Your Own': ('Build confidence with a simple meal and everyday household care.', [3,4]),
+                  'First Job Preparation': ('Prepare for an interview and plan your first paycheck.', [7,1])}
+
 def original_content(quick,why,steps):
     return f'## Quick explanation\n{quick}\n\n## Why it matters\n{why}\n\n## Step by step\n'+ '\n\n'.join(f'{i+1}. {s}' for i,s in enumerate(steps))
 
@@ -62,7 +66,7 @@ def seed(db):
         content=original_content(quick,why,steps)
         quiz=json.dumps([dict(question=q,options=options,answer=answer,explanation=explanation)])
         db.execute("INSERT INTO lessons(title,category_id,description,minutes,content,example,quiz,keywords,status,review_date,sources,needs_review) VALUES(?,?,?,?,?,?,?,?,'published',?,?,1)",(title,c,desc,mins,content,example,quiz,keywords,'2026-10-24',source))
-    for name,desc,ids in [('Financial Foundations','Start with a plan for your paycheck, then understand credit and protection.',[1,2,6]),('Living on Your Own','Build confidence with a simple meal and everyday household care.',[3,4]),('First Job Preparation','Prepare for an interview and plan your first paycheck.',[7,1])]:
+    for name,(desc,ids) in ORIGINAL_PATHS.items():
         db.execute("INSERT INTO paths(name,description,lessons,status) VALUES(?,?,?,'published')",(name,desc,json.dumps(ids)))
     settings=dict(headline='What do you want to learn today?',description='From managing your first paycheck to maintaining your first car, How2 makes learning essential life skills simple.',primary='#4F46E5',announcement='',featured=[1,3,7],button_label='Explore all lessons',button_destination='/learn')
     db.execute('INSERT INTO settings(id,data) VALUES(1,?)',(json.dumps(settings),))
@@ -93,3 +97,18 @@ def load_seed_lessons(db):
             db.execute('UPDATE lessons SET ' + ','.join(k + '=?' for k in row) + ',updated=CURRENT_TIMESTAMP WHERE id=?', (*row.values(), old[0]))
         elif not old:
             db.execute('INSERT INTO lessons(' + ','.join(row) + ",content,status) VALUES(" + ','.join('?' * len(row)) + ",'','published')", tuple(row.values()))
+
+
+def load_seed_paths(db):
+    """Add the learning paths in seed_paths.json (lessons listed by slug). A path already present is
+    only updated while it still holds its original seed lessons, so paths edited in the app are kept."""
+    for p in json.loads((Path(__file__).parent / 'seed_paths.json').read_text()):
+        ids = [r[0] for s in p['lessons'] for r in [db.execute('SELECT id FROM lessons WHERE slug=?', (s,)).fetchone()] if r]
+        if len(ids) < 2: continue  # its lessons were removed or renamed; leave it to the admins
+        old = db.execute('SELECT id,lessons,description FROM paths WHERE name=?', (p['name'],)).fetchone()
+        orig = ORIGINAL_PATHS.get(p['name'])
+        if not old:
+            db.execute("INSERT INTO paths(name,description,lessons,status) VALUES(?,?,?,'published')", (p['name'], p['description'], json.dumps(ids)))
+        elif orig and json.loads(old[1] or '[]') == orig[1]:
+            desc = p['description'] if old[2] == orig[0] else old[2]
+            db.execute('UPDATE paths SET lessons=?,description=? WHERE id=?', (json.dumps(ids), desc, old[0]))

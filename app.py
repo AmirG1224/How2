@@ -95,8 +95,9 @@ def init():
     if not rows('SELECT id FROM categories'):
         from seed import seed
         seed(db())
-    from seed import load_seed_lessons
+    from seed import load_seed_lessons, load_seed_paths
     load_seed_lessons(db())
+    load_seed_paths(db())
     db().commit()
 
 def audit(action): run('INSERT INTO activity(user_id,action) VALUES(?,?)',(session.get('uid'),action))
