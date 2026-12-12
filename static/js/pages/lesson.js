@@ -1,5 +1,6 @@
 import { S, category, esc, icon } from "../core.js";
 import { formatContent } from "../lessons/format.js";
+import { blockLessonBody, lessonBlocks } from "../lessons/player.js";
 import { notFound } from "./info.js";
 
 export function lessonPage(id) {
@@ -7,6 +8,7 @@ export function lessonPage(id) {
   if (!l) return notFound();
   const c = category(l.category_id),
     done = S.progress.some((p) => p.lesson_id === id && p.completed);
+  if (lessonBlocks(l).length) return blockLessonPage(l, c);
   let quiz = [];
   try {
     quiz = JSON.parse(l.quiz);
@@ -37,5 +39,34 @@ export function lessonPage(id) {
     `<p class="muted" style="margin-top:15px">${S.user ? "Your progress is private and saved to your account." : "Sign in to save your progress across visits."}</p>` +
     `<a class="text-link" href="/suggest?type=Error%20report&lesson=${id}">Report an issue with this lesson</a>` +
     `</div></article></div>`
+  );
+}
+
+function sourcesHTML(l) {
+  return String(l.sources || "")
+    .split("\n")
+    .filter(Boolean)
+    .map((s) =>
+      /^https:\/\//.test(s)
+        ? `<a href="${esc(s)}" target="_blank" rel="noopener noreferrer">${esc(s)}</a>`
+        : esc(s),
+    )
+    .join("<br>");
+}
+
+// Lessons made of steps; older lessons without blocks keep the single-page layout above.
+function blockLessonPage(l, c) {
+  return (
+    `<div class="layout"><article class="reader">` +
+    `<a class="text-link" href="/category/${c.id}">← ${esc(c.name)}</a><h1>${esc(l.title)}</h1>` +
+    `<p class="intro">${esc(l.description)}</p><div class="flex">` +
+    `<span class="pill">${icon("clock")} ${l.minutes} minutes</span>` +
+    `<span class="pill">${esc(l.difficulty)}</span>` +
+    (l.audience ? `<span class="pill">For: ${esc(l.audience)}</span>` : "") +
+    `<button class="secondary" data-save="${l.id}">${S.saved.includes(l.id) ? "Saved ✓" : "Save lesson"}</button>` +
+    `</div>${blockLessonBody(l)}` +
+    `<div class="source">Content date: ${esc(l.review_date || "Not specified")}. ${l.needs_review ? "Editorial review pending; this content has not been expert-reviewed." : ""}<br>References: ${sourcesHTML(l)}</div>` +
+    `<a class="text-link" href="/suggest?type=Error%20report&lesson=${l.id}">Report an issue with this lesson</a>` +
+    `</article></div>`
   );
 }

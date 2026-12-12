@@ -1,3 +1,4 @@
+import { blockBuilder } from "./admin/blocks-editor.js";
 import { pathBuilder, quizBuilder } from "./admin/builders.js";
 import { editor } from "./admin/editor.js";
 import { adminPage } from "./admin/pages.js";
@@ -9,6 +10,7 @@ import { info, infoPage, notFound } from "./pages/info.js";
 import { progressPage, savedPage } from "./pages/learner.js";
 import { lessonPage } from "./pages/lesson.js";
 import { filterLessons, libraryPage } from "./pages/library.js";
+import { mountPlayer } from "./lessons/player.js";
 import { calculate, toolsPage } from "./tools/calculators.js";
 
 let renderVersion = 0;
@@ -57,6 +59,8 @@ export async function render() {
   document.querySelectorAll(".calc").forEach(calculate);
   quizBuilder();
   pathBuilder();
+  blockBuilder();
+  mountPlayer();
   if (new URLSearchParams(location.search).get("focus") === "search") $("#search")?.focus();
   if (parts[0] === "lesson" && S.user) {
     const id = Number(parts[1]);

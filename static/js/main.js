@@ -1,6 +1,8 @@
+import { bindBlockEditorEvents } from "./admin/blocks-editor.js";
 import { bindBuilderEvents } from "./admin/builders.js";
 import { $, S, api, esc, refresh } from "./core.js";
 import { bindAppEvents } from "./events.js";
+import { bindPlayerEvents } from "./lessons/player.js";
 import { render } from "./router.js";
 import { bindMealPlannerEvents } from "./tools/meal-planner.js";
 
@@ -23,3 +25,5 @@ bindAppEvents();
 boot();
 bindBuilderEvents();
 bindMealPlannerEvents();
+bindPlayerEvents();
+bindBlockEditorEvents();

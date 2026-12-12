@@ -1326,3 +1326,177 @@ fieldset.field .check-row input {
   width: auto;
   margin: 0;
 }
+
+/* Interactive lesson player */
+.player {
+  margin-top: 28px;
+}
+.step-progress {
+  height: 8px;
+  background: var(--line);
+  border-radius: 99px;
+  overflow: hidden;
+}
+.step-progress span {
+  display: block;
+  height: 100%;
+  background: var(--primary);
+  transition: width 0.3s ease;
+}
+.step-count {
+  margin: 10px 0 18px;
+}
+.step {
+  min-height: 160px;
+}
+.step-nav {
+  justify-content: space-between;
+  margin-top: 28px;
+  height: auto;
+  transform: none;
+}
+.check-form {
+  border: 1px solid var(--line);
+  padding: 24px;
+  border-radius: 12px;
+}
+.check-form fieldset {
+  border: 0;
+  padding: 0;
+  margin: 0;
+}
+.check-form legend {
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+.check-form fieldset label,
+.checklist .check-row {
+  display: block;
+  padding: 9px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  margin: 8px 0;
+}
+.feedback {
+  margin-top: 14px;
+}
+.is-correct {
+  color: #1d6b3a;
+}
+.is-wrong {
+  color: #a3341f;
+}
+.callout {
+  border-left: 4px solid var(--primary);
+  background: #eef0ff;
+  padding: 18px 20px;
+  border-radius: 0 10px 10px 0;
+}
+.callout h3 {
+  margin-top: 0;
+}
+.callout-warning {
+  border-color: #9a5b00;
+  background: #fff4e0;
+}
+.callout-safety {
+  border-color: #b42318;
+  background: #fdecec;
+}
+.callout-mistakes {
+  border-color: #6b3fa0;
+  background: #f3eefc;
+}
+.order-list {
+  padding-left: 22px;
+}
+.order-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 9px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  margin: 8px 0;
+  background: #fff;
+  cursor: grab;
+}
+.order-list .flex,
+.b-row-tools,
+.b-add,
+.b-io,
+.choice-list,
+.lesson-done .flex,
+.flashcards .flex,
+.reflection .flex {
+  height: auto;
+  transform: none;
+  flex-wrap: wrap;
+}
+.choice-list {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+}
+.flashcard {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 28px;
+  margin: 12px 0;
+  text-align: center;
+  font-size: 1.15em;
+}
+.objectives {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 16px 20px;
+  margin-top: 22px;
+}
+.objectives summary {
+  font-weight: 700;
+  cursor: pointer;
+}
+.objectives dt {
+  font-weight: 700;
+  margin-top: 8px;
+}
+.objectives dd {
+  margin-left: 0;
+}
+.lesson-done .score {
+  font-size: 1.1em;
+}
+button.text-link {
+  background: none;
+  border: 0;
+  padding: 0;
+  text-align: left;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+/* Lesson step editor */
+.b-block,
+.b-row {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 16px;
+  margin: 14px 0;
+  background: #fff;
+}
+.b-block h3 {
+  margin: 0;
+}
+.b-raw textarea {
+  min-height: 260px;
+  font-family: ui-monospace, monospace;
+  font-size: 13px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .step-progress span {
+    transition: none;
+  }
+}

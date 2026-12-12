@@ -14,7 +14,14 @@ export function editor(kind, id) {
       `</label>` +
       `<label class="field">Difficulty<select name="difficulty">${["Beginner", "Intermediate", "Advanced"].map((d) => `<option ${x.difficulty === d ? "selected" : ""}>${d}</option>`).join("")}</select>` +
       `</label>${field("Estimated completion time (minutes)", "minutes", "number", x.minutes || 5, 'required min="1" max="180"')}<label class="field wide">Short description<textarea name="description" required>${esc(x.description || "")}</textarea>` +
-      `</label><div class="wide"><label class="field">Lesson content</label><div class="toolbar">` +
+      `</label>${field("Audience (for example: Teens 15 to 19)", "audience", "text", x.audience || "", 'maxlength="120"')}<div class="wide"><h2>Lesson steps</h2>` +
+      `<p class="muted">Build the lesson one step at a time. Learners see one step per screen, with feedback on every check.</p>` +
+      `<textarea name="blocks" hidden>${esc(x.blocks || "[]")}</textarea></div>` +
+      `<div class="wide"><textarea name="objectives" hidden>${esc(x.objectives || "[]")}</textarea></div>` +
+      `<div class="wide"><textarea name="vocabulary" hidden>${esc(x.vocabulary || "[]")}</textarea></div>` +
+      `<div class="wide flex b-io"><button type="button" class="secondary" data-b-export>Export lesson JSON</button>` +
+      `<label class="field">Import lesson JSON<input type="file" accept="application/json,.json" data-b-import></label></div>` +
+      `<div class="wide"><h2>Single-page content</h2><p class="muted">Used only when the lesson has no steps.</p><label class="field">Lesson content</label><div class="toolbar">` +
       `<button type="button" data-insert="heading">Heading</button>` +
       `<button type="button" data-insert="bold">Bold</button>` +
       `<button type="button" data-insert="step">Numbered step</button>` +
@@ -23,7 +30,7 @@ export function editor(kind, id) {
       `<button type="button" data-insert="image">Image</button>` +
       `<button type="button" data-insert="video">Video</button></div><label class="field">` +
       `<span class="muted">Use the toolbar to add formatting, links, images, and reviewed videos. Replace example addresses before publishing. Videos use youtube-nocookie.com/embed/ addresses.</span>` +
-      `<textarea name="content" id="content-editor" style="min-height:300px" required>${esc(x.content || "## Quick explanation\n\n## Why it matters\n\n## Step by step\n\n1. ")}</textarea>` +
+      `<textarea name="content" id="content-editor" style="min-height:300px">${esc(x.content || "## Quick explanation\n\n## Why it matters\n\n## Step by step\n\n1. ")}</textarea>` +
       `</label></div>` +
       `<label class="field wide">Real-life example<textarea name="example">${esc(x.example || "")}</textarea>` +
       `</label><div class="wide">` +

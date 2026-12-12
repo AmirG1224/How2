@@ -3,6 +3,7 @@ from pathlib import Path
 from datetime import timedelta
 from flask import Flask, request, session, jsonify, g, abort, render_template
 from werkzeug.security import generate_password_hash, check_password_hash
+from blocks import BlockError, GRADED, validate_blocks, validate_lesson_extras, grade
 
 ROOT = Path(__file__).parent
 state_dir = os.getenv('HOW2_STATE_DIR')
@@ -82,9 +83,13 @@ def init():
     CREATE TABLE IF NOT EXISTS settings(id INTEGER PRIMARY KEY CHECK(id=1),data TEXT);
     CREATE TABLE IF NOT EXISTS activity(id INTEGER PRIMARY KEY,user_id INTEGER,action TEXT,date TEXT DEFAULT CURRENT_TIMESTAMP);
     CREATE TABLE IF NOT EXISTS attempts(key TEXT PRIMARY KEY,count INTEGER,until REAL);
+    CREATE TABLE IF NOT EXISTS lesson_progress(user_id INTEGER REFERENCES users(id) ON DELETE CASCADE,lesson_id INTEGER REFERENCES lessons(id),step_index INTEGER DEFAULT 0,answers TEXT DEFAULT '{}',score REAL,best_score REAL,started TEXT DEFAULT CURRENT_TIMESTAMP,updated TEXT DEFAULT CURRENT_TIMESTAMP,completed_at TEXT,PRIMARY KEY(user_id,lesson_id));
     ''')
     if 'auth_version' not in [r['name'] for r in rows('PRAGMA table_info(users)')]:
         db().execute('ALTER TABLE users ADD COLUMN auth_version INTEGER NOT NULL DEFAULT 0')
+    lesson_cols=[r['name'] for r in rows('PRAGMA table_info(lessons)')]
+    for col,default in (('blocks',"'[]'"),('objectives',"'[]'"),('vocabulary',"'[]'"),('audience',"''")):
+        if col not in lesson_cols: db().execute(f'ALTER TABLE lessons ADD COLUMN {col} TEXT DEFAULT {default}')
     if not rows('SELECT id FROM categories'):
         from seed import seed
         seed(db())
@@ -161,8 +166,56 @@ def learn(lid,action):
         else: run('DELETE FROM saved WHERE user_id=? AND lesson_id=?',(uid,lid))
     elif action=='progress':
         run('INSERT INTO progress(user_id,lesson_id,completed) VALUES(?,?,?) ON CONFLICT(user_id,lesson_id) DO UPDATE SET completed=excluded.completed,updated=CURRENT_TIMESTAMP',(uid,lid,int(bool(d.get('completed')))))
+    elif action in ('answer','step','checklist','reflection','complete'):
+        return jsonify(lesson_action(uid,lid,action,d))
     else: abort(404)
     return jsonify(ok=True)
+
+def lesson_state(uid,lid):
+    run('INSERT OR IGNORE INTO lesson_progress(user_id,lesson_id) VALUES(?,?)',(uid,lid))
+    st=rows('SELECT step_index,answers,score,best_score,completed_at FROM lesson_progress WHERE user_id=? AND lesson_id=?',(uid,lid))[0]
+    st['answers']=json.loads(st['answers']);return st
+def lesson_action(uid,lid,action,d):
+    blocks=json.loads(rows('SELECT blocks FROM lessons WHERE id=?',(lid,))[0]['blocks'] or '[]')
+    st=lesson_state(uid,lid); answers=st['answers']; result={'ok':True}
+    block=None
+    if action in ('answer','checklist','reflection'):
+        block=next((b for b in blocks if b['id']==d.get('block_id')),None)
+        if not block: abort(404,'That step no longer exists. Refresh the lesson.')
+    if action=='answer':
+        if block['type'] not in GRADED: abort(400,'This step is not graded.')
+        try: correct=grade(block,d.get('response'))
+        except BlockError as e: abort(400,str(e))
+        prev=answers.get(block['id'],{})
+        answers[block['id']]={'response':d.get('response'),'correct':correct,'first':prev.get('first',correct)}
+        result.update(correct=correct,first=answers[block['id']]['first'])
+    elif action=='step':
+        step=d.get('step_index')
+        if isinstance(step,bool) or not isinstance(step,int) or not 0<=step<=len(blocks): abort(400)
+        st['step_index']=step
+    elif action=='checklist':
+        checked=d.get('checked')
+        if block['type']!='checklist' or not isinstance(checked,list) or not all(isinstance(i,int) and not isinstance(i,bool) and 0<=i<len(block['items']) for i in checked): abort(400)
+        answers[block['id']]={'checked':sorted(set(checked))}
+    elif action=='reflection':
+        text=d.get('text')
+        if block['type']!='reflection' or not isinstance(text,str) or len(text)>2000: abort(400,'Reflections can be up to 2,000 characters.')
+        if text.strip(): answers[block['id']]={'text':text}
+        else: answers.pop(block['id'],None)
+    elif action=='complete':
+        graded=[b['id'] for b in blocks if b['type'] in GRADED]
+        score=round(sum(1 for i in graded if answers.get(i,{}).get('first'))/len(graded),4) if graded else None
+        best=max((s for s in (score,st['best_score']) if s is not None),default=None)
+        run('UPDATE lesson_progress SET score=?,best_score=?,completed_at=CURRENT_TIMESTAMP WHERE user_id=? AND lesson_id=?',(score,best,uid,lid))
+        run('INSERT INTO progress(user_id,lesson_id,completed) VALUES(?,?,1) ON CONFLICT(user_id,lesson_id) DO UPDATE SET completed=1,updated=CURRENT_TIMESTAMP',(uid,lid))
+        result.update(score=score,best_score=best)
+    run('UPDATE lesson_progress SET answers=?,step_index=?,updated=CURRENT_TIMESTAMP WHERE user_id=? AND lesson_id=?',(json.dumps(answers),st['step_index'],uid,lid))
+    return result
+@app.get('/api/lesson/<int:lid>/state')
+@require()
+def lesson_state_view(lid):
+    if not rows("SELECT l.id FROM lessons l JOIN categories c ON c.id=l.category_id WHERE l.id=? AND l.status='published' AND c.visible=1",(lid,)): abort(404)
+    return jsonify(lesson_state(session['uid'],lid))
 @app.post('/api/path/<int:pid>')
 @require()
 def path_state(pid):
@@ -187,7 +240,7 @@ def admin_data():
 def admin_save(kind):
     d=data(); ident=d.pop('id',None)
     fields={
-        'lessons':['title','category_id','description','minutes','difficulty','content','example','quiz','keywords','status','review_date','sources','needs_review'],
+        'lessons':['title','category_id','description','minutes','difficulty','content','example','quiz','keywords','status','review_date','sources','needs_review','blocks','objectives','vocabulary','audience'],
         'categories':['name','description','icon','color','position','visible'],
         'paths':['name','description','lessons','status'],
         'feedback':['status'],
@@ -206,7 +259,15 @@ def admin_save(kind):
     if kind not in fields: abort(404)
     if kind in ('lessons','paths') and d.get('status') not in ('draft','published','archived'): abort(400,'Choose a valid status.')
     if kind=='lessons':
-        if not str(d.get('title','')).strip() or not str(d.get('content','')).strip(): abort(400,'Title and lesson content are required.')
+        stored=rows('SELECT blocks,objectives,vocabulary,audience FROM lessons WHERE id=?',(ident,)) if ident else []
+        for k in ('blocks','objectives','vocabulary','audience'): d.setdefault(k,stored[0][k] if stored else ('' if k=='audience' else '[]'))
+        try:
+            objectives,vocabulary,audience=validate_lesson_extras(json.loads(d.get('objectives','[]')),json.loads(d.get('vocabulary','[]')),d.get('audience',''))
+            blocks=validate_blocks(json.loads(d.get('blocks','[]')),vocabulary)
+        except (ValueError,TypeError) as e: abort(400,str(e) if isinstance(e,BlockError) else 'Lesson steps, objectives and vocabulary must be valid JSON lists.')
+        d.update(objectives=json.dumps(objectives),vocabulary=json.dumps(vocabulary),audience=audience,blocks=json.dumps(blocks))
+        if not str(d.get('title','')).strip() or not (str(d.get('content','')).strip() or blocks): abort(400,'Title and lesson content (or at least one step) are required.')
+        d.setdefault('content','')
         if d.get('difficulty') not in ('Beginner','Intermediate','Advanced'): abort(400)
         try:
             if not 1<=int(d.get('minutes',0))<=180: raise ValueError()
@@ -216,6 +277,7 @@ def admin_save(kind):
                 if not isinstance(q['question'],str) or not 2<=len(q['options'])<=6 or not all(isinstance(o,str) for o in q['options']) or not isinstance(q['answer'],int) or not 0<=q['answer']<len(q['options']) or not isinstance(q['explanation'],str): raise ValueError()
         except (ValueError,TypeError,KeyError): abort(400,'Check lesson duration and quiz JSON.')
         if not rows('SELECT id FROM categories WHERE id=?',(d.get('category_id'),)): abort(400,'Choose an existing category.')
+        if d.get('validate_only'): return jsonify(ok=True)
     if kind=='paths':
         try:
             ids=json.loads(d.get('lessons','[]'))
