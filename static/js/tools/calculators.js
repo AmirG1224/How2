@@ -1,15 +1,12 @@
 import { field } from "../core.js";
 import { mealPlanner } from "./meal-planner.js";
 
-export function toolsPage() {
-  return (
-    `<div class="layout"><div class="page-head">` +
-    `<span class="eyebrow">LESS GUESSWORK. MORE GAME PLAN.</span>` +
-    `<h1>A little help with the numbers.</h1>` +
-    `<p>Simple tools for real-life decisions. No bank connection needed. Your entries stay in this page.</p>` +
-    `</div><div class="tool-grid"><form class="panel calc" data-tool="budget">` +
-    `<h2>Monthly budget</h2>` +
-    `<p>See where your money goes, and make room for what matters.</p>${[
+// Browser-only money tools. A lesson's calculator step embeds one of these with example values.
+export const TOOLS = {
+  budget: {
+    title: "Monthly budget",
+    intro: "See where your money goes, and make room for what matters.",
+    fields: [
       ["Monthly take-home income", "income"],
       ["Housing", "housing"],
       ["Food", "food"],
@@ -17,30 +14,53 @@ export function toolsPage() {
       ["Utilities", "utilities"],
       ["Other expenses", "other"],
       ["Savings goal per month", "savings"],
-    ]
-      .map(([l, n]) => field(l + " ($)", n, "number", "0", 'min="0" step="0.01" required'))
-      .join("")}<div class="result" aria-live="polite">` +
-    `</div></form><div><form class="panel calc mb" data-tool="savings"><h2>Savings goal</h2>` +
-    `<p>Give your next big thing a realistic timeline. Interest is not included.</p>${[
+    ],
+  },
+  savings: {
+    title: "Savings goal",
+    intro: "Give your next big thing a realistic timeline. Interest is not included.",
+    fields: [
       ["Savings goal", "goal"],
       ["Current savings", "current"],
       ["Monthly contribution", "monthly"],
-    ]
-      .map(([l, n]) => field(l + " ($)", n, "number", "0", 'min="0" step="0.01" required'))
-      .join("")}<div class="result" aria-live="polite">` +
-    `</div></form><form class="panel calc" data-tool="apartment">` +
-    `<h2>First apartment budget</h2>` +
-    `<p>Estimate monthly costs. Deposits, moving costs, and other one-time expenses are additional.</p>${[
+    ],
+  },
+  apartment: {
+    title: "First apartment budget",
+    intro:
+      "Estimate monthly costs. Deposits, moving costs, and other one-time expenses are additional.",
+    fields: [
       ["Rent", "rent"],
       ["Utilities", "utilities"],
       ["Groceries", "groceries"],
       ["Transportation", "transport"],
       ["Internet", "internet"],
       ["Other recurring costs", "other"],
-    ]
-      .map(([l, n]) => field(l + " ($)", n, "number", "0", 'min="0" step="0.01" required'))
-      .join("")}<div class="result" aria-live="polite">` +
-    `</div></form></div></div>${mealPlanner()}</div>`
+    ],
+  },
+};
+
+export function calcForm(tool, values = {}, cls = "") {
+  const t = TOOLS[tool];
+  return (
+    `<form class="panel calc${cls}" data-tool="${tool}"><h2>${t.title}</h2><p>${t.intro}</p>` +
+    t.fields
+      .map(([l, n]) =>
+        field(l + " ($)", n, "number", values[n] ?? "0", 'min="0" step="0.01" required'),
+      )
+      .join("") +
+    `<div class="result" aria-live="polite"></div></form>`
+  );
+}
+
+export function toolsPage() {
+  return (
+    `<div class="layout"><div class="page-head">` +
+    `<span class="eyebrow">LESS GUESSWORK. MORE GAME PLAN.</span>` +
+    `<h1>A little help with the numbers.</h1>` +
+    `<p>Simple tools for real-life decisions. No bank connection needed. Your entries stay in this page.</p>` +
+    `</div><div class="tool-grid">${calcForm("budget")}` +
+    `<div>${calcForm("savings", {}, " mb")}${calcForm("apartment")}</div></div>${mealPlanner()}</div>`
   );
 }
 

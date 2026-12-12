@@ -1,3 +1,4 @@
+import { blockLessonBody, lessonBlocks, mountPreview } from "./lessons/player.js";
 import { $, S, api, esc, field, formData, go, modal, refresh, safeURL, toast } from "./core.js";
 import { formatContent } from "./lessons/format.js";
 import { filterLessons } from "./pages/library.js";
@@ -104,6 +105,15 @@ export function bindAppEvents() {
       }
       if (b.hasAttribute("data-preview-lesson")) {
         const d = formData($("#editor-form"));
+        if (lessonBlocks(d).length) {
+          // Preview steps exactly as a learner sees them, including drafts; nothing is saved.
+          modal(
+            `<span class="eyebrow">UNPUBLISHED PREVIEW</span><h2>${esc(d.title)}</h2>` +
+              `<p>${esc(d.description)}</p>${blockLessonBody(d, "player-preview")}`,
+          );
+          mountPreview(d, $("#player-preview"));
+          return;
+        }
         modal(
           `<span class="eyebrow">UNPUBLISHED PREVIEW</span><h2>${esc(d.title)}</h2>` +
             `<p>${esc(d.description)}</p>${formatContent(d.content)}<div class="example">${esc(d.example)}</div>`,

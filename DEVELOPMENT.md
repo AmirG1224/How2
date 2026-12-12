@@ -36,10 +36,11 @@ Email delivery, self-service email verification, and email password recovery are
 ```sh
 .venv/bin/python -m unittest discover -s tests -v
 for f in $(find static/js -name "*.js"); do node --check "$f"; done
+node tests/grade.test.mjs
 curl --fail http://127.0.0.1:3000/api/catalog
 ```
 
-Tests use temporary databases and verify draft visibility, publish/archive, dynamic categories, permission boundaries for owner/content/learner, per-user progress isolation, deletion, feedback, settings, paths, CSRF, quiz validation, login throttling, password-change session revocation, and recipe review visibility.
+Tests use temporary databases and verify draft visibility, publish/archive, dynamic categories, permission boundaries for owner/content/learner, per-user progress isolation, deletion, feedback, settings, paths, CSRF, quiz validation, login throttling, password-change session revocation, and recipe review visibility. `tests/test_lessons.py` covers lesson steps: schema validation for every block type, hidden drafts, per-user answers, checklists and private reflections, server grading and scores, old single-page lessons, and running `init` on an old database without losing data. `tests/grade.test.mjs` checks that browser grading matches the server rules.
 
 ## Front-end layout
 
@@ -49,6 +50,16 @@ The single-page app is plain ES modules loaded by `<script type="module" src="/s
 - `static/js/router.js`: `render()`, which maps the URL to a page. `layout.js` draws the header and footer.
 - `static/js/events.js`: the document-wide click, input, change and submit handlers.
 - `static/js/pages/`, `lessons/`, `tools/`, `admin/`: page renderers and their helpers.
+- `static/js/lessons/player.js`: the step-by-step lesson player. `lessons/grade.js` grades guests in the browser with the same rules as `blocks.py`.
+- `static/js/admin/blocks-editor.js`: the form-based lesson step editor, preview, and JSON import/export.
+
+## Interactive lessons
+
+A lesson's `blocks` column holds an ordered JSON list of steps. If it is empty, the lesson shows its single-page `content`, `example` and `quiz` as before. `blocks.py` defines and validates the 13 step types (text, callout, multiple_choice, true_false, ordering, matching, fill_blank, scenario, checklist, flashcards, calculator, reflection, video) and grades answers. Each step has a stable `id`, so saved answers stay attached when steps are reordered. Lessons also have `objectives`, `vocabulary` and `audience`.
+
+Signed-in learners are graded on the server (`POST /api/lesson/<id>/answer`), and their place, answers, checklists and reflections are stored in `lesson_progress`. The score is the share of graded steps answered correctly on the first try, and the best score is kept. Finishing a lesson also sets the existing `progress.completed` flag. Guests are graded in the browser, and their place is kept in `localStorage` only. Reflections are stored only for signed-in users, are never included in admin data, and can be deleted by the learner.
+
+Admins build steps with forms in the lesson editor, with an advanced raw-JSON view, a learner-view preview of unsaved drafts, and JSON export and import. Import is validated by the server (`validate_only`) before it fills the editor; nothing is saved until the admin saves.
 
 ## Current implementation and limits
 
