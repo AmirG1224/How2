@@ -66,7 +66,8 @@ function blockLessonPage(l, c) {
     `<button class="secondary" data-save="${l.id}">${S.saved.includes(l.id) ? "Saved ✓" : "Save lesson"}</button>` +
     `</div>${blockLessonBody(l)}` +
     `<div class="source">Content date: ${esc(l.review_date || "Not specified")}. ${l.needs_review ? "Editorial review pending; this content has not been expert-reviewed." : ""}<br>References: ${sourcesHTML(l)}</div>` +
-    `<a class="text-link" href="/suggest?type=Error%20report&lesson=${l.id}">Report an issue with this lesson</a>` +
+    `<div class="flex"><a class="text-link" href="/lesson/${l.id}/teach">Teach this lesson (printable guide)</a>` +
+    `<a class="text-link" href="/suggest?type=Error%20report&lesson=${l.id}">Report an issue with this lesson</a></div>` +
     `</article></div>`
   );
 }

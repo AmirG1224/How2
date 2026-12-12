@@ -9,6 +9,7 @@ import { home } from "./pages/home.js";
 import { info, infoPage, notFound } from "./pages/info.js";
 import { progressPage, savedPage } from "./pages/learner.js";
 import { lessonPage } from "./pages/lesson.js";
+import { teachPage } from "./pages/teach.js";
 import { filterLessons, libraryPage } from "./pages/library.js";
 import { mountPlayer } from "./lessons/player.js";
 import { calculate, toolsPage } from "./tools/calculators.js";
@@ -37,6 +38,7 @@ export async function render() {
   if (path === "/") content = home();
   else if (path === "/learn" || parts[0] === "category")
     content = libraryPage(parts[0] === "category" ? Number(parts[1]) : null);
+  else if (parts[0] === "lesson" && parts[2] === "teach") content = teachPage(Number(parts[1]));
   else if (parts[0] === "lesson") content = lessonPage(Number(parts[1]));
   else if (path === "/saved") content = savedPage();
   else if (path === "/progress") content = progressPage();
@@ -62,7 +64,7 @@ export async function render() {
   blockBuilder();
   mountPlayer();
   if (new URLSearchParams(location.search).get("focus") === "search") $("#search")?.focus();
-  if (parts[0] === "lesson" && S.user) {
+  if (parts[0] === "lesson" && parts.length === 2 && S.user) {
     const id = Number(parts[1]);
     if (S.lessons.some((l) => l.id === id) && !S.progress.some((p) => p.lesson_id === id)) {
       try {

@@ -71,9 +71,15 @@ Interactive lessons live in `seed_lessons/<slug>.json`, one lesson per file, in 
 
 `tests/test_seed_lessons.py` checks every file against the lesson plan (objectives, vocabulary, at least five graded checks, a "Common mistakes" callout, a hands-on activity, explanations, and HTTPS sources on approved official or nonprofit domains) and checks that the loader is idempotent.
 
+Learning paths live in `seed_paths.json` (lessons listed by slug) and load with `load_seed_paths`. A missing path is added; one of the three original paths is upgraded only while it still holds its original lessons, so paths edited in the app are kept.
+
+## Teach this
+
+Every interactive lesson has a printable teacher guide at `/lesson/<id>/teach` (`static/js/pages/teach.js`), linked from the lesson page. It is built in the browser from the lesson's own blocks: objectives, a timing table scaled to the lesson's minutes, key words, discussion questions (from scenarios and reflections), the hands-on activity, an answer key and a black-and-white worksheet that starts on a new printed page. Print styles are at the end of `static/style.css`.
+
 ## Current implementation and limits
 
-- Lessons from `seed.py` (the original seven) and `seed_lessons/` (interactive lessons), six categories, searchable published content, optional form-authored quiz, explicit completion, saved lessons, progress, three paths, optional preferences.
+- Lessons from `seed.py` (the original seven) and `seed_lessons/` (interactive lessons), six categories, searchable published content, optional form-authored quiz, explicit completion, saved lessons, progress, six learning paths, printable teacher guides, optional preferences.
 - Admin lesson editor with safe headings, bold, lists, links, image URLs, and privacy-enhanced YouTube embeds, draft preview, publish/archive; category names/descriptions/icons/colors/order/visibility; lesson selection and ordering in paths; homepage text/announcement/featured lessons/color/image URL/recommended paths; feedback status and activity log.
 - Budget, savings, and apartment calculators run locally in the browser, without transmitting financial entries.
 - Sources and content dates are visible. Seed lessons are not expert-reviewed. Editorial review flags are shown honestly.

@@ -1500,3 +1500,118 @@ button.text-link {
     transition: none;
   }
 }
+
+/* Teach this: teacher guide and printable worksheet */
+.teach h2 {
+  margin-top: 28px;
+}
+.teach-table {
+  border-collapse: collapse;
+  min-width: 260px;
+}
+.teach-table th,
+.teach-table td {
+  border: 1px solid #c9c9d6;
+  padding: 6px 12px;
+  text-align: left;
+}
+.teach-vocab dt {
+  font-weight: 700;
+  margin-top: 8px;
+}
+.teach-vocab dd {
+  margin: 0 0 4px;
+}
+.teach-key li {
+  margin-bottom: 12px;
+}
+.teach-key p {
+  margin: 2px 0;
+}
+.worksheet {
+  margin-top: 40px;
+  padding-top: 24px;
+  border-top: 2px dashed #c9c9d6;
+}
+.ws-item {
+  margin-bottom: 18px;
+  break-inside: avoid;
+}
+.ws-hint {
+  font-style: italic;
+  margin: 2px 0 6px;
+}
+.ws-name span {
+  display: inline-block;
+  width: 12em;
+  border-bottom: 1px solid currentColor;
+  margin: 0 1em 0 0.3em;
+}
+.ws-lines span {
+  display: block;
+  height: 1.8em;
+  border-bottom: 1px solid currentColor;
+}
+.ws-boxes,
+.ws-blanks {
+  list-style: none;
+  padding-left: 0;
+}
+.ws-boxes li:before {
+  content: "☐ ";
+}
+.ws-blanks li:before {
+  content: "____ ";
+}
+.ws-inline li {
+  display: inline-block;
+  margin-right: 2em;
+}
+.ws-match {
+  display: flex;
+  gap: 32px;
+  flex-wrap: wrap;
+}
+@media print {
+  #header,
+  #footer,
+  .skip,
+  #toast,
+  .no-print {
+    display: none !important;
+  }
+  body,
+  .reader {
+    background: #fff !important;
+    color: #000 !important;
+    box-shadow: none !important;
+  }
+  .layout,
+  .reader {
+    max-width: none;
+    margin: 0;
+    padding: 0;
+  }
+  .teach a {
+    color: #000;
+    text-decoration: none;
+  }
+  .muted,
+  .teach,
+  .teach * {
+    color: #000 !important;
+  }
+  .teach .eyebrow:before {
+    display: none;
+  }
+  .worksheet {
+    break-before: page;
+    border-top: 0;
+    margin-top: 0;
+    padding-top: 0;
+  }
+  .teach h2,
+  .teach h3 {
+    break-after: avoid;
+  }
+}

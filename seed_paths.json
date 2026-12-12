@@ -1,0 +1,14 @@
+[
+  {"name": "Financial Foundations", "description": "Plan your paycheck, open the right accounts, build savings and understand credit.",
+   "lessons": ["budget-your-first-paycheck", "read-your-pay-stub", "checking-and-savings-accounts", "build-an-emergency-fund", "understand-credit", "credit-scores-and-reports", "debit-cards-fraud-and-scams", "pay-off-debt"]},
+  {"name": "Living on Your Own", "description": "Rent a place, feed yourself on a budget and keep your home clean and safe.",
+   "lessons": ["rent-your-first-apartment", "renters-insurance", "meal-plan-on-a-budget", "cook-your-first-meal", "store-food-safely", "do-your-laundry", "cleaning-routine", "shutoffs-and-breaker-panel"]},
+  {"name": "First Job Preparation", "description": "Write a résumé, apply, interview, know your rights and understand your first paycheck.",
+   "lessons": ["write-a-resume", "job-applications-and-new-hire-forms", "prepare-for-a-job-interview", "write-a-professional-email", "workplace-rights-for-young-workers", "read-your-pay-stub", "budget-your-first-paycheck"]},
+  {"name": "First Car", "description": "Get your license, buy and insure a car, and handle the common problems on the road.",
+   "lessons": ["get-your-drivers-license", "buy-a-car", "car-insurance-basics", "check-your-tire-pressure", "jump-start-a-car", "change-a-flat-tire", "after-a-car-crash"]},
+  {"name": "Moving Out Checklist", "description": "Everything to sort out before and after you move into your first place.",
+   "lessons": ["rent-your-first-apartment", "read-a-contract", "renters-insurance", "basic-tool-kit", "smoke-co-alarms-fire-plan", "shutoffs-and-breaker-panel", "unclog-a-drain-or-toilet", "use-public-transit"]},
+  {"name": "Money After High School", "description": "Taxes, student loans, health insurance, investing and protecting your identity.",
+   "lessons": ["file-your-first-tax-return", "understand-student-loans", "health-insurance-basics", "investing-basics", "protect-your-identity", "gig-work-and-taxes", "shop-smart"]}
+]

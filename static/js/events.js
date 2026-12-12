@@ -25,6 +25,7 @@ export function bindAppEvents() {
     if (!b) return;
     try {
       if (b.hasAttribute("data-close")) $("#modal").close();
+      if (b.hasAttribute("data-print")) window.print();
       if (b.dataset.save) {
         if (!S.user) {
           go("/login");

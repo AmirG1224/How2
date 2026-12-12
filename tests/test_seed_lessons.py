@@ -78,4 +78,22 @@ class SeedLoaderTests(unittest.TestCase):
         self.assertEqual(len(rows("SELECT id FROM lessons WHERE slug='understand-credit'")), 0)
 
 
+    def test_seed_paths_load_once_and_keep_admin_edits(self):
+        paths = json.loads((SEED_DIR.parent / 'seed_paths.json').read_text())
+        slugs = {f.stem for f in FILES}
+        for p in paths: self.assertTrue(set(p['lessons']) <= slugs, p['name'])
+        init()
+        got = {r['name']: json.loads(r['lessons']) for r in rows("SELECT name,lessons FROM paths WHERE status='published'")}
+        for p in paths:
+            ids = [rows('SELECT id FROM lessons WHERE slug=?', (s,))[0]['id'] for s in p['lessons']]
+            self.assertEqual(got[p['name']], ids)  # original paths are upgraded, new ones added
+        self.assertEqual(len(got), len(paths))
+        run("UPDATE paths SET lessons='[1]' WHERE name='First Car'")
+        run("UPDATE paths SET lessons='[2,1]' WHERE name='Financial Foundations'")
+        init()
+        self.assertEqual(rows("SELECT lessons FROM paths WHERE name IN ('First Car','Financial Foundations') ORDER BY name"),
+                         [dict(lessons='[2,1]'), dict(lessons='[1]')])
+        self.assertEqual(len(rows('SELECT id FROM paths')), len(paths))
+
+
 if __name__ == '__main__': unittest.main()
