@@ -1,0 +1,163 @@
+{
+  "slug": "register-to-vote",
+  "category": "Insurance & Responsibilities",
+  "title": "How2 Register to Vote",
+  "description": "Check if you can vote, register on time and confirm your registration.",
+  "minutes": 8,
+  "difficulty": "Beginner",
+  "audience": "Teens and young adults (about 15 to 24)",
+  "objectives": [
+    "Know who can vote in U.S. elections",
+    "Register using official government sources",
+    "Know that deadlines and rules vary by state"
+  ],
+  "vocabulary": [
+    {
+      "term": "Voter registration",
+      "definition": "Signing up with your state so you can vote."
+    },
+    {
+      "term": "Registration deadline",
+      "definition": "The last day to register before an election. It varies by state."
+    },
+    {
+      "term": "Election office",
+      "definition": "The state or local office that runs elections."
+    },
+    {
+      "term": "Primary",
+      "definition": "An election where voters choose a party's candidates."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "body": "## Quick explanation\n\nIn most states you must register before you can vote. USA.gov says to start at **vote.gov**, the official site, and select your state. This lesson is nonpartisan: it explains how to register, not who to vote for.",
+      "id": "s1"
+    },
+    {
+      "type": "text",
+      "body": "## Why it matters\n\nRegistering on time means you can vote in federal, state and local elections. Missing the deadline can mean missing an election.",
+      "id": "s2"
+    },
+    {
+      "type": "flashcards",
+      "title": "Flashcards: key words",
+      "id": "s3"
+    },
+    {
+      "type": "text",
+      "body": "## Step by step\n\n**1. Check if you can vote.** USA.gov says you can vote in federal, state and local elections if you are a U.S. citizen, meet your state's residency requirements, are 18 on or before Election Day, and are registered by your state's deadline.\n\n**2. Register early if you can.** In almost every state, you can register before you turn 18 if you will be 18 by Election Day. Some states let 17-year-olds who will be 18 by Election Day vote in primaries.\n\n**3. Use official sources.** Go to vote.gov and pick your state. Depending on your state, you can register online, by mail or in person. You can also use the National Mail Voter Registration Form.",
+      "id": "s4"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Where does USA.gov say to start registering to vote?",
+      "options": [
+        {
+          "text": "Vote.gov, the official site",
+          "correct": true,
+          "explanation": "Right. Then select your state."
+        },
+        {
+          "text": "Any website that offers to register you for a fee",
+          "correct": false,
+          "explanation": "Registering to vote is free. Use official government sites."
+        },
+        {
+          "text": "Social media",
+          "correct": false,
+          "explanation": "Use vote.gov and your state election office."
+        }
+      ],
+      "id": "s5"
+    },
+    {
+      "type": "text",
+      "body": "**4. Meet the deadline.** Each state sets its own deadline. Check it well before an election.\n\n**5. Confirm your registration.** After you register, and before each election, check that your registration is active and your address is correct.\n\n**6. Update when you move.** Change your registration if you move or change your name. One exception: USA.gov says **North Dakota does not require voter registration.**",
+      "id": "s6"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the steps in order.",
+      "items": [
+        "Check that you are eligible",
+        "Go to vote.gov and select your state",
+        "Register online, by mail or in person",
+        "Confirm your registration before the election"
+      ],
+      "explanation": "Check, register through official sources, then confirm.",
+      "id": "s7"
+    },
+    {
+      "type": "checklist",
+      "title": "Try it at home",
+      "items": [
+        "Check the eligibility rules on USA.gov",
+        "Find your state's registration deadline",
+        "Find your state or local election office",
+        "Set a reminder to confirm your registration before the next election"
+      ],
+      "id": "s8"
+    },
+    {
+      "type": "callout",
+      "style": "mistakes",
+      "title": "",
+      "body": "- Waiting until after the deadline.\n- Using an unofficial site.\n- Forgetting to update your registration after moving.\n- Assuming every state has the same rules.",
+      "id": "s9"
+    },
+    {
+      "type": "text",
+      "body": "## Knowledge check\n\nAnswer the questions below. You get feedback on every answer, and you can try again.",
+      "id": "s10"
+    },
+    {
+      "type": "true_false",
+      "statement": "Every state has the same voter registration deadline.",
+      "answer": false,
+      "explanation": "Deadlines vary by state.",
+      "id": "s11"
+    },
+    {
+      "type": "true_false",
+      "statement": "In almost every state, you can register before you turn 18 if you will be 18 by Election Day.",
+      "answer": true,
+      "explanation": "Right, according to USA.gov.",
+      "id": "s12"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which state does USA.gov say does not require voter registration?",
+      "options": [
+        {
+          "text": "North Dakota",
+          "correct": true,
+          "explanation": "Right."
+        },
+        {
+          "text": "California",
+          "correct": false,
+          "explanation": "California requires registration."
+        },
+        {
+          "text": "Every state requires it",
+          "correct": false,
+          "explanation": "North Dakota is the exception."
+        }
+      ],
+      "id": "s13"
+    },
+    {
+      "type": "reflection",
+      "prompt": "When is the next election where you live, and what do you need to do before then?",
+      "id": "s14"
+    }
+  ],
+  "sources": [
+    "https://www.usa.gov/register-to-vote",
+    "https://www.usa.gov/who-can-vote"
+  ],
+  "review_date": "2026-12-12",
+  "keywords": "vote voter registration election civic responsibility 18"
+}

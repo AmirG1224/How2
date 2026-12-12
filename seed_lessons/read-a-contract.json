@@ -1,0 +1,206 @@
+{
+  "slug": "read-a-contract",
+  "category": "Insurance & Responsibilities",
+  "title": "How2 Read a Contract Before You Sign",
+  "description": "Find the key terms, ask questions and keep copies, for leases, loans, phones and more.",
+  "minutes": 10,
+  "difficulty": "Intermediate",
+  "audience": "Teens and young adults (about 15 to 24)",
+  "objectives": [
+    "Find the key terms in a contract",
+    "Spot optional add-ons and blanks before signing",
+    "Know where to complain if something goes wrong"
+  ],
+  "vocabulary": [
+    {
+      "term": "Contract",
+      "definition": "A legal agreement between two or more people or businesses."
+    },
+    {
+      "term": "Terms",
+      "definition": "The rules and details of a contract, like price, length and fees."
+    },
+    {
+      "term": "Disclosure",
+      "definition": "Information a business must give you, often in writing, before you agree."
+    },
+    {
+      "term": "Add-on",
+      "definition": "An optional extra product or service."
+    },
+    {
+      "term": "Cancellation clause",
+      "definition": "The part of a contract that says how and when you can end it, and what it costs."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "body": "## Quick explanation\n\nLeases, loans, phone plans, gym memberships and insurance policies are all contracts. The California Department of Insurance reminds people that a policy is a legal document, and it is important to understand it. That is true of any contract.",
+      "id": "s1"
+    },
+    {
+      "type": "text",
+      "body": "## Why it matters\n\nOnce you sign, you are usually bound by the terms, including fees and cancellation rules. This lesson is general education, not individual insurance, legal or financial advice.",
+      "id": "s2"
+    },
+    {
+      "type": "flashcards",
+      "title": "Flashcards: key words",
+      "id": "s3"
+    },
+    {
+      "type": "text",
+      "body": "## Step by step\n\n**1. Take your time.** The CFPB says that for a car loan you can ask for the disclosures early and take them home to compare. If you are not comfortable, you can walk away. No one can pressure you into a deal.\n\n**2. Find the key terms.** Look for the total price, payments and due dates, the length of the contract, fees and penalties, and how to cancel.\n\n**3. Spot optional extras.** The CFPB says add-ons like extended warranties are optional, and their price is negotiable. Adding them raises what you pay.",
+      "id": "s4"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each question to the part of the contract.",
+      "pairs": [
+        {
+          "term": "How much will I pay in total?",
+          "definition": "Price and total of payments"
+        },
+        {
+          "term": "What happens if I pay late?",
+          "definition": "Late fees"
+        },
+        {
+          "term": "How do I get out of it?",
+          "definition": "Cancellation clause"
+        },
+        {
+          "term": "Do I need this extra?",
+          "definition": "Optional add-ons"
+        }
+      ],
+      "explanation": "Find these before you sign anything.",
+      "id": "s5"
+    },
+    {
+      "type": "text",
+      "body": "**4. Never sign blanks.** The CFPB says to decline if asked to sign a blank or partly filled-in form. Make sure every blank is filled in.\n\n**5. Get it in writing and keep copies.** Spoken promises are hard to prove. Keep printed or electronic copies of everything you sign.\n\n**6. Know where to get help.** If something goes wrong, contact the business first. USA.gov lists where to file complaints, including state consumer protection offices.",
+      "id": "s6"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "A salesperson says, \"Just sign here, we will fill in the rest later.\" What should you do?",
+      "options": [
+        {
+          "text": "Decline until every blank is filled in",
+          "correct": true,
+          "explanation": "Right. Blanks can be filled with terms you never agreed to."
+        },
+        {
+          "text": "Sign to save time",
+          "correct": false,
+          "explanation": "You could be agreeing to anything."
+        },
+        {
+          "text": "Sign and take a photo",
+          "correct": false,
+          "explanation": "Do not sign a form with blanks."
+        }
+      ],
+      "id": "s7"
+    },
+    {
+      "type": "scenario",
+      "title": "The phone plan",
+      "nodes": [
+        {
+          "text": "A store offers a \"free\" phone with a new plan. The contract is 3 pages long.",
+          "choices": [
+            {
+              "label": "Sign quickly, it is free",
+              "feedback": "The contract may lock you in for years with a fee to cancel.",
+              "next": 1
+            },
+            {
+              "label": "Read the length, monthly cost and cancellation fee first",
+              "feedback": "Right. \"Free\" often means you pay over the life of the contract.",
+              "next": 2
+            }
+          ]
+        },
+        {
+          "text": "Later you learn you owe a large fee to switch carriers.",
+          "choices": []
+        },
+        {
+          "text": "You see the total cost and decide with full information.",
+          "choices": []
+        }
+      ],
+      "id": "s8"
+    },
+    {
+      "type": "checklist",
+      "title": "Try it at home",
+      "items": [
+        "Find a contract you or your family has signed",
+        "Find its total cost and length",
+        "Find the cancellation clause",
+        "Find your state consumer protection office on USA.gov"
+      ],
+      "id": "s9"
+    },
+    {
+      "type": "callout",
+      "style": "mistakes",
+      "title": "",
+      "body": "- Signing without reading because you feel rushed.\n- Trusting spoken promises that are not in writing.\n- Saying yes to add-ons without knowing their cost.\n- Not keeping a copy.",
+      "id": "s10"
+    },
+    {
+      "type": "text",
+      "body": "## Knowledge check\n\nAnswer the questions below. You get feedback on every answer, and you can try again.",
+      "id": "s11"
+    },
+    {
+      "type": "true_false",
+      "statement": "Add-ons like extended warranties are always required.",
+      "answer": false,
+      "explanation": "The CFPB says they are optional, and the price is negotiable.",
+      "id": "s12"
+    },
+    {
+      "type": "true_false",
+      "statement": "You can walk away if you are not comfortable with a deal.",
+      "answer": true,
+      "explanation": "Right. No one can pressure you into a contract.",
+      "id": "s13"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Why keep a copy of every contract you sign?",
+      "options": [
+        {
+          "text": "So you can check the terms and prove what you agreed to",
+          "correct": true,
+          "explanation": "Right."
+        },
+        {
+          "text": "It is not useful",
+          "correct": false,
+          "explanation": "A copy protects you if there is a dispute."
+        },
+        {
+          "text": "Only businesses need copies",
+          "correct": false,
+          "explanation": "You need your own copy too."
+        }
+      ],
+      "id": "s14"
+    }
+  ],
+  "sources": [
+    "https://www.consumerfinance.gov/ask-cfpb/what-should-i-know-before-i-finalize-a-car-or-auto-loan-en-2131/",
+    "https://www.consumerfinance.gov/ask-cfpb/what-things-can-i-negotiate-when-shopping-for-a-car-or-auto-loan-en-2132/",
+    "https://www.usa.gov/consumer-complaints",
+    "https://www.insurance.ca.gov/01-consumers/105-type/95-guides/01-auto/Automobile-Insurance-Guide.cfm"
+  ],
+  "review_date": "2026-12-12",
+  "keywords": "contract signing terms fine print add-ons cancellation consumer rights"
+}

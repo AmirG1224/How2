@@ -1,0 +1,195 @@
+{
+  "slug": "health-insurance-basics",
+  "category": "Insurance & Responsibilities",
+  "title": "How2 Understand Health Insurance",
+  "description": "Staying on a parent's plan, what you pay when you get care, and when you can sign up.",
+  "minutes": 12,
+  "difficulty": "Intermediate",
+  "audience": "Teens and young adults (about 15 to 24)",
+  "objectives": [
+    "Explain premium, deductible, copayment, coinsurance and out-of-pocket maximum",
+    "Know the rules for staying on a parent's plan until 26",
+    "Know when you can sign up for a Marketplace plan"
+  ],
+  "vocabulary": [
+    {
+      "term": "Copayment",
+      "definition": "A fixed amount you pay for a covered service, like $20 for a doctor visit."
+    },
+    {
+      "term": "Coinsurance",
+      "definition": "Your share of a covered cost as a percentage, like 30%."
+    },
+    {
+      "term": "Out-of-pocket maximum",
+      "definition": "The most you will spend on covered services in a year. After that, the plan pays 100% of covered services."
+    },
+    {
+      "term": "Open Enrollment",
+      "definition": "The yearly period when anyone can sign up for a Marketplace health plan."
+    },
+    {
+      "term": "Special Enrollment Period",
+      "definition": "A time outside Open Enrollment when you can sign up because of a life event, like losing other coverage."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "body": "## Quick explanation\n\nWith health insurance you pay a monthly **premium**, plus some costs when you get care: a **deductible**, **copayments** and **coinsurance**, up to the plan's **out-of-pocket maximum**. HealthCare.gov says to compare total yearly costs, not just the premium.",
+      "id": "s1"
+    },
+    {
+      "type": "text",
+      "body": "## Why it matters\n\nMedical bills can be very large. Knowing how your plan shares costs helps you choose a plan and plan your budget. This lesson is general education, not individual insurance, legal or financial advice.",
+      "id": "s2"
+    },
+    {
+      "type": "flashcards",
+      "title": "Flashcards: key words",
+      "id": "s3"
+    },
+    {
+      "type": "text",
+      "body": "## Step by step\n\n**1. Check a parent's plan.** HealthCare.gov says if a parent's plan covers dependents, you usually can be added and stay on it until you turn 26. For a job-based plan, you generally can stay on it until 26 even if you get married, have or adopt a child, start or leave school, or turn down an offer of coverage from your own job.\n\n**2. Know what happens at 26.** On a parent's Marketplace plan, you can stay covered through December 31 of the year you turn 26 (or the age your state allows). Before then, learn how to get your own coverage.",
+      "id": "s4"
+    },
+    {
+      "type": "true_false",
+      "statement": "If a parent's plan covers dependents, you usually can stay on it until you turn 26.",
+      "answer": true,
+      "explanation": "Right, according to HealthCare.gov.",
+      "id": "s5"
+    },
+    {
+      "type": "text",
+      "body": "**3. Learn how costs work.** HealthCare.gov describes total yearly costs as:\n\n- **Premium** × 12 months\n- **Deductible**: what you pay for certain covered services before the plan pays, except free preventive services\n- **Copayments and coinsurance**: what you pay each time you get care\n- **Out-of-pocket maximum**: the most you pay for covered services in a year\n\n**4. Know when you can sign up.** Anyone can enroll in a Marketplace plan during Open Enrollment. Outside that time, you need a Special Enrollment Period, usually after a life event like losing other coverage.",
+      "id": "s6"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each cost to an example.",
+      "pairs": [
+        {
+          "term": "Premium",
+          "definition": "$250 every month to have the plan"
+        },
+        {
+          "term": "Copayment",
+          "definition": "$20 for a doctor visit"
+        },
+        {
+          "term": "Coinsurance",
+          "definition": "30% of a hospital bill"
+        },
+        {
+          "term": "Out-of-pocket maximum",
+          "definition": "The most you pay for covered care in a year"
+        }
+      ],
+      "explanation": "These examples are from HealthCare.gov's explanation of total costs.",
+      "id": "s7"
+    },
+    {
+      "type": "text",
+      "body": "## Worked example\n\n**HealthCare.gov's example:** with a **$2,000 deductible**, you pay the first $2,000 of covered services yourself. After that, you usually pay only a copayment or coinsurance, and the plan pays the rest.",
+      "id": "s8"
+    },
+    {
+      "type": "fill_blank",
+      "prompt": "Example: your premium is $250 a month. How many dollars is that for a year?",
+      "kind": "number",
+      "answer": 3000,
+      "tolerance": 0,
+      "explanation": "$250 × 12 = $3,000. Add expected deductible and other costs to compare plans.",
+      "id": "s9"
+    },
+    {
+      "type": "checklist",
+      "title": "Try it at home",
+      "items": [
+        "Ask if you are covered on a parent's plan, and until when",
+        "Find the deductible and out-of-pocket maximum on a plan",
+        "Put your insurance card photo somewhere safe",
+        "Mark when you turn 26 on your calendar"
+      ],
+      "id": "s10"
+    },
+    {
+      "type": "callout",
+      "style": "mistakes",
+      "title": "",
+      "body": "- Comparing plans only by premium.\n- Waiting until after turning 26 to look for coverage.\n- Assuming you can sign up any time of year.\n- Not knowing which doctors are in your plan's network.",
+      "id": "s11"
+    },
+    {
+      "type": "text",
+      "body": "## Knowledge check\n\nAnswer the questions below. You get feedback on every answer, and you can try again.",
+      "id": "s12"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which plan cost is the most you would pay for covered services in a year?",
+      "options": [
+        {
+          "text": "Out-of-pocket maximum",
+          "correct": true,
+          "explanation": "Right. After that, the plan pays 100% of covered services."
+        },
+        {
+          "text": "Premium",
+          "correct": false,
+          "explanation": "The premium is what you pay each month to have the plan."
+        },
+        {
+          "text": "Copayment",
+          "correct": false,
+          "explanation": "A copayment is a fixed amount per visit or service."
+        }
+      ],
+      "id": "s13"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does HealthCare.gov say to compare when picking a plan?",
+      "options": [
+        {
+          "text": "Estimated total yearly costs, not just the premium",
+          "correct": true,
+          "explanation": "Right. Deductibles and other costs can add more than the premium."
+        },
+        {
+          "text": "Only the monthly premium",
+          "correct": false,
+          "explanation": "Costs when you get care can have a big impact on your budget."
+        },
+        {
+          "text": "The plan's name",
+          "correct": false,
+          "explanation": "Compare total yearly costs."
+        }
+      ],
+      "id": "s14"
+    },
+    {
+      "type": "true_false",
+      "statement": "You can sign up for a Marketplace plan any day of the year without a reason.",
+      "answer": false,
+      "explanation": "Outside Open Enrollment, you need a Special Enrollment Period.",
+      "id": "s15"
+    },
+    {
+      "type": "reflection",
+      "prompt": "What questions would you ask before choosing your first health plan?",
+      "id": "s16"
+    }
+  ],
+  "sources": [
+    "https://www.healthcare.gov/young-adults/children-under-26/",
+    "https://www.healthcare.gov/choose-a-plan/your-total-costs/",
+    "https://www.healthcare.gov/glossary/deductible/",
+    "https://www.healthcare.gov/coverage-outside-open-enrollment/special-enrollment-period/"
+  ],
+  "review_date": "2026-12-12",
+  "keywords": "health insurance under 26 parents plan deductible copay coinsurance marketplace"
+}

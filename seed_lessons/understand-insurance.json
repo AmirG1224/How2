@@ -1,0 +1,199 @@
+{
+  "slug": "understand-insurance",
+  "category": "Insurance & Responsibilities",
+  "title": "How2 Understand Insurance",
+  "description": "Premiums, deductibles and the questions worth asking.",
+  "minutes": 10,
+  "difficulty": "Beginner",
+  "audience": "Teens and young adults (about 15 to 24)",
+  "objectives": [
+    "Explain premiums, deductibles, limits and exclusions",
+    "Compare policies on more than price",
+    "Estimate what you pay and what insurance pays on a claim"
+  ],
+  "vocabulary": [
+    {
+      "term": "Premium",
+      "definition": "The amount you pay, often monthly, to keep an insurance policy."
+    },
+    {
+      "term": "Deductible",
+      "definition": "The amount you pay toward a covered loss before the insurance company pays."
+    },
+    {
+      "term": "Coverage limit",
+      "definition": "The most a policy will pay for a covered loss."
+    },
+    {
+      "term": "Exclusion",
+      "definition": "Something a policy does not cover."
+    },
+    {
+      "term": "Claim",
+      "definition": "A request to your insurance company to pay for a covered loss."
+    },
+    {
+      "term": "Policy",
+      "definition": "The written insurance contract."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "body": "## Quick explanation\n\nInsurance is a contract. You pay a **premium**, and the company agrees to pay for certain losses, up to its limits. What is covered depends on the policy, its exclusions and your state's rules.",
+      "id": "s1"
+    },
+    {
+      "type": "text",
+      "body": "## Why it matters\n\nOne car crash, fire or hospital stay can cost more than you could pay on your own. Understanding a policy **before** a loss helps you spot gaps. This lesson is general education, not individual insurance, legal or financial advice.",
+      "id": "s2"
+    },
+    {
+      "type": "flashcards",
+      "title": "Flashcards: key words",
+      "id": "s3"
+    },
+    {
+      "type": "text",
+      "body": "## Step by step\n\n**1. Name the risk.** Health, auto, renters and other policies each cover different things. Ready.gov suggests having property (homeowners or renters), health and life insurance, and reviewing your policies so the coverage fits your risks.\n\n**2. Compare more than premiums.** Look at coverage limits, exclusions, deductibles and your share of costs.\n\n**3. Understand the deductible.** It is what you pay toward a covered loss before the policy pays. Rules differ by policy and coverage type.",
+      "id": "s4"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What should you compare besides the premium?",
+      "options": [
+        {
+          "text": "Coverage limits, exclusions and deductibles",
+          "correct": true,
+          "explanation": "Right. The cheapest premium is not always the best coverage."
+        },
+        {
+          "text": "Only the company logo",
+          "correct": false,
+          "explanation": "A logo tells you nothing about coverage."
+        },
+        {
+          "text": "Nothing else matters",
+          "correct": false,
+          "explanation": "Limits, exclusions and deductibles can matter more than price."
+        }
+      ],
+      "id": "s5"
+    },
+    {
+      "type": "text",
+      "body": "**4. Read the exclusions.** For example, Ready.gov notes that homeowners insurance does not typically cover flooding. Flood insurance is separate.\n\n**5. Ask questions before you buy.** Ask a licensed agent or broker about gaps, how claims work and what fits your situation. Keep a copy of your policy.\n\n**6. Review after life changes.** Moving, a new car or a new job can change what you need.",
+      "id": "s6"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each word to its meaning.",
+      "pairs": [
+        {
+          "term": "Premium",
+          "definition": "What you pay to keep the policy"
+        },
+        {
+          "term": "Deductible",
+          "definition": "What you pay before the policy pays"
+        },
+        {
+          "term": "Exclusion",
+          "definition": "Something the policy does not cover"
+        },
+        {
+          "term": "Coverage limit",
+          "definition": "The most the policy will pay"
+        }
+      ],
+      "explanation": "These four words appear in almost every policy.",
+      "id": "s7"
+    },
+    {
+      "type": "text",
+      "body": "## Worked example\n\n**Example numbers only.** A covered property claim is **$1,500** and your deductible is **$500**. The policy might pay $1,000, depending on its limits and terms.",
+      "id": "s8"
+    },
+    {
+      "type": "fill_blank",
+      "prompt": "Example: a covered loss is $2,400 and the deductible is $1,000. How many dollars might the policy pay?",
+      "kind": "number",
+      "answer": 1400,
+      "tolerance": 0,
+      "explanation": "$2,400 − $1,000 = $1,400, subject to the policy's limits and terms.",
+      "id": "s9"
+    },
+    {
+      "type": "checklist",
+      "title": "Try it at home",
+      "items": [
+        "Find one insurance policy you or your family has",
+        "Find its premium and deductible",
+        "Find one exclusion in it",
+        "Write one question to ask an agent"
+      ],
+      "id": "s10"
+    },
+    {
+      "type": "callout",
+      "style": "mistakes",
+      "title": "",
+      "body": "- Choosing a policy only by the lowest premium.\n- Assuming something is covered without reading the exclusions.\n- Picking a deductible you could not pay if something happened.\n- Not updating coverage after a move or a new car.",
+      "id": "s11"
+    },
+    {
+      "type": "text",
+      "body": "## Knowledge check\n\nAnswer the questions below. You get feedback on every answer, and you can try again.",
+      "id": "s12"
+    },
+    {
+      "type": "true_false",
+      "statement": "Homeowners insurance typically covers flooding.",
+      "answer": false,
+      "explanation": "Ready.gov says it typically does not. Flood insurance is separate.",
+      "id": "s13"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Why might a higher deductible lower your premium?",
+      "options": [
+        {
+          "text": "You agree to pay more of each loss yourself",
+          "correct": true,
+          "explanation": "Right. Only choose a deductible you could actually pay."
+        },
+        {
+          "text": "The company covers more",
+          "correct": false,
+          "explanation": "A higher deductible means you pay more before it pays."
+        },
+        {
+          "text": "It removes all exclusions",
+          "correct": false,
+          "explanation": "Exclusions stay the same."
+        }
+      ],
+      "id": "s14"
+    },
+    {
+      "type": "true_false",
+      "statement": "An insurance policy is a contract.",
+      "answer": true,
+      "explanation": "Right. Read it like one, including the exclusions.",
+      "id": "s15"
+    },
+    {
+      "type": "reflection",
+      "prompt": "What is one thing you own that you would want insured, and why?",
+      "id": "s16"
+    }
+  ],
+  "sources": [
+    "https://www.insurance.ca.gov/01-consumers/105-type/95-guides/01-auto/autoterms.cfm",
+    "https://www.healthcare.gov/glossary/deductible/",
+    "https://www.ready.gov/financial-preparedness"
+  ],
+  "review_date": "2026-12-12",
+  "keywords": "insurance deductible premium coverage exclusions policy claim",
+  "replaces": "How2 Understand Insurance"
+}

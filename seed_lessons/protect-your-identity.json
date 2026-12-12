@@ -1,0 +1,211 @@
+{
+  "slug": "protect-your-identity",
+  "category": "Insurance & Responsibilities",
+  "title": "How2 Protect Your Identity",
+  "description": "Guard your personal information, freeze your credit and know what to do if your identity is stolen.",
+  "minutes": 12,
+  "difficulty": "Intermediate",
+  "audience": "Teens and young adults (about 15 to 24)",
+  "objectives": [
+    "Protect your Social Security number and accounts",
+    "Use a credit freeze and an IRS Identity Protection PIN",
+    "Report identity theft and follow a recovery plan"
+  ],
+  "vocabulary": [
+    {
+      "term": "Identity theft",
+      "definition": "When someone uses your personal information, like your name or Social Security number, without permission."
+    },
+    {
+      "term": "Credit freeze",
+      "definition": "A free block that stops new creditors from seeing your credit file. Also called a security freeze."
+    },
+    {
+      "term": "IP PIN",
+      "definition": "An Identity Protection PIN: a six-digit number from the IRS that helps stop someone filing a tax return in your name."
+    },
+    {
+      "term": "Phishing",
+      "definition": "A message pretending to be from a trusted company to trick you into sharing information."
+    },
+    {
+      "term": "Data breach",
+      "definition": "When a company's data, which may include your information, is stolen or exposed."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "body": "## Quick explanation\n\nIdentity thieves use stolen information to open accounts, get loans or file taxes in your name. You can make that much harder with a few free steps.",
+      "id": "s1"
+    },
+    {
+      "type": "text",
+      "body": "## Why it matters\n\nIdentity theft can hurt your credit and take a long time to fix. Young people often do not check their credit, so theft can go unnoticed.",
+      "id": "s2"
+    },
+    {
+      "type": "flashcards",
+      "title": "Flashcards: key words",
+      "id": "s3"
+    },
+    {
+      "type": "text",
+      "body": "## Step by step\n\n**1. Guard your Social Security number.** Do not carry your card. Ask why it is needed before giving it out.\n\n**2. Watch for phishing.** Do not click links or share codes from unexpected calls, texts or emails. Contact the company using a number or website you know is real.\n\n**3. Freeze your credit.** The CFPB says a security freeze prevents new creditors from accessing your credit file. Freezes are **free** by law. Credit locks are sold for a fee and are no more effective. You can lift a freeze when you need to apply for credit.",
+      "id": "s4"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "A company offers a paid \"credit lock.\" What does the CFPB say?",
+      "options": [
+        {
+          "text": "Credit locks are no more effective than free security freezes",
+          "correct": true,
+          "explanation": "Right. A freeze is free and is your right by law."
+        },
+        {
+          "text": "Paid locks are required to protect your credit",
+          "correct": false,
+          "explanation": "A free security freeze does the job."
+        },
+        {
+          "text": "Freezes cost more than locks",
+          "correct": false,
+          "explanation": "Security freezes are free."
+        }
+      ],
+      "id": "s5"
+    },
+    {
+      "type": "text",
+      "body": "**4. Get an IRS IP PIN.** The IRS says anyone with an SSN or ITIN who can verify their identity can get a six-digit IP PIN to help protect against tax-related identity theft. Do not share it: the IRS will never ask for your IP PIN, and calls, emails or texts asking for it are scams.\n\n**5. Check your accounts and credit.** Review bank statements and your credit reports for things you do not recognize.\n\n**6. If it happens, report it.** Go to **IdentityTheft.gov** to report identity theft and get a personal recovery plan.",
+      "id": "s6"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each tool to what it does.",
+      "pairs": [
+        {
+          "term": "Credit freeze",
+          "definition": "Stops new creditors from seeing your credit file"
+        },
+        {
+          "term": "IP PIN",
+          "definition": "Helps stop a tax return filed in your name"
+        },
+        {
+          "term": "IdentityTheft.gov",
+          "definition": "Report theft and get a recovery plan"
+        },
+        {
+          "term": "Two-factor authentication",
+          "definition": "Asks for a second code when you log in"
+        }
+      ],
+      "explanation": "Use these together to make your identity harder to steal.",
+      "id": "s7"
+    },
+    {
+      "type": "scenario",
+      "title": "The text message",
+      "nodes": [
+        {
+          "text": "You get a text: \"Your bank account is locked. Reply with the code we just sent to unlock it.\"",
+          "choices": [
+            {
+              "label": "Reply with the code",
+              "feedback": "Scammers use these codes to get into your account.",
+              "next": 1
+            },
+            {
+              "label": "Ignore it and call your bank using the number on your card",
+              "feedback": "Right. Contact the company using a number you know is real.",
+              "next": 2
+            }
+          ]
+        },
+        {
+          "text": "Your account is now at risk. Call your bank right away and change your passwords.",
+          "choices": []
+        },
+        {
+          "text": "Your bank says it never sent the text. Your account is safe.",
+          "choices": []
+        }
+      ],
+      "id": "s8"
+    },
+    {
+      "type": "checklist",
+      "title": "Try it at home",
+      "items": [
+        "Store your Social Security card somewhere safe, not in your wallet",
+        "Turn on two-factor authentication for your email and bank",
+        "Learn how to place a free credit freeze",
+        "Bookmark IdentityTheft.gov"
+      ],
+      "id": "s9"
+    },
+    {
+      "type": "callout",
+      "style": "mistakes",
+      "title": "",
+      "body": "- Paying for a credit lock when a freeze is free.\n- Sharing a one-time code or IP PIN with a caller.\n- Using the same password everywhere.\n- Ignoring a data breach notice.",
+      "id": "s10"
+    },
+    {
+      "type": "text",
+      "body": "## Knowledge check\n\nAnswer the questions below. You get feedback on every answer, and you can try again.",
+      "id": "s11"
+    },
+    {
+      "type": "true_false",
+      "statement": "The IRS may call you to ask for your IP PIN.",
+      "answer": false,
+      "explanation": "The IRS will never ask for your IP PIN. Requests for it are scams.",
+      "id": "s12"
+    },
+    {
+      "type": "true_false",
+      "statement": "A security freeze is free.",
+      "answer": true,
+      "explanation": "Right. The CFPB says you have a right to it by law.",
+      "id": "s13"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Where can you report identity theft and get a recovery plan?",
+      "options": [
+        {
+          "text": "IdentityTheft.gov",
+          "correct": true,
+          "explanation": "Right. It is run by the Federal Trade Commission."
+        },
+        {
+          "text": "A social media post",
+          "correct": false,
+          "explanation": "Use IdentityTheft.gov."
+        },
+        {
+          "text": "The caller who contacted you",
+          "correct": false,
+          "explanation": "Never trust an unexpected caller. Use IdentityTheft.gov."
+        }
+      ],
+      "id": "s14"
+    },
+    {
+      "type": "reflection",
+      "prompt": "Which of these steps will you do first, and when?",
+      "id": "s15"
+    }
+  ],
+  "sources": [
+    "https://www.consumerfinance.gov/ask-cfpb/what-is-a-credit-freeze-or-security-freeze-on-my-credit-report-en-1341/",
+    "https://www.irs.gov/identity-theft-fraud-scams/get-an-identity-protection-pin",
+    "https://www.identitytheft.gov/",
+    "https://www.usa.gov/identity-theft"
+  ],
+  "review_date": "2026-12-12",
+  "keywords": "identity theft credit freeze IP PIN social security phishing scams privacy"
+}

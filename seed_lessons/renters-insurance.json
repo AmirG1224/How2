@@ -1,0 +1,189 @@
+{
+  "slug": "renters-insurance",
+  "category": "Insurance & Responsibilities",
+  "title": "How2 Understand Renters Insurance",
+  "description": "Protect your stuff when you rent, and know what is not covered.",
+  "minutes": 10,
+  "difficulty": "Beginner",
+  "audience": "Teens and young adults (about 15 to 24)",
+  "objectives": [
+    "Explain what renters insurance usually covers",
+    "Know common exclusions like flooding",
+    "Make a home inventory"
+  ],
+  "vocabulary": [
+    {
+      "term": "Renters insurance",
+      "definition": "Insurance for a renter's belongings, liability and extra living costs. Also called tenant's insurance."
+    },
+    {
+      "term": "Personal property coverage",
+      "definition": "Pays for your belongings after a covered loss."
+    },
+    {
+      "term": "Loss of use",
+      "definition": "Helps pay extra living costs if you cannot live in your home after a covered loss."
+    },
+    {
+      "term": "Personal liability",
+      "definition": "Covers you if you are legally responsible for someone else's injury."
+    },
+    {
+      "term": "Home inventory",
+      "definition": "A list, with photos, of what you own and what it cost."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "body": "## Quick explanation\n\nThe California Department of Insurance says your landlord does not provide insurance for your personal property. Renters insurance can cover your belongings, loss of use, personal liability and medical payments to others.",
+      "id": "s1"
+    },
+    {
+      "type": "text",
+      "body": "## Why it matters\n\nA fire, theft or burst pipe could destroy everything you own. Renters insurance is often required by landlords, and it protects you if someone is hurt in your home. This lesson is general education, not individual insurance, legal or financial advice.",
+      "id": "s2"
+    },
+    {
+      "type": "flashcards",
+      "title": "Flashcards: key words",
+      "id": "s3"
+    },
+    {
+      "type": "text",
+      "body": "## Step by step\n\n**1. Know what it covers.** A renters policy generally includes personal property, loss of use, personal liability and medical payments to others.\n\n**2. Know what it may not cover.** Ready.gov notes that homeowners insurance does not typically cover flooding, so you may need flood insurance from the National Flood Insurance Program. Read your policy's exclusions.\n\n**3. Choose how much coverage.** Add up the value of your belongings to decide how much personal property coverage you need.",
+      "id": "s4"
+    },
+    {
+      "type": "true_false",
+      "statement": "Your landlord's insurance covers your personal belongings.",
+      "answer": false,
+      "explanation": "The California Department of Insurance says it does not. That is why renters insurance exists.",
+      "id": "s5"
+    },
+    {
+      "type": "text",
+      "body": "**4. Make a home inventory.** The California Department of Insurance suggests listing what you own, when you bought it and the price, taking pictures of valuable items, and keeping the records somewhere safe away from home. Update it from time to time.\n\n**5. Compare quotes.** Look at coverage amounts, the deductible and exclusions, not just the price.",
+      "id": "s6"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each coverage to an example.",
+      "pairs": [
+        {
+          "term": "Personal property",
+          "definition": "Your laptop is stolen"
+        },
+        {
+          "term": "Loss of use",
+          "definition": "A fire forces you to stay in a hotel"
+        },
+        {
+          "term": "Personal liability",
+          "definition": "A guest is injured in your apartment"
+        },
+        {
+          "term": "Exclusion",
+          "definition": "Flood damage under many policies"
+        }
+      ],
+      "explanation": "Read your own policy to see what it covers.",
+      "id": "s7"
+    },
+    {
+      "type": "text",
+      "body": "## Worked example\n\n**Example values only.** Laptop **$800**, phone **$600**, clothes **$1,200**, furniture **$1,400**.",
+      "id": "s8"
+    },
+    {
+      "type": "fill_blank",
+      "prompt": "What is the total value of these belongings, in dollars?",
+      "kind": "number",
+      "answer": 4000,
+      "tolerance": 0,
+      "explanation": "$800 + $600 + $1,200 + $1,400 = $4,000. Many people underestimate what they own.",
+      "id": "s9"
+    },
+    {
+      "type": "checklist",
+      "title": "Try it at home",
+      "items": [
+        "List your 10 most valuable belongings",
+        "Take photos or a video of them",
+        "Save the list somewhere outside your home, like the cloud",
+        "Get a renters insurance quote"
+      ],
+      "id": "s10"
+    },
+    {
+      "type": "callout",
+      "style": "mistakes",
+      "title": "",
+      "body": "- Assuming the landlord's insurance covers your things.\n- Guessing at the value of your belongings.\n- Not reading the exclusions, like flooding.\n- Not keeping an inventory.",
+      "id": "s11"
+    },
+    {
+      "type": "text",
+      "body": "## Knowledge check\n\nAnswer the questions below. You get feedback on every answer, and you can try again.",
+      "id": "s12"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which is usually NOT covered by a standard policy?",
+      "options": [
+        {
+          "text": "Flood damage",
+          "correct": true,
+          "explanation": "Right. Flood insurance is usually separate."
+        },
+        {
+          "text": "A stolen laptop",
+          "correct": false,
+          "explanation": "Theft of belongings is commonly covered."
+        },
+        {
+          "text": "A guest injured in your home",
+          "correct": false,
+          "explanation": "Personal liability coverage is part of a renters policy."
+        }
+      ],
+      "id": "s13"
+    },
+    {
+      "type": "true_false",
+      "statement": "Photos of your belongings can help when you file a claim.",
+      "answer": true,
+      "explanation": "Right. An inventory helps you file and settle a claim quickly.",
+      "id": "s14"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does loss of use coverage help with?",
+      "options": [
+        {
+          "text": "Extra living costs if you cannot live in your home after a covered loss",
+          "correct": true,
+          "explanation": "Right."
+        },
+        {
+          "text": "Replacing a lost key",
+          "correct": false,
+          "explanation": "Loss of use is about extra living costs."
+        },
+        {
+          "text": "Paying your normal rent every month",
+          "correct": false,
+          "explanation": "It helps with extra costs after a covered loss."
+        }
+      ],
+      "id": "s15"
+    }
+  ],
+  "sources": [
+    "https://www.insurance.ca.gov/01-consumers/105-type/95-guides/03-res/res-ins-guide.cfm",
+    "https://www.ready.gov/financial-preparedness",
+    "https://www.floodsmart.gov/"
+  ],
+  "review_date": "2026-12-12",
+  "keywords": "renters insurance tenant belongings liability flood home inventory apartment"
+}
