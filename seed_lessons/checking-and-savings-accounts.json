@@ -1,0 +1,228 @@
+{
+  "slug": "checking-and-savings-accounts",
+  "category": "Money & Budgeting",
+  "title": "How2 Open and Use a Bank Account",
+  "description": "Choose a checking and savings account, avoid common fees, and know how your money is protected.",
+  "minutes": 15,
+  "difficulty": "Beginner",
+  "audience": "Teens and young adults (about 15 to 24)",
+  "objectives": [
+    "Explain the difference between checking and savings accounts",
+    "Spot common fees, including overdraft fees",
+    "Check that deposits are federally insured"
+  ],
+  "vocabulary": [
+    {
+      "term": "Checking account",
+      "definition": "An account for everyday spending with a debit card, transfers and bill pay."
+    },
+    {
+      "term": "Savings account",
+      "definition": "An account for money you are setting aside. It may earn interest."
+    },
+    {
+      "term": "Overdraft",
+      "definition": "Spending more than you have in your account."
+    },
+    {
+      "term": "Overdraft fee",
+      "definition": "A fee a bank may charge when it covers a payment you did not have enough money for."
+    },
+    {
+      "term": "FDIC",
+      "definition": "The federal agency that insures deposits at member banks."
+    },
+    {
+      "term": "NCUA",
+      "definition": "The federal agency that insures deposits at member credit unions."
+    },
+    {
+      "term": "APY",
+      "definition": "Annual percentage yield: how much interest a savings account earns in a year."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "body": "## Quick explanation\n\nA **checking account** is for everyday money: your paycheck goes in, and you pay with a debit card, transfers or bill pay. A **savings account** is for money you want to keep and grow. Banks and credit unions both offer them.",
+      "id": "s1"
+    },
+    {
+      "type": "text",
+      "body": "## Why it matters\n\nA bank account is safer than carrying cash, makes it easy to get paid by direct deposit, and helps you build savings. Choosing well also helps you avoid fees that quietly eat your money.",
+      "id": "s2"
+    },
+    {
+      "type": "flashcards",
+      "title": "Flashcards: key words",
+      "id": "s3"
+    },
+    {
+      "type": "text",
+      "body": "## Step by step\n\n**1. Compare accounts.** Look at monthly fees (and how to avoid them), minimum balance rules, ATM access, overdraft policies, and the interest rate on savings.\n\n**2. Check the insurance.** At an insured bank, the **FDIC** covers deposits up to **$250,000 per depositor, per insured bank, for each account ownership category**. Credit union deposits are covered the same way by the **NCUA**. Investments such as stocks and crypto are not deposits and are not covered.\n\n**3. Gather what you need.** Usually a government-issued ID and a Social Security number or ITIN. Many banks require a parent or guardian as a co-owner if you are under 18.",
+      "id": "s4"
+    },
+    {
+      "type": "true_false",
+      "statement": "If a payment app holds your money, it is always protected by FDIC insurance.",
+      "answer": false,
+      "explanation": "Not every app is a bank. Deposit insurance protects you if an insured bank fails, not if a non-bank company fails. Check where your money is actually held.",
+      "id": "s5"
+    },
+    {
+      "type": "text",
+      "body": "**4. Understand overdrafts.** If you spend more than you have, the bank may decline the payment or cover it and charge a fee. For ATM withdrawals and one-time debit card purchases, banks generally must get your permission (you \"opt in\") before charging overdraft fees. You can say no.\n\n**5. Track your balance.** Check your account in the app or online a few times a week, and turn on low-balance alerts.\n\n**6. Separate your goals.** Keep spending money in checking and savings in savings, so you are less tempted to spend it.",
+      "id": "s6"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each fee or feature to its meaning.",
+      "pairs": [
+        {
+          "term": "Monthly maintenance fee",
+          "definition": "A charge for having the account, often waived if you meet a rule"
+        },
+        {
+          "term": "Overdraft fee",
+          "definition": "A charge when the bank covers a payment you could not afford"
+        },
+        {
+          "term": "Out-of-network ATM fee",
+          "definition": "A charge for using another bank's ATM"
+        },
+        {
+          "term": "APY",
+          "definition": "How much interest savings earn in a year"
+        }
+      ],
+      "explanation": "Read the fee schedule before you open an account. Many fees can be avoided.",
+      "id": "s7"
+    },
+    {
+      "type": "scenario",
+      "title": "Low balance",
+      "nodes": [
+        {
+          "text": "You have $20 in checking. You are about to buy a $35 jacket with your debit card.",
+          "choices": [
+            {
+              "label": "Buy it anyway; the bank will cover it",
+              "feedback": "If you opted in to overdraft coverage, the bank may pay and charge a fee. You could pay much more than $35 for that jacket.",
+              "next": 1
+            },
+            {
+              "label": "Wait until payday or move money from savings first",
+              "feedback": "Good choice. No fee, and the jacket can wait a few days.",
+              "next": 2
+            }
+          ]
+        },
+        {
+          "text": "The purchase went through and you were charged an overdraft fee on top of the $35.",
+          "choices": [
+            {
+              "label": "Turn off overdraft coverage for debit card purchases and set a low-balance alert",
+              "feedback": "Smart. Now a purchase you cannot afford is declined instead of costing a fee.",
+              "next": null
+            }
+          ]
+        },
+        {
+          "text": "You moved $20 from savings, bought the jacket, and paid no fee.",
+          "choices": []
+        }
+      ],
+      "id": "s8"
+    },
+    {
+      "type": "checklist",
+      "title": "Try it at home",
+      "items": [
+        "Pick two banks or credit unions and find their fee schedules online",
+        "Compare monthly fees and how to avoid them",
+        "Check that each is FDIC- or NCUA-insured",
+        "Find their overdraft policy",
+        "Write down which account fits you best and why"
+      ],
+      "id": "s9"
+    },
+    {
+      "type": "callout",
+      "style": "mistakes",
+      "title": "",
+      "body": "- Opening an account without reading the fee schedule.\n- Not checking your balance before you spend.\n- Assuming every money app is a bank.\n- Keeping all your money in checking, where it is easy to spend.",
+      "id": "s10"
+    },
+    {
+      "type": "callout",
+      "style": "safety",
+      "title": "",
+      "body": "Never share your PIN, password or one-time login codes. Your bank will not call or text to ask for them.",
+      "id": "s11"
+    },
+    {
+      "type": "text",
+      "body": "## Knowledge check\n\nAnswer the questions below. You get feedback on every answer, and you can try again.",
+      "id": "s12"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What is a savings account mainly for?",
+      "options": [
+        {
+          "text": "Everyday purchases with a debit card",
+          "correct": false,
+          "explanation": "That is what checking is for."
+        },
+        {
+          "text": "Money you are setting aside for goals or emergencies",
+          "correct": true,
+          "explanation": "Right. Savings may also earn interest."
+        },
+        {
+          "text": "Borrowing money",
+          "correct": false,
+          "explanation": "A savings account holds your own money; it is not a loan."
+        }
+      ],
+      "id": "s13"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which agency insures deposits at member credit unions?",
+      "options": [
+        {
+          "text": "FDIC",
+          "correct": false,
+          "explanation": "The FDIC insures deposits at member banks."
+        },
+        {
+          "text": "NCUA",
+          "correct": true,
+          "explanation": "Right. The NCUA insures credit union deposits."
+        },
+        {
+          "text": "IRS",
+          "correct": false,
+          "explanation": "The IRS collects taxes."
+        }
+      ],
+      "id": "s14"
+    },
+    {
+      "type": "true_false",
+      "statement": "You can choose not to opt in to overdraft coverage for one-time debit card purchases.",
+      "answer": true,
+      "explanation": "For ATM and one-time debit card transactions, banks generally need your permission before charging overdraft fees.",
+      "id": "s15"
+    }
+  ],
+  "sources": [
+    "https://www.consumerfinance.gov/consumer-tools/bank-accounts/",
+    "https://www.fdic.gov/resources/deposit-insurance",
+    "https://www.fdic.gov/resources/deposit-insurance/brochures/deposits-at-a-glance",
+    "https://ncua.gov/consumers/share-insurance-coverage"
+  ],
+  "review_date": "2026-12-12",
+  "keywords": "bank account checking savings overdraft fees fdic ncua credit union"
+}

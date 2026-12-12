@@ -1,0 +1,196 @@
+{
+  "slug": "build-an-emergency-fund",
+  "category": "Money & Budgeting",
+  "title": "How2 Build an Emergency Fund",
+  "description": "Save a cushion for surprises, one small step at a time.",
+  "minutes": 12,
+  "difficulty": "Beginner",
+  "audience": "Teens and young adults (about 15 to 24)",
+  "objectives": [
+    "Explain what an emergency fund is for",
+    "Set a starting savings goal and a monthly amount",
+    "Choose a safe place to keep emergency savings"
+  ],
+  "vocabulary": [
+    {
+      "term": "Emergency fund",
+      "definition": "Money set aside only for unexpected costs or a drop in income."
+    },
+    {
+      "term": "Essential expenses",
+      "definition": "The costs you must pay each month, like housing, food and transport."
+    },
+    {
+      "term": "Automatic transfer",
+      "definition": "A transfer you schedule once that repeats on its own, such as on payday."
+    },
+    {
+      "term": "Liquid",
+      "definition": "Easy to get to quickly without losing value."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "body": "## Quick explanation\n\nAn emergency fund is money you set aside for surprises: a car repair, a medical bill, or a month with fewer work hours. It is not for planned spending.",
+      "id": "s1"
+    },
+    {
+      "type": "text",
+      "body": "## Why it matters\n\nWithout savings, a surprise bill often goes on a credit card or turns into a missed payment. Even a small cushion can keep a bad week from becoming a bad year.",
+      "id": "s2"
+    },
+    {
+      "type": "flashcards",
+      "title": "Flashcards: key words",
+      "id": "s3"
+    },
+    {
+      "type": "text",
+      "body": "## Step by step\n\n**1. Pick a starter goal.** A small first target, like a few hundred dollars, is easier to reach and already helps.\n\n**2. Set a bigger goal later.** A common guideline is to work toward several months of essential expenses. It is a guideline, not a rule: start where you are.\n\n**3. Decide how much to save each time.** Pick an amount you can keep up, even if it is small.",
+      "id": "s4"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which of these is a good use of an emergency fund?",
+      "options": [
+        {
+          "text": "A concert ticket that is on sale",
+          "correct": false,
+          "explanation": "That is a want. Plan for it in your budget instead."
+        },
+        {
+          "text": "A surprise car repair you need to get to work",
+          "correct": true,
+          "explanation": "Right. It is unexpected and necessary."
+        },
+        {
+          "text": "A new phone because a new model came out",
+          "correct": false,
+          "explanation": "That is planned spending, not an emergency."
+        }
+      ],
+      "id": "s5"
+    },
+    {
+      "type": "text",
+      "body": "**4. Make it automatic.** Schedule a transfer to savings on payday so you save before you spend.\n\n**5. Keep it safe and reachable.** A federally insured savings account keeps the money safe and easy to reach, and separate from your everyday spending.\n\n**6. Refill it.** If you use it, restart your transfers until it is back to your goal.",
+      "id": "s6"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put these steps in order.",
+      "items": [
+        "Pick a starter goal",
+        "Choose an amount to save each payday",
+        "Set up an automatic transfer",
+        "Refill the fund after you use it"
+      ],
+      "explanation": "Decide the goal, then the amount, then automate it, and refill after an emergency.",
+      "id": "s7"
+    },
+    {
+      "type": "text",
+      "body": "## Worked example\n\n**Example numbers only.** Your starter goal is **$600**. You save **$50** a month and start from zero.",
+      "id": "s8"
+    },
+    {
+      "type": "fill_blank",
+      "prompt": "How many months will it take to reach $600 at $50 a month?",
+      "kind": "number",
+      "answer": 12,
+      "tolerance": 0,
+      "explanation": "$600 ÷ $50 = 12 months.",
+      "id": "s9"
+    },
+    {
+      "type": "text",
+      "body": "## Try it yourself\n\nThe savings tool below uses the example. Change the numbers to your own goal. It does not include interest.",
+      "id": "s10"
+    },
+    {
+      "type": "calculator",
+      "tool": "savings",
+      "values": {
+        "goal": 600,
+        "current": 0,
+        "monthly": 50
+      },
+      "id": "s11"
+    },
+    {
+      "type": "callout",
+      "style": "mistakes",
+      "title": "",
+      "body": "- Waiting until you can save a lot. Small amounts count.\n- Keeping emergency money in the same account you spend from.\n- Using the fund for wants, then having nothing left for a real emergency.\n- Putting emergency money in investments that can lose value right when you need it.",
+      "id": "s12"
+    },
+    {
+      "type": "text",
+      "body": "## Knowledge check\n\nAnswer the questions below. You get feedback on every answer, and you can try again.",
+      "id": "s13"
+    },
+    {
+      "type": "true_false",
+      "statement": "You need to save several months of expenses before an emergency fund is useful.",
+      "answer": false,
+      "explanation": "Any amount helps. A small starter fund can already cover a surprise bill.",
+      "id": "s14"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Where is a good place to keep an emergency fund?",
+      "options": [
+        {
+          "text": "An insured savings account",
+          "correct": true,
+          "explanation": "Right. It is safe, separate and easy to reach."
+        },
+        {
+          "text": "Cash hidden at home",
+          "correct": false,
+          "explanation": "Cash can be lost or stolen and is not insured."
+        },
+        {
+          "text": "Stocks",
+          "correct": false,
+          "explanation": "Investments can lose value, possibly when you need the money."
+        }
+      ],
+      "id": "s15"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What makes saving easier to stick with?",
+      "options": [
+        {
+          "text": "Saving whatever is left at the end of the month",
+          "correct": false,
+          "explanation": "Often nothing is left. Saving first works better."
+        },
+        {
+          "text": "An automatic transfer on payday",
+          "correct": true,
+          "explanation": "Right. You save before you have a chance to spend it."
+        },
+        {
+          "text": "Only saving when you feel like it",
+          "correct": false,
+          "explanation": "Habits beat moods."
+        }
+      ],
+      "id": "s16"
+    },
+    {
+      "type": "reflection",
+      "prompt": "What is one surprise expense you could imagine having this year? How would a small emergency fund help?",
+      "id": "s17"
+    }
+  ],
+  "sources": [
+    "https://www.consumerfinance.gov/an-essential-guide-to-building-an-emergency-fund/",
+    "https://www.fdic.gov/resources/deposit-insurance"
+  ],
+  "review_date": "2026-12-12",
+  "keywords": "emergency fund savings save money unexpected expenses"
+}

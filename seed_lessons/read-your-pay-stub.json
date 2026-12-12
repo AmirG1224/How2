@@ -1,0 +1,247 @@
+{
+  "slug": "read-your-pay-stub",
+  "category": "Money & Budgeting",
+  "title": "How2 Read Your Pay Stub",
+  "description": "Understand gross pay, net pay and what comes out of every paycheck.",
+  "minutes": 15,
+  "difficulty": "Beginner",
+  "audience": "Teens and young adults (about 15 to 24)",
+  "objectives": [
+    "Find gross pay, net pay and year-to-date totals on a pay stub",
+    "Explain withholding, Social Security and Medicare (FICA)",
+    "Check a pay stub for mistakes"
+  ],
+  "vocabulary": [
+    {
+      "term": "Gross pay",
+      "definition": "What you earned before anything is taken out."
+    },
+    {
+      "term": "Net pay",
+      "definition": "What you actually receive after deductions. Also called take-home pay."
+    },
+    {
+      "term": "Withholding",
+      "definition": "Income tax your employer takes out of each paycheck and sends to the government for you."
+    },
+    {
+      "term": "FICA",
+      "definition": "Social Security and Medicare taxes taken from your pay."
+    },
+    {
+      "term": "Pre-tax deduction",
+      "definition": "Money taken out before income tax is figured, such as some health insurance or retirement contributions."
+    },
+    {
+      "term": "Year-to-date (YTD)",
+      "definition": "Totals from the start of the year up to this paycheck."
+    },
+    {
+      "term": "Pay period",
+      "definition": "The dates of work this paycheck covers."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "body": "## Quick explanation\n\nA pay stub (or pay statement) shows what you earned, what was taken out, and what you received. The two biggest numbers are **gross pay** (before deductions) and **net pay** (what lands in your account).",
+      "id": "s1"
+    },
+    {
+      "type": "text",
+      "body": "## Why it matters\n\nYour pay stub is how you check that you were paid correctly. It also explains why your paycheck is smaller than your hourly rate × hours.",
+      "id": "s2"
+    },
+    {
+      "type": "flashcards",
+      "title": "Flashcards: key words",
+      "id": "s3"
+    },
+    {
+      "type": "text",
+      "body": "## Step by step\n\n**1. Check the pay period and hours.** Make sure the dates and hours (including any overtime) match what you worked.\n\n**2. Find gross pay.** For hourly work, gross pay is usually your rate × hours, plus any overtime or tips reported through payroll.\n\n**3. Read the deductions.** Common ones are:\n\n- **Federal income tax withholding**, based on the Form W-4 you gave your employer.\n- **State and local income tax**, which depends on where you live and work. Some states have no income tax.\n- **Social Security and Medicare (FICA).** The IRS lists the employee rates as **6.2%** for Social Security (up to a yearly wage limit) and **1.45%** for Medicare. Check IRS Topic 751 for the current year.\n- **Other deductions**, such as health insurance or retirement savings, if you signed up.",
+      "id": "s4"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which number is your net pay?",
+      "options": [
+        {
+          "text": "Hourly rate × hours worked",
+          "correct": false,
+          "explanation": "That is gross pay for hourly work, before anything is taken out."
+        },
+        {
+          "text": "The amount after all deductions",
+          "correct": true,
+          "explanation": "Right. Net pay is what you can actually spend or save."
+        },
+        {
+          "text": "The year-to-date total",
+          "correct": false,
+          "explanation": "YTD totals add up all paychecks so far this year."
+        }
+      ],
+      "id": "s5"
+    },
+    {
+      "type": "text",
+      "body": "**4. Find net pay.** Gross pay minus all deductions equals net pay.\n\n**5. Look at the year-to-date (YTD) column.** It adds up everything so far this year. Your Form W-2 at tax time should match the final totals.\n\n**6. Keep your stubs.** Save them, digitally or on paper, at least until you have checked your W-2 and filed your taxes.",
+      "id": "s6"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each pay stub line to what it means.",
+      "pairs": [
+        {
+          "term": "Gross pay",
+          "definition": "Earnings before deductions"
+        },
+        {
+          "term": "Federal withholding",
+          "definition": "Income tax sent to the IRS for you"
+        },
+        {
+          "term": "Medicare",
+          "definition": "Part of FICA"
+        },
+        {
+          "term": "Net pay",
+          "definition": "What reaches your account"
+        }
+      ],
+      "explanation": "Every line on a pay stub fits into one of these: earnings, deductions or the final amount.",
+      "id": "s7"
+    },
+    {
+      "type": "text",
+      "body": "## Worked example\n\n**Example numbers only, using the IRS employee rates above. Your own deductions will differ.**\n\nYou worked **30 hours at $15** an hour, so gross pay is **$450**. Social Security at 6.2% is $27.90. Medicare at 1.45% is $6.53 (rounded).",
+      "id": "s8"
+    },
+    {
+      "type": "fill_blank",
+      "prompt": "Example: your gross pay is $500. Social Security is 6.2%. How many dollars is the Social Security deduction?",
+      "kind": "number",
+      "answer": 31,
+      "tolerance": 0.01,
+      "explanation": "$500 × 0.062 = $31.00.",
+      "id": "s9"
+    },
+    {
+      "type": "scenario",
+      "title": "Something looks off",
+      "nodes": [
+        {
+          "text": "Your stub shows 24 hours, but your schedule says you worked 28.",
+          "choices": [
+            {
+              "label": "Say nothing; it is probably fine",
+              "feedback": "Small payroll mistakes happen and add up. It is your money, so it is worth asking.",
+              "next": null
+            },
+            {
+              "label": "Compare with your own record of hours, then ask your manager or payroll",
+              "feedback": "Good. Bring the dates and times you worked. Most mistakes are fixed on the next paycheck.",
+              "next": 1
+            }
+          ]
+        },
+        {
+          "text": "Payroll checks the time records and finds the missing four hours. They will add them to your next check.",
+          "choices": []
+        }
+      ],
+      "id": "s10"
+    },
+    {
+      "type": "checklist",
+      "title": "Try it at home",
+      "items": [
+        "Find your most recent pay stub (or ask a family member to show you one)",
+        "Circle gross pay and net pay",
+        "Find federal withholding, Social Security and Medicare",
+        "Check that the hours and pay period match your schedule",
+        "Save the stub somewhere safe"
+      ],
+      "id": "s11"
+    },
+    {
+      "type": "callout",
+      "style": "mistakes",
+      "title": "",
+      "body": "- Budgeting with gross pay instead of net pay.\n- Never checking hours and overtime.\n- Throwing stubs away before checking your W-2.",
+      "id": "s12"
+    },
+    {
+      "type": "callout",
+      "style": "safety",
+      "title": "",
+      "body": "Pay stubs and W-2s can show parts of your Social Security number and your address. Store them safely and shred paper copies you no longer need.",
+      "id": "s13"
+    },
+    {
+      "type": "text",
+      "body": "## Knowledge check\n\nAnswer the questions below. You get feedback on every answer, and you can try again.",
+      "id": "s14"
+    },
+    {
+      "type": "true_false",
+      "statement": "Every state takes out state income tax.",
+      "answer": false,
+      "explanation": "Some states have no income tax. Check your state revenue department.",
+      "id": "s15"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What form tells your employer how much federal income tax to withhold?",
+      "options": [
+        {
+          "text": "Form W-4",
+          "correct": true,
+          "explanation": "Right. You fill out a W-4 when you start a job, and you can update it."
+        },
+        {
+          "text": "Form W-2",
+          "correct": false,
+          "explanation": "Your employer sends the W-2 after the year ends to show what you earned and what was withheld."
+        },
+        {
+          "text": "Form 1040",
+          "correct": false,
+          "explanation": "Form 1040 is the tax return you file."
+        }
+      ],
+      "id": "s16"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Your paycheck seems too small. What should you check first?",
+      "options": [
+        {
+          "text": "Your hours, pay rate and deductions on the stub",
+          "correct": true,
+          "explanation": "Right. Most surprises come from hours, a new deduction or a withholding change."
+        },
+        {
+          "text": "Your credit score",
+          "correct": false,
+          "explanation": "Your credit score is not related to your paycheck."
+        },
+        {
+          "text": "Nothing; employers never make mistakes",
+          "correct": false,
+          "explanation": "Payroll mistakes happen. Checking is reasonable."
+        }
+      ],
+      "id": "s17"
+    }
+  ],
+  "sources": [
+    "https://www.irs.gov/taxtopics/tc751",
+    "https://www.irs.gov/forms-pubs/about-form-w-4",
+    "https://www.irs.gov/individuals/tax-withholding-estimator",
+    "https://www.dol.gov/general/topic/wages"
+  ],
+  "review_date": "2026-12-12",
+  "keywords": "pay stub paycheck gross net withholding fica social security medicare"
+}

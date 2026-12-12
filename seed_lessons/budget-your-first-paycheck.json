@@ -1,0 +1,234 @@
+{
+  "slug": "budget-your-first-paycheck",
+  "category": "Money & Budgeting",
+  "title": "How2 Budget Your First Paycheck",
+  "description": "Give every dollar a purpose, without giving up everything you love.",
+  "minutes": 12,
+  "difficulty": "Beginner",
+  "audience": "Teens and young adults (about 15 to 24)",
+  "objectives": [
+    "Build a monthly budget from your take-home pay",
+    "Sort spending into needs, wants and savings",
+    "Adjust a budget when spending is more than income"
+  ],
+  "vocabulary": [
+    {
+      "term": "Budget",
+      "definition": "A plan for how you will use the money you expect to have."
+    },
+    {
+      "term": "Take-home pay",
+      "definition": "The money you actually receive after taxes and other deductions. Also called net pay."
+    },
+    {
+      "term": "Need",
+      "definition": "Something you must pay for to live and work, such as housing, food and transport."
+    },
+    {
+      "term": "Want",
+      "definition": "Something nice to have that you could cut back on."
+    },
+    {
+      "term": "Fixed expense",
+      "definition": "A cost that is about the same every month, like rent."
+    },
+    {
+      "term": "Variable expense",
+      "definition": "A cost that changes from month to month, like groceries or gas."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "body": "## Quick explanation\n\nA budget is a plan for the money you actually take home. It helps you cover your needs, enjoy some wants, and get ready for the future.",
+      "id": "s1"
+    },
+    {
+      "type": "text",
+      "body": "## Why it matters\n\nKnowing what you can afford **before** you spend means fewer surprises at the end of the month. It also makes savings goals, like a car or moving out, easier to reach.",
+      "id": "s2"
+    },
+    {
+      "type": "flashcards",
+      "title": "Flashcards: key words",
+      "id": "s3"
+    },
+    {
+      "type": "text",
+      "body": "## Step by step\n\n**1. Find your take-home pay.** Use the amount deposited after taxes and payroll deductions, not the hourly rate or salary in a job offer. If your income changes from month to month, start with a lower, typical month.\n\n**2. List your essential costs.** Include housing, groceries, utilities, transport, phone, insurance and minimum debt payments. For costs you pay once a year, set aside a monthly share.",
+      "id": "s4"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which number should you use to plan your spending?",
+      "options": [
+        {
+          "text": "Your salary or hourly rate before deductions",
+          "correct": false,
+          "explanation": "Taxes and other deductions come out first, so this number is bigger than what you can spend."
+        },
+        {
+          "text": "Your take-home pay",
+          "correct": true,
+          "explanation": "Right. This is the money that actually reaches your account."
+        },
+        {
+          "text": "Your credit card limit",
+          "correct": false,
+          "explanation": "A credit limit is borrowed money, not income."
+        }
+      ],
+      "id": "s5"
+    },
+    {
+      "type": "text",
+      "body": "**3. Choose a realistic savings amount.** Start small if you need to. Even a little, saved every month, adds up. Keep emergency savings in an insured account you can reach quickly.\n\n**4. Set limits for flexible spending.** Subtract needs and savings from income, then decide how to use what is left. If the result is negative, cut back or look for more income.\n\n**5. Review every week.** Compare your plan with what you really spent. Adjust next month instead of treating a missed target as a failure.",
+      "id": "s6"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the budgeting steps in order.",
+      "items": [
+        "Find your take-home pay",
+        "List your essential costs",
+        "Choose a savings amount",
+        "Set limits for flexible spending",
+        "Review and adjust"
+      ],
+      "explanation": "Start with the money you really have, cover needs, pay yourself, then plan the rest and check in often.",
+      "id": "s7"
+    },
+    {
+      "type": "matching",
+      "prompt": "Sort each cost: is it usually a need or a want?",
+      "pairs": [
+        {
+          "term": "Rent",
+          "definition": "Need: housing"
+        },
+        {
+          "term": "Streaming service",
+          "definition": "Want: entertainment"
+        },
+        {
+          "term": "Bus pass to get to work",
+          "definition": "Need: transport to work"
+        },
+        {
+          "term": "New sneakers when your old ones are fine",
+          "definition": "Want: nice to have"
+        }
+      ],
+      "explanation": "Needs keep you housed, fed, healthy and able to work. Wants are fine in a budget, as long as needs and savings come first.",
+      "id": "s8"
+    },
+    {
+      "type": "text",
+      "body": "## Worked example\n\n**These numbers are an example, not a recommended budget.**\n\nTake-home pay: **$1,800** a month. Essentials (rent share, food, bus pass, phone): **$1,300**. That leaves $500. If you save $150, you have $350 for flexible spending.",
+      "id": "s9"
+    },
+    {
+      "type": "fill_blank",
+      "prompt": "Example: take-home pay is $1,800 and essentials cost $1,300. You save $150. How many dollars are left for flexible spending?",
+      "kind": "number",
+      "answer": 350,
+      "tolerance": 0,
+      "explanation": "$1,800 − $1,300 = $500, and $500 − $150 = $350.",
+      "id": "s10"
+    },
+    {
+      "type": "text",
+      "body": "## Try it yourself\n\nThe budget tool below is filled in with the example numbers. Change them to match your own month. Nothing you type leaves this page.",
+      "id": "s11"
+    },
+    {
+      "type": "calculator",
+      "tool": "budget",
+      "values": {
+        "income": 1800,
+        "housing": 700,
+        "food": 300,
+        "transport": 100,
+        "utilities": 0,
+        "other": 200,
+        "savings": 150
+      },
+      "id": "s12"
+    },
+    {
+      "type": "callout",
+      "style": "mistakes",
+      "title": "",
+      "body": "- Planning with your hourly rate or salary instead of take-home pay.\n- Forgetting costs that come once or twice a year, like a car registration or gifts.\n- Making the budget so strict that you quit after a week.\n- Never checking the plan against what you really spent.",
+      "id": "s13"
+    },
+    {
+      "type": "text",
+      "body": "## Knowledge check\n\nAnswer the questions below. You get feedback on every answer, and you can try again.",
+      "id": "s14"
+    },
+    {
+      "type": "true_false",
+      "statement": "A budget means you can never spend money on fun.",
+      "answer": false,
+      "explanation": "A good budget includes some wants. It just puts needs and savings first.",
+      "id": "s15"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Your plan shows you will spend $120 more than you earn this month. What is a good first move?",
+      "options": [
+        {
+          "text": "Ignore it and hope it works out",
+          "correct": false,
+          "explanation": "The gap does not go away by itself, and it can turn into debt."
+        },
+        {
+          "text": "Cut back on some wants or variable costs, or find extra income",
+          "correct": true,
+          "explanation": "Right. Adjust the plan until income covers spending."
+        },
+        {
+          "text": "Put the difference on a credit card every month",
+          "correct": false,
+          "explanation": "That turns a monthly shortfall into growing debt with interest."
+        }
+      ],
+      "id": "s16"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Why review your budget every week?",
+      "options": [
+        {
+          "text": "To catch problems early and adjust",
+          "correct": true,
+          "explanation": "Right. Small changes early are easier than fixing a big gap at the end of the month."
+        },
+        {
+          "text": "Because banks require it",
+          "correct": false,
+          "explanation": "No one requires it. It simply helps you stay on track."
+        },
+        {
+          "text": "To make sure you never change it",
+          "correct": false,
+          "explanation": "A budget should change when your life and spending change."
+        }
+      ],
+      "id": "s17"
+    },
+    {
+      "type": "reflection",
+      "prompt": "What is one want you would keep in your budget, and one you could cut back on?",
+      "id": "s18"
+    }
+  ],
+  "sources": [
+    "https://www.consumerfinance.gov/consumer-tools/money-as-you-grow/",
+    "https://www.consumerfinance.gov/an-essential-guide-to-building-an-emergency-fund/"
+  ],
+  "review_date": "2026-12-12",
+  "keywords": "budget paycheck saving money needs wants",
+  "replaces": "How2 Budget Your First Paycheck"
+}

@@ -61,9 +61,19 @@ Signed-in learners are graded on the server (`POST /api/lesson/<id>/answer`), an
 
 Admins build steps with forms in the lesson editor, with an advanced raw-JSON view, a learner-view preview of unsaved drafts, and JSON export and import. Import is validated by the server (`validate_only`) before it fills the editor; nothing is saved until the admin saves.
 
+## Seed lessons
+
+Interactive lessons live in `seed_lessons/<slug>.json`, one lesson per file, in the same block format the editor uses. `python app.py init` (and every app start) loads them with `load_seed_lessons` in `seed.py`:
+
+- A lesson whose `slug` is already in the database is skipped, so loading again never duplicates lessons or overwrites edits made in the app.
+- A file with `"replaces": "<original title>"` converts one of the original seven single-page lessons in place, keeping its id so paths and progress still work. This happens only while that lesson still has its original seed text; if an admin has edited it, it is left alone.
+- Lessons are published with `needs_review=1` and the file's content date.
+
+`tests/test_seed_lessons.py` checks every file against the lesson plan (objectives, vocabulary, at least five graded checks, a "Common mistakes" callout, a hands-on activity, explanations, and HTTPS sources on approved official or nonprofit domains) and checks that the loader is idempotent.
+
 ## Current implementation and limits
 
-- Seven written lessons, six categories, searchable published content, optional form-authored quiz, explicit completion, saved lessons, progress, three paths, optional preferences.
+- Lessons from `seed.py` (the original seven) and `seed_lessons/` (interactive lessons), six categories, searchable published content, optional form-authored quiz, explicit completion, saved lessons, progress, three paths, optional preferences.
 - Admin lesson editor with safe headings, bold, lists, links, image URLs, and privacy-enhanced YouTube embeds, draft preview, publish/archive; category names/descriptions/icons/colors/order/visibility; lesson selection and ordering in paths; homepage text/announcement/featured lessons/color/image URL/recommended paths; feedback status and activity log.
 - Budget, savings, and apartment calculators run locally in the browser, without transmitting financial entries.
 - Sources and content dates are visible. Seed lessons are not expert-reviewed. Editorial review flags are shown honestly.

@@ -90,9 +90,13 @@ def init():
     lesson_cols=[r['name'] for r in rows('PRAGMA table_info(lessons)')]
     for col,default in (('blocks',"'[]'"),('objectives',"'[]'"),('vocabulary',"'[]'"),('audience',"''")):
         if col not in lesson_cols: db().execute(f'ALTER TABLE lessons ADD COLUMN {col} TEXT DEFAULT {default}')
+    if 'slug' not in lesson_cols: db().execute('ALTER TABLE lessons ADD COLUMN slug TEXT')
+    db().execute('CREATE UNIQUE INDEX IF NOT EXISTS lessons_slug ON lessons(slug)')
     if not rows('SELECT id FROM categories'):
         from seed import seed
         seed(db())
+    from seed import load_seed_lessons
+    load_seed_lessons(db())
     db().commit()
 
 def audit(action): run('INSERT INTO activity(user_id,action) VALUES(?,?)',(session.get('uid'),action))

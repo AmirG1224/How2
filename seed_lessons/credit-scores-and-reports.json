@@ -1,0 +1,209 @@
+{
+  "slug": "credit-scores-and-reports",
+  "category": "Money & Budgeting",
+  "title": "How2 Understand Credit Scores and Reports",
+  "description": "Learn what is in your credit report, what moves your score, and how to fix errors.",
+  "minutes": 15,
+  "difficulty": "Beginner",
+  "audience": "Teens and young adults (about 15 to 24)",
+  "objectives": [
+    "Explain the difference between a credit report and a credit score",
+    "Name the main things that affect a credit score",
+    "Get your free credit reports and dispute an error"
+  ],
+  "vocabulary": [
+    {
+      "term": "Credit report",
+      "definition": "A record of how you have used credit, such as loans and credit cards."
+    },
+    {
+      "term": "Credit score",
+      "definition": "A number that predicts how likely you are to repay, based on your credit report."
+    },
+    {
+      "term": "Credit reporting company",
+      "definition": "A company that collects credit information. The three nationwide ones are Equifax, Experian and TransUnion."
+    },
+    {
+      "term": "Payment history",
+      "definition": "Whether you have paid your bills on time."
+    },
+    {
+      "term": "Credit utilization",
+      "definition": "How much of your available credit you are using."
+    },
+    {
+      "term": "Dispute",
+      "definition": "A formal request to correct wrong information on your credit report."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "body": "## Quick explanation\n\nYour **credit report** is a record of your credit history: accounts you have, balances and whether you paid on time. A **credit score** is a number calculated from that report. Lenders, and sometimes landlords and insurers, use them to make decisions about you.",
+      "id": "s1"
+    },
+    {
+      "type": "text",
+      "body": "## Why it matters\n\nA good credit history can make it easier to rent an apartment, get a loan and pay less interest. Errors on your report can cost you, so it is worth checking.",
+      "id": "s2"
+    },
+    {
+      "type": "flashcards",
+      "title": "Flashcards: key words",
+      "id": "s3"
+    },
+    {
+      "type": "text",
+      "body": "## Step by step\n\n**1. Get your free reports.** Use **AnnualCreditReport.com**, the official site for free reports from all three nationwide credit reporting companies. Other sites may try to sell you something.\n\n**2. Read each report.** Check your name, addresses, accounts and payment history. Reports from the three companies can differ.\n\n**3. Know what affects scores.** Scoring models differ, but the biggest factors usually include paying on time, how much of your credit you use, how long you have had credit, recent applications and the kinds of credit you have.",
+      "id": "s4"
+    },
+    {
+      "type": "true_false",
+      "statement": "Checking your own credit report lowers your credit score.",
+      "answer": false,
+      "explanation": "Checking your own report or score does not hurt it.",
+      "id": "s5"
+    },
+    {
+      "type": "text",
+      "body": "**4. Dispute errors.** If something is wrong, dispute it with the credit reporting company that shows it, and with the company that reported the information. Keep copies of everything you send.\n\n**5. Build credit carefully.** If you have no credit history yet, options include a secured credit card, a credit-builder loan, or being added as an authorized user on a trusted adult's card. Pay on time, every time.",
+      "id": "s6"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the steps for fixing a credit report error in order.",
+      "items": [
+        "Get your free reports at AnnualCreditReport.com",
+        "Find the error",
+        "Gather proof, like a statement or letter",
+        "File a dispute with the credit reporting company and the company that reported it",
+        "Keep copies and follow up"
+      ],
+      "explanation": "Find it, prove it, dispute it, and keep a paper trail.",
+      "id": "s7"
+    },
+    {
+      "type": "scenario",
+      "title": "First apartment application",
+      "nodes": [
+        {
+          "text": "You apply for an apartment. The landlord says your credit report shows a late payment on a phone bill you always paid on time.",
+          "choices": [
+            {
+              "label": "Assume the report is right and give up on the apartment",
+              "feedback": "Reports can contain mistakes. You have the right to dispute wrong information.",
+              "next": null
+            },
+            {
+              "label": "Get your free reports and look for the error",
+              "feedback": "Good. Now you can see exactly what is reported.",
+              "next": 1
+            }
+          ]
+        },
+        {
+          "text": "You find the late payment on one report. You have bank statements showing you paid on time.",
+          "choices": [
+            {
+              "label": "File a dispute with that credit reporting company and the phone company, with copies of your proof",
+              "feedback": "Right. They must investigate, usually within about 30 days.",
+              "next": null
+            }
+          ]
+        }
+      ],
+      "id": "s8"
+    },
+    {
+      "type": "checklist",
+      "title": "Try it at home (with a parent or guardian if you are under 18)",
+      "items": [
+        "Go to AnnualCreditReport.com (type the address yourself)",
+        "Request a report from each of the three companies",
+        "Check names, addresses and accounts",
+        "Write down anything that looks wrong"
+      ],
+      "id": "s9"
+    },
+    {
+      "type": "callout",
+      "style": "mistakes",
+      "title": "",
+      "body": "- Using look-alike sites instead of AnnualCreditReport.com.\n- Missing payments, even small ones.\n- Using most of your credit limit every month.\n- Applying for lots of new credit at once.",
+      "id": "s10"
+    },
+    {
+      "type": "callout",
+      "style": "safety",
+      "title": "",
+      "body": "If you see accounts you did not open, someone may be using your identity. Go to IdentityTheft.gov for a step-by-step recovery plan.",
+      "id": "s11"
+    },
+    {
+      "type": "text",
+      "body": "## Knowledge check\n\nAnswer the questions below. You get feedback on every answer, and you can try again.",
+      "id": "s12"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What is the official site for free credit reports?",
+      "options": [
+        {
+          "text": "AnnualCreditReport.com",
+          "correct": true,
+          "explanation": "Right. It is the official source for free reports from Equifax, Experian and TransUnion."
+        },
+        {
+          "text": "Any site that says \"free credit score\"",
+          "correct": false,
+          "explanation": "Many of these sell products or sign you up for paid services."
+        },
+        {
+          "text": "Your bank's ATM",
+          "correct": false,
+          "explanation": "ATMs do not provide credit reports."
+        }
+      ],
+      "id": "s13"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which habit usually helps your credit the most?",
+      "options": [
+        {
+          "text": "Paying every bill on time",
+          "correct": true,
+          "explanation": "Right. Payment history is one of the biggest factors."
+        },
+        {
+          "text": "Opening many cards at once",
+          "correct": false,
+          "explanation": "Many new applications can lower your score for a while."
+        },
+        {
+          "text": "Using your whole credit limit",
+          "correct": false,
+          "explanation": "Using a large share of your limit can lower your score."
+        }
+      ],
+      "id": "s14"
+    },
+    {
+      "type": "true_false",
+      "statement": "All three credit reports are always exactly the same.",
+      "answer": false,
+      "explanation": "Not every lender reports to all three companies, so reports can differ.",
+      "id": "s15"
+    }
+  ],
+  "sources": [
+    "https://www.annualcreditreport.com/",
+    "https://www.consumerfinance.gov/consumer-tools/credit-reports-and-scores/",
+    "https://www.consumerfinance.gov/ask-cfpb/what-is-a-credit-score-en-315/",
+    "https://www.consumerfinance.gov/ask-cfpb/how-do-i-dispute-an-error-on-my-credit-report-en-314/",
+    "https://identitytheft.gov/"
+  ],
+  "review_date": "2026-12-12",
+  "keywords": "credit score credit report equifax experian transunion dispute"
+}
